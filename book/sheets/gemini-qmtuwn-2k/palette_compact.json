@@ -1,0 +1,88 @@
+{
+  "slug": "gemini-qmtuwn-2k",
+  "steps": [
+    {
+      "step": "prune_tiny",
+      "pruned": [
+        {
+          "oldIndex": 21,
+          "oldRgb": [
+            128,
+            106,
+            95
+          ],
+          "areaFrac": 3.548880876072558e-05,
+          "area": 136.0,
+          "toIndex": 18,
+          "toRgb": [
+            155,
+            84,
+            45
+          ],
+          "de": 14.768313735299085
+        },
+        {
+          "oldIndex": 22,
+          "oldRgb": [
+            55,
+            107,
+            132
+          ],
+          "areaFrac": 0.00011925283532096758,
+          "area": 457.0,
+          "toIndex": 5,
+          "toRgb": [
+            91,
+            121,
+            144
+          ],
+          "de": 7.750920519907253
+        },
+        {
+          "oldIndex": 23,
+          "oldRgb": [
+            47,
+            66,
+            105
+          ],
+          "areaFrac": 6.367109807071354e-05,
+          "area": 244.0,
+          "toIndex": 16,
+          "toRgb": [
+            52,
+            67,
+            90
+          ],
+          "de": 5.031495202584177
+        }
+      ],
+      "oldCount": 26,
+      "newCount": 23,
+      "massIndexes": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "tinyFrac": 0.002,
+      "massFrac": 0.01,
+      "mode": "prune_tiny"
+    }
+  ],
+  "oldColors": 26,
+  "newColors": 23,
+  "reducedBy": 3,
+  "changed": true
+}

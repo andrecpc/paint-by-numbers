@@ -1,0 +1,87 @@
+{
+  "slug": "gemini-ccay63-2k",
+  "steps": [
+    {
+      "step": "prune_tiny",
+      "pruned": [
+        {
+          "oldIndex": 2,
+          "oldRgb": [
+            38,
+            12,
+            43
+          ],
+          "areaFrac": 0.00040413085772299614,
+          "area": 1603.0,
+          "toIndex": 11,
+          "toRgb": [
+            28,
+            27,
+            72
+          ],
+          "de": 10.031127393138457
+        },
+        {
+          "oldIndex": 19,
+          "oldRgb": [
+            37,
+            17,
+            34
+          ],
+          "areaFrac": 0.00018101432055215924,
+          "area": 718.0,
+          "toIndex": 11,
+          "toRgb": [
+            28,
+            27,
+            72
+          ],
+          "de": 12.708198611654172
+        },
+        {
+          "oldIndex": 20,
+          "oldRgb": [
+            104,
+            102,
+            129
+          ],
+          "areaFrac": 0.00014244163107516707,
+          "area": 565.0,
+          "toIndex": 4,
+          "toRgb": [
+            11,
+            133,
+            227
+          ],
+          "de": 24.586223596496275
+        }
+      ],
+      "oldCount": 21,
+      "newCount": 18,
+      "massIndexes": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "tinyFrac": 0.002,
+      "massFrac": 0.01,
+      "mode": "prune_tiny"
+    }
+  ],
+  "oldColors": 21,
+  "newColors": 18,
+  "reducedBy": 3,
+  "changed": true
+}

@@ -1,0 +1,106 @@
+{
+  "slug": "gemini-puox5c-2k",
+  "steps": [
+    {
+      "step": "prune_tiny",
+      "pruned": [
+        {
+          "oldIndex": 20,
+          "oldRgb": [
+            62,
+            124,
+            178
+          ],
+          "areaFrac": 0.000320819321538279,
+          "area": 1195.0,
+          "toIndex": 12,
+          "toRgb": [
+            91,
+            136,
+            223
+          ],
+          "de": 8.440163585095279
+        },
+        {
+          "oldIndex": 21,
+          "oldRgb": [
+            128,
+            160,
+            194
+          ],
+          "areaFrac": 0.0005828441397988315,
+          "area": 2171.0,
+          "toIndex": 12,
+          "toRgb": [
+            91,
+            136,
+            223
+          ],
+          "de": 9.005072003064551
+        },
+        {
+          "oldIndex": 22,
+          "oldRgb": [
+            93,
+            157,
+            199
+          ],
+          "areaFrac": 0.0002440374588102892,
+          "area": 909.0,
+          "toIndex": 0,
+          "toRgb": [
+            21,
+            151,
+            229
+          ],
+          "de": 5.88984132975868
+        },
+        {
+          "oldIndex": 24,
+          "oldRgb": [
+            43,
+            67,
+            117
+          ],
+          "areaFrac": 0.000829297811072589,
+          "area": 3089.0,
+          "toIndex": 5,
+          "toRgb": [
+            66,
+            70,
+            99
+          ],
+          "de": 7.887154686711335
+        }
+      ],
+      "oldCount": 25,
+      "newCount": 21,
+      "massIndexes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        15,
+        17,
+        18,
+        19
+      ],
+      "tinyFrac": 0.002,
+      "massFrac": 0.01,
+      "mode": "prune_tiny"
+    }
+  ],
+  "oldColors": 25,
+  "newColors": 21,
+  "reducedBy": 4,
+  "changed": true
+}

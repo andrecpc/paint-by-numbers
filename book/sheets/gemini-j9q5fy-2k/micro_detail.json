@@ -1,0 +1,27 @@
+{
+  "carvedCells": 1,
+  "cellsAfter": 315,
+  "paletteColors": 20,
+  "microRegionsDetected": 1,
+  "microRegions": [
+    {
+      "area": 23,
+      "meanDelta": 20.43,
+      "eccentricity": 0.945,
+      "kind": "dot",
+      "bbox": [
+        1309,
+        429,
+        1314,
+        439
+      ],
+      "centroid": [
+        1311,
+        433
+      ]
+    }
+  ],
+  "deltaThreshold": 10.0,
+  "minArea": 9,
+  "maxArea": 105
+}

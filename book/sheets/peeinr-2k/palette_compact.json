@@ -1,0 +1,139 @@
+{
+  "slug": "peeinr-2k",
+  "steps": [
+    {
+      "step": "near_or_duotone",
+      "merges": [
+        {
+          "newIndex": 8,
+          "newRgb": [
+            187,
+            33,
+            100
+          ],
+          "mergedOldIndexes": [
+            8,
+            21
+          ],
+          "mergedOldRgb": [
+            [
+              185,
+              34,
+              95
+            ],
+            [
+              194,
+              30,
+              114
+            ]
+          ]
+        },
+        {
+          "newIndex": 13,
+          "newRgb": [
+            226,
+            58,
+            145
+          ],
+          "mergedOldIndexes": [
+            13,
+            22
+          ],
+          "mergedOldRgb": [
+            [
+              228,
+              57,
+              146
+            ],
+            [
+              207,
+              74,
+              135
+            ]
+          ]
+        },
+        {
+          "newIndex": 18,
+          "newRgb": [
+            138,
+            203,
+            27
+          ],
+          "mergedOldIndexes": [
+            18,
+            19
+          ],
+          "mergedOldRgb": [
+            [
+              144,
+              210,
+              23
+            ],
+            [
+              133,
+              197,
+              31
+            ]
+          ]
+        }
+      ],
+      "oldCount": 25,
+      "newCount": 22,
+      "pairCount": 3,
+      "deThreshold": 5.0,
+      "mode": "near"
+    },
+    {
+      "step": "prune_tiny",
+      "pruned": [
+        {
+          "oldIndex": 19,
+          "oldRgb": [
+            224,
+            207,
+            172
+          ],
+          "areaFrac": 0.001081425219849876,
+          "area": 3883.0,
+          "toIndex": 6,
+          "toRgb": [
+            247,
+            236,
+            200
+          ],
+          "de": 6.768208271071576
+        }
+      ],
+      "oldCount": 22,
+      "newCount": 21,
+      "massIndexes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "tinyFrac": 0.002,
+      "massFrac": 0.01,
+      "mode": "prune_tiny"
+    }
+  ],
+  "oldColors": 25,
+  "newColors": 21,
+  "reducedBy": 4,
+  "changed": true
+}

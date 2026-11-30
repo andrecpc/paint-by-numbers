@@ -1,0 +1,108 @@
+{
+  "slug": "gemini-m9des8-2k",
+  "steps": [
+    {
+      "step": "prune_tiny",
+      "pruned": [
+        {
+          "oldIndex": 20,
+          "oldRgb": [
+            59,
+            87,
+            166
+          ],
+          "areaFrac": 0.0006092690374889704,
+          "area": 2318.0,
+          "toIndex": 19,
+          "toRgb": [
+            67,
+            79,
+            129
+          ],
+          "de": 6.794603706752943
+        },
+        {
+          "oldIndex": 21,
+          "oldRgb": [
+            161,
+            165,
+            189
+          ],
+          "areaFrac": 0.00020685708908706633,
+          "area": 787.0,
+          "toIndex": 6,
+          "toRgb": [
+            151,
+            162,
+            211
+          ],
+          "de": 7.404084884701004
+        },
+        {
+          "oldIndex": 22,
+          "oldRgb": [
+            180,
+            123,
+            70
+          ],
+          "areaFrac": 0.00029017817833814643,
+          "area": 1104.0,
+          "toIndex": 5,
+          "toRgb": [
+            149,
+            99,
+            60
+          ],
+          "de": 10.349616149928318
+        },
+        {
+          "oldIndex": 25,
+          "oldRgb": [
+            64,
+            103,
+            189
+          ],
+          "areaFrac": 0.00016085964233962465,
+          "area": 612.0,
+          "toIndex": 19,
+          "toRgb": [
+            67,
+            79,
+            129
+          ],
+          "de": 11.89516354181871
+        }
+      ],
+      "oldCount": 26,
+      "newCount": 22,
+      "massIndexes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        19,
+        23
+      ],
+      "tinyFrac": 0.002,
+      "massFrac": 0.01,
+      "mode": "prune_tiny"
+    }
+  ],
+  "oldColors": 26,
+  "newColors": 22,
+  "reducedBy": 4,
+  "changed": true
+}

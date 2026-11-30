@@ -1,0 +1,75 @@
+{
+  "slug": "gemini-bztg93-2k",
+  "steps": [
+    {
+      "step": "prune_tiny",
+      "pruned": [
+        {
+          "oldIndex": 20,
+          "oldRgb": [
+            246,
+            189,
+            3
+          ],
+          "areaFrac": 0.00018855116340794038,
+          "area": 758.0,
+          "toIndex": 13,
+          "toRgb": [
+            244,
+            171,
+            7
+          ],
+          "de": 6.245251633313582
+        },
+        {
+          "oldIndex": 21,
+          "oldRgb": [
+            237,
+            90,
+            3
+          ],
+          "areaFrac": 0.0006054532080935712,
+          "area": 2434.0,
+          "toIndex": 11,
+          "toRgb": [
+            226,
+            66,
+            5
+          ],
+          "de": 6.54740664093284
+        }
+      ],
+      "oldCount": 22,
+      "newCount": 20,
+      "massIndexes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "tinyFrac": 0.002,
+      "massFrac": 0.01,
+      "mode": "prune_tiny"
+    }
+  ],
+  "oldColors": 22,
+  "newColors": 20,
+  "reducedBy": 2,
+  "changed": true
+}

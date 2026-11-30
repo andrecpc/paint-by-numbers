@@ -1,0 +1,82 @@
+{
+  "version": 2,
+  "input": "sources\\gemini_generated\\next-01.jpg",
+  "width": 1792,
+  "height": 2400,
+  "cells": 573,
+  "paletteColors": 24,
+  "initialCells": 2836,
+  "samePaletteMerges": 117,
+  "minVisibleArea": 188,
+  "minInteriorRadius": 7.5,
+  "cellsWithInteriorRadiusBelow3px": 67,
+  "belowSizeThreshold": 180,
+  "unprotectedBelowSizeThreshold": 0,
+  "protectedCells": 52,
+  "invisibleCells": 0,
+  "protectionMask": "results\\gemini-1box-2k-pass1\\lost_detail_mask.png",
+  "inkMode": "outline",
+  "inkThreshold": 42,
+  "inkStrokeRadius": 8.2,
+  "sourceInkStrength": 1.0,
+  "lineWidth": 3.63,
+  "lineRgb": [
+    0,
+    0,
+    0
+  ],
+  "lineSoftness": 1.35,
+  "boundarySmooth": 4.22,
+  "unprotectedCrossIdAdjacencies": 0,
+  "visibleLineCoverageErrors": 0,
+  "cleanupPasses": [
+    {
+      "pass": 1,
+      "merged": 2348,
+      "remaining": 860
+    },
+    {
+      "pass": 2,
+      "merged": 184,
+      "remaining": 676
+    },
+    {
+      "pass": 3,
+      "merged": 21,
+      "remaining": 655
+    },
+    {
+      "pass": 4,
+      "merged": 1,
+      "remaining": 654
+    },
+    {
+      "pass": 1,
+      "merged": 16,
+      "remaining": 638
+    },
+    {
+      "pass": 1,
+      "merged": 41,
+      "remaining": 638
+    },
+    {
+      "pass": 1,
+      "merged": 37,
+      "remaining": 522
+    },
+    {
+      "pass": 2,
+      "merged": 1,
+      "remaining": 521
+    }
+  ],
+  "seconds": 807.98,
+  "limitations": [
+    "ID map covers the image under ink; merged regions may share decorative strokes.",
+    "Near-black pixels are treated as outlines only.",
+    "No semantic face or text recognition.",
+    "ID data needs lossless storage and nearest-neighbor sampling."
+  ],
+  "microCarvedCells": 52
+}

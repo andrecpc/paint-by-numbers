@@ -1,0 +1,51 @@
+Create an ORIGINAL adult paint-by-numbers finished illustration.
+
+Use the attached reference images only for atmosphere, composition quality and complexity. Do not copy their subjects or layouts.
+
+Subject: the interior of a cozy Victorian greenhouse during gentle rain. A small round table with a blue ceramic teapot stands among several large potted plants. Tall arched windows reveal a simplified rainy garden. Include broad monstera leaves, large terracotta pots and a few grouped hanging plants.
+
+Composition: portrait 3:4, elegant and balanced, with a clear central focus and distinct foreground, middle ground and background. Use only large and medium objects and color regions.
+
+MANDATORY CONTOUR RULES:
+- every color region must be completely enclosed by a clearly visible black outline;
+- all outlines must be pure neutral black (#000000);
+- outlines must be solid, crisp, continuous and easy to isolate programmatically;
+- use consistent medium-thin line width throughout the image;
+- outlines must not be gray, dark blue, brown, green, purple or any near-black color;
+- no broken, faded, transparent, blurred or textured outlines;
+- every boundary between two different colors must have a black separating line;
+- keep intersections clean and avoid overlapping or doubled outlines.
+
+BLACK IS RESERVED EXCLUSIVELY FOR OUTLINES.
+
+Do not use black or near-black colors inside any filled region. No black objects, black shadows, dark holes or black decorative details. The darkest fill color must remain visibly lighter and more colorful than the pure black outlines. Use dark saturated green, blue or brown only if it remains clearly distinguishable from black.
+
+COLOR AND SHAPE RULES:
+- closed flat color regions;
+- 2–3 broad cel-shaded tones per main object;
+- no gradients, soft transitions or texture noise;
+- cohesive limited palette;
+- approximately 120–250 large and medium color regions;
+- every region must be large enough to paint comfortably;
+- shadows and highlights must also form substantial closed regions;
+- strong visual separation between black outlines and colored fills.
+
+Palette: botanical green, sage, teal, terracotta, warm cream, dusty blue and restrained golden accents. All colors must remain clearly above black in brightness.
+
+Simplify foliage into several large leaf masses. Show only a limited number of broad individual leaves. Leaves must not contain veins, serrated edges or tiny highlights. Hanging plants must form large grouped shapes. Rain and window reflections should use only 3–5 broad shapes.
+
+DO NOT INCLUDE:
+- tiny objects or tiny color regions;
+- long, thin or needle-like objects;
+- narrow slivers and hairline shapes;
+- individual leaf veins, stems, twigs or blades of grass;
+- tiny droplets, soil grains or texture speckles;
+- small background decorations;
+- micro-highlights or fragmented shadows;
+- black or near-black filled areas;
+- photorealism, blur, grain, watercolor or airbrush effects;
+- text, labels or numbers.
+
+The result must look like a polished adult paint-by-numbers illustration: beautiful, atmospheric and detailed enough to be interesting, while remaining clean and easy to segment automatically.
+
+Generate at the highest available native resolution, ideally 4K, in portrait 3:4 format.

@@ -1,0 +1,87 @@
+{
+  "version": 2,
+  "input": "C:\\Users\\a.pedchenko\\Downloads\\prototype\\prototype\\sources\\gemini_generated\\Gemini_Generated_Image_jx08xvjx08xvjx08.jfif",
+  "width": 1792,
+  "height": 2400,
+  "cells": 507,
+  "paletteColors": 23,
+  "initialCells": 2364,
+  "samePaletteMerges": 46,
+  "minVisibleArea": 188,
+  "minInteriorRadius": 7.5,
+  "cellsWithInteriorRadiusBelow3px": 41,
+  "belowSizeThreshold": 174,
+  "unprotectedBelowSizeThreshold": 0,
+  "protectedCells": 33,
+  "invisibleCells": 0,
+  "protectionMask": "C:\\Users\\a.pedchenko\\Downloads\\prototype\\prototype\\results\\gemini-jx08xv-2k-pass1\\lost_detail_mask.png",
+  "inkMode": "outline",
+  "inkThreshold": 42,
+  "inkStrokeRadius": 8.2,
+  "sourceInkStrength": 1.0,
+  "lineWidth": 3.63,
+  "lineRgb": [
+    0,
+    0,
+    0
+  ],
+  "lineSoftness": 1.35,
+  "boundarySmooth": 4.22,
+  "unprotectedCrossIdAdjacencies": 0,
+  "visibleLineCoverageErrors": 0,
+  "cleanupPasses": [
+    {
+      "pass": 1,
+      "merged": 1754,
+      "remaining": 802
+    },
+    {
+      "pass": 2,
+      "merged": 217,
+      "remaining": 585
+    },
+    {
+      "pass": 3,
+      "merged": 30,
+      "remaining": 555
+    },
+    {
+      "pass": 4,
+      "merged": 3,
+      "remaining": 552
+    },
+    {
+      "pass": 1,
+      "merged": 27,
+      "remaining": 525
+    },
+    {
+      "pass": 2,
+      "merged": 4,
+      "remaining": 521
+    },
+    {
+      "pass": 1,
+      "merged": 18,
+      "remaining": 521
+    },
+    {
+      "pass": 1,
+      "merged": 21,
+      "remaining": 475
+    },
+    {
+      "pass": 2,
+      "merged": 1,
+      "remaining": 474
+    }
+  ],
+  "seconds": 885.48,
+  "limitations": [
+    "ID map covers the image under ink; merged regions may share decorative strokes.",
+    "Near-black pixels are treated as outlines only.",
+    "No semantic face or text recognition.",
+    "ID data needs lossless storage and nearest-neighbor sampling."
+  ],
+  "microCarvedCells": 33
+}

@@ -1,0 +1,74 @@
+{
+  "slug": "gemini-7coh5y-2k",
+  "steps": [
+    {
+      "step": "prune_tiny",
+      "pruned": [
+        {
+          "oldIndex": 20,
+          "oldRgb": [
+            13,
+            17,
+            54
+          ],
+          "areaFrac": 0.00011139894316537054,
+          "area": 421.0,
+          "toIndex": 16,
+          "toRgb": [
+            27,
+            25,
+            82
+          ],
+          "de": 6.004022578414716
+        },
+        {
+          "oldIndex": 21,
+          "oldRgb": [
+            41,
+            89,
+            88
+          ],
+          "areaFrac": 0.0003402827575075214,
+          "area": 1286.0,
+          "toIndex": 0,
+          "toRgb": [
+            34,
+            74,
+            82
+          ],
+          "de": 7.250613941115094
+        }
+      ],
+      "oldCount": 24,
+      "newCount": 22,
+      "massIndexes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "tinyFrac": 0.002,
+      "massFrac": 0.01,
+      "mode": "prune_tiny"
+    }
+  ],
+  "oldColors": 24,
+  "newColors": 22,
+  "reducedBy": 2,
+  "changed": true
+}

@@ -1,0 +1,91 @@
+{
+  "slug": "gemini-60ijpd-2k",
+  "steps": [
+    {
+      "step": "prune_tiny",
+      "pruned": [
+        {
+          "oldIndex": 20,
+          "oldRgb": [
+            230,
+            205,
+            238
+          ],
+          "areaFrac": 0.0003580182602407758,
+          "area": 1367.0,
+          "toIndex": 13,
+          "toRgb": [
+            246,
+            228,
+            253
+          ],
+          "de": 5.690417047023818
+        },
+        {
+          "oldIndex": 21,
+          "oldRgb": [
+            212,
+            180,
+            221
+          ],
+          "areaFrac": 0.0008236777091859838,
+          "area": 3145.0,
+          "toIndex": 8,
+          "toRgb": [
+            196,
+            159,
+            209
+          ],
+          "de": 5.733448069580461
+        },
+        {
+          "oldIndex": 22,
+          "oldRgb": [
+            126,
+            43,
+            27
+          ],
+          "areaFrac": 0.0007558454272530204,
+          "area": 2886.0,
+          "toIndex": 1,
+          "toRgb": [
+            170,
+            30,
+            33
+          ],
+          "de": 8.906426429728281
+        }
+      ],
+      "oldCount": 23,
+      "newCount": 20,
+      "massIndexes": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "tinyFrac": 0.002,
+      "massFrac": 0.01,
+      "mode": "prune_tiny"
+    }
+  ],
+  "oldColors": 23,
+  "newColors": 20,
+  "reducedBy": 3,
+  "changed": true
+}

@@ -1,0 +1,52 @@
+{
+  "slug": "gemini-j9q5fy-2k",
+  "steps": [
+    {
+      "step": "prune_tiny",
+      "pruned": [
+        {
+          "oldIndex": 13,
+          "oldRgb": [
+            71,
+            63,
+            59
+          ],
+          "areaFrac": 0.00025291405328821653,
+          "area": 947.0,
+          "toIndex": 14,
+          "toRgb": [
+            11,
+            89,
+            96
+          ],
+          "de": 23.78236959569593
+        }
+      ],
+      "oldCount": 16,
+      "newCount": 15,
+      "massIndexes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        14,
+        15
+      ],
+      "tinyFrac": 0.002,
+      "massFrac": 0.01,
+      "mode": "prune_tiny"
+    }
+  ],
+  "oldColors": 16,
+  "newColors": 15,
+  "reducedBy": 1,
+  "changed": true
+}

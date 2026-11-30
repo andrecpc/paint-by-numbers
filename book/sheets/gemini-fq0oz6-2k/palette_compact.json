@@ -1,0 +1,71 @@
+{
+  "slug": "gemini-fq0oz6-2k",
+  "steps": [
+    {
+      "step": "prune_tiny",
+      "pruned": [
+        {
+          "oldIndex": 11,
+          "oldRgb": [
+            44,
+            60,
+            71
+          ],
+          "areaFrac": 2.378725083480731e-05,
+          "area": 95.0,
+          "toIndex": 17,
+          "toRgb": [
+            86,
+            65,
+            45
+          ],
+          "de": 21.97521130081209
+        },
+        {
+          "oldIndex": 20,
+          "oldRgb": [
+            229,
+            185,
+            156
+          ],
+          "areaFrac": 2.6541564089363943e-05,
+          "area": 106.0,
+          "toIndex": 2,
+          "toRgb": [
+            208,
+            167,
+            123
+          ],
+          "de": 7.506508385269404
+        }
+      ],
+      "oldCount": 21,
+      "newCount": 19,
+      "massIndexes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        16,
+        17
+      ],
+      "tinyFrac": 0.002,
+      "massFrac": 0.01,
+      "mode": "prune_tiny"
+    }
+  ],
+  "oldColors": 21,
+  "newColors": 19,
+  "reducedBy": 2,
+  "changed": true
+}

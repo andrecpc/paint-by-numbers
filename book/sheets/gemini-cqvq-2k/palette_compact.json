@@ -1,0 +1,77 @@
+{
+  "slug": "gemini-cqvq-2k",
+  "steps": [
+    {
+      "step": "prune_tiny",
+      "pruned": [
+        {
+          "oldIndex": 22,
+          "oldRgb": [
+            107,
+            45,
+            27
+          ],
+          "areaFrac": 0.0007567196176935308,
+          "area": 2738.0,
+          "toIndex": 19,
+          "toRgb": [
+            160,
+            85,
+            50
+          ],
+          "de": 15.257437152214221
+        },
+        {
+          "oldIndex": 24,
+          "oldRgb": [
+            248,
+            177,
+            151
+          ],
+          "areaFrac": 0.000595039202664051,
+          "area": 2153.0,
+          "toIndex": 6,
+          "toRgb": [
+            232,
+            192,
+            150
+          ],
+          "de": 11.368100406452069
+        }
+      ],
+      "oldCount": 27,
+      "newCount": 25,
+      "massIndexes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        15,
+        16,
+        17,
+        18,
+        19,
+        21,
+        23,
+        26
+      ],
+      "tinyFrac": 0.002,
+      "massFrac": 0.01,
+      "mode": "prune_tiny"
+    }
+  ],
+  "oldColors": 27,
+  "newColors": 25,
+  "reducedBy": 2,
+  "changed": true
+}

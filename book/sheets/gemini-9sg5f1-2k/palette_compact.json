@@ -1,0 +1,74 @@
+{
+  "slug": "gemini-9sg5f1-2k",
+  "steps": [
+    {
+      "step": "prune_tiny",
+      "pruned": [
+        {
+          "oldIndex": 20,
+          "oldRgb": [
+            135,
+            64,
+            91
+          ],
+          "areaFrac": 0.0005473358045571401,
+          "area": 2066.0,
+          "toIndex": 10,
+          "toRgb": [
+            169,
+            57,
+            96
+          ],
+          "de": 7.054880006008298
+        },
+        {
+          "oldIndex": 23,
+          "oldRgb": [
+            254,
+            197,
+            136
+          ],
+          "areaFrac": 0.001430596972220986,
+          "area": 5400.0,
+          "toIndex": 9,
+          "toRgb": [
+            240,
+            210,
+            178
+          ],
+          "de": 8.680809760102441
+        }
+      ],
+      "oldCount": 24,
+      "newCount": 22,
+      "massIndexes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "tinyFrac": 0.002,
+      "massFrac": 0.01,
+      "mode": "prune_tiny"
+    }
+  ],
+  "oldColors": 24,
+  "newColors": 22,
+  "reducedBy": 2,
+  "changed": true
+}

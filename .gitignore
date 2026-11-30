@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.Python
+
+# Local environments & vendor trees
+.venv/
+.deps/
+venv/
+env/
+
+# Caches & scratch
+cache/
+results/*
+!results/.gitkeep
+book/edit_rollback/
+book/palette_rollback/
+book/print/_line_cache/
+book/print/preview/
+*.log
+_cyr_lines.txt
+_i18n_patch_book.py
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

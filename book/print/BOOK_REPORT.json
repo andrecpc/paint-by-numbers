@@ -1,0 +1,573 @@
+{
+  "title": "Homemade AI Paint-by-Numbers",
+  "sheets": 43,
+  "palette_pages": 8,
+  "cells": {
+    "min": 156,
+    "max": 882,
+    "avg": 415.6744186046512
+  },
+  "colors": {
+    "min": 2,
+    "max": 25,
+    "avg": 18.046511627906977
+  },
+  "rows": [
+    {
+      "page": 1,
+      "title": "Greenhouse in the Rain",
+      "slug": "greenhouse-2k",
+      "cells": 696,
+      "colors": 19,
+      "min_r_px": 0.0,
+      "med_r_px": 12.73,
+      "med_r_mm": 1.35,
+      "flags": [
+        "many_cells"
+      ]
+    },
+    {
+      "page": 2,
+      "title": "Cafe by the Canal",
+      "slug": "gemini-1box-2k",
+      "cells": 573,
+      "colors": 24,
+      "min_r_px": 0.0,
+      "med_r_px": 10.0,
+      "med_r_mm": 1.06,
+      "flags": [
+        "many_cells",
+        "many_colors",
+        "tiny_numbers?"
+      ]
+    },
+    {
+      "page": 3,
+      "title": "Night Street",
+      "slug": "gemini-cqvq-2k",
+      "cells": 804,
+      "colors": 25,
+      "min_r_px": 0.0,
+      "med_r_px": 6.08,
+      "med_r_mm": 0.65,
+      "flags": [
+        "many_cells",
+        "many_colors",
+        "narrow_cells"
+      ]
+    },
+    {
+      "page": 4,
+      "title": "Whale in the Clouds",
+      "slug": "gemini-e84eiw-2k",
+      "cells": 158,
+      "colors": 19,
+      "min_r_px": 0.0,
+      "med_r_px": 10.2,
+      "med_r_mm": 1.08,
+      "flags": [
+        "calm",
+        "tiny_numbers?"
+      ]
+    },
+    {
+      "page": 5,
+      "title": "Night Onsen",
+      "slug": "gemini-5a4qzd-2k",
+      "cells": 333,
+      "colors": 23,
+      "min_r_px": 0.0,
+      "med_r_px": 14.0,
+      "med_r_mm": 1.49,
+      "flags": []
+    },
+    {
+      "page": 6,
+      "title": "Pottery Studio",
+      "slug": "gemini-7coh5y-2k",
+      "cells": 388,
+      "colors": 22,
+      "min_r_px": 0.0,
+      "med_r_px": 15.56,
+      "med_r_mm": 1.65,
+      "flags": [
+        "dense"
+      ]
+    },
+    {
+      "page": 7,
+      "title": "Bosch Garden",
+      "slug": "gemini-fxmarw-2k",
+      "cells": 681,
+      "colors": 22,
+      "min_r_px": 0.0,
+      "med_r_px": 8.54,
+      "med_r_mm": 0.91,
+      "flags": [
+        "many_cells",
+        "tiny_numbers?"
+      ]
+    },
+    {
+      "page": 8,
+      "title": "Paella",
+      "slug": "gemini-abxqzu-2k",
+      "cells": 560,
+      "colors": 21,
+      "min_r_px": 0.0,
+      "med_r_px": 17.49,
+      "med_r_mm": 1.86,
+      "flags": [
+        "many_cells"
+      ]
+    },
+    {
+      "page": 9,
+      "title": "Morning Bedroom",
+      "slug": "gemini-60ijpd-2k",
+      "cells": 388,
+      "colors": 20,
+      "min_r_px": 0.0,
+      "med_r_px": 15.56,
+      "med_r_mm": 1.65,
+      "flags": [
+        "dense"
+      ]
+    },
+    {
+      "page": 10,
+      "title": "Rabbit on the Train",
+      "slug": "gemini-i8b0e9-2k",
+      "cells": 483,
+      "colors": 2,
+      "min_r_px": 0.0,
+      "med_r_px": 4.0,
+      "med_r_mm": 0.42,
+      "flags": [
+        "dense",
+        "few_colors",
+        "narrow_cells"
+      ]
+    },
+    {
+      "page": 11,
+      "title": "Sea Buckthorn",
+      "slug": "gemini-apg99h-2k",
+      "cells": 319,
+      "colors": 19,
+      "min_r_px": 0.0,
+      "med_r_px": 10.0,
+      "med_r_mm": 1.06,
+      "flags": [
+        "tiny_numbers?"
+      ]
+    },
+    {
+      "page": 12,
+      "title": "Night Side Table",
+      "slug": "gemini-3kbi9b-2k",
+      "cells": 189,
+      "colors": 16,
+      "min_r_px": 0.0,
+      "med_r_px": 13.0,
+      "med_r_mm": 1.38,
+      "flags": []
+    },
+    {
+      "page": 13,
+      "title": "Santorini",
+      "slug": "gemini-egen4d-2k",
+      "cells": 417,
+      "colors": 19,
+      "min_r_px": 0.0,
+      "med_r_px": 14.0,
+      "med_r_mm": 1.49,
+      "flags": [
+        "dense"
+      ]
+    },
+    {
+      "page": 14,
+      "title": "Sneaker Vase",
+      "slug": "gemini-w86kol-2k",
+      "cells": 353,
+      "colors": 14,
+      "min_r_px": 0.0,
+      "med_r_px": 17.72,
+      "med_r_mm": 1.88,
+      "flags": [
+        "dense"
+      ]
+    },
+    {
+      "page": 15,
+      "title": "Still Life with Light",
+      "slug": "gemini-3udj0f-2k",
+      "cells": 170,
+      "colors": 19,
+      "min_r_px": 0.0,
+      "med_r_px": 14.0,
+      "med_r_mm": 1.49,
+      "flags": [
+        "calm"
+      ]
+    },
+    {
+      "page": 16,
+      "title": "Artist's Desk",
+      "slug": "gemini-fq0oz6-2k",
+      "cells": 227,
+      "colors": 19,
+      "min_r_px": 0.0,
+      "med_r_px": 15.81,
+      "med_r_mm": 1.68,
+      "flags": []
+    },
+    {
+      "page": 17,
+      "title": "Flower Bouquet",
+      "slug": "gemini-j9q5fy-2k",
+      "cells": 315,
+      "colors": 15,
+      "min_r_px": 0.0,
+      "med_r_px": 16.64,
+      "med_r_mm": 1.77,
+      "flags": []
+    },
+    {
+      "page": 18,
+      "title": "Night Pottery",
+      "slug": "gemini-9sg5f1-2k",
+      "cells": 477,
+      "colors": 22,
+      "min_r_px": 0.0,
+      "med_r_px": 11.0,
+      "med_r_mm": 1.17,
+      "flags": [
+        "dense"
+      ]
+    },
+    {
+      "page": 19,
+      "title": "Medieval Kitchen",
+      "slug": "gemini-l0kd41-2k",
+      "cells": 505,
+      "colors": 23,
+      "min_r_px": 0.0,
+      "med_r_px": 13.6,
+      "med_r_mm": 1.44,
+      "flags": [
+        "many_cells"
+      ]
+    },
+    {
+      "page": 20,
+      "title": "Schoolgirl at Sunset",
+      "slug": "gemini-jx08xv-2k",
+      "cells": 507,
+      "colors": 23,
+      "min_r_px": 0.0,
+      "med_r_px": 9.22,
+      "med_r_mm": 0.98,
+      "flags": [
+        "many_cells",
+        "tiny_numbers?"
+      ]
+    },
+    {
+      "page": 21,
+      "title": "Gothic Library",
+      "slug": "gemini-qmtuwn-2k",
+      "cells": 446,
+      "colors": 23,
+      "min_r_px": 0.0,
+      "med_r_px": 16.28,
+      "med_r_mm": 1.73,
+      "flags": [
+        "dense"
+      ]
+    },
+    {
+      "page": 22,
+      "title": "Black Cat",
+      "slug": "gemini-k8logd-2k",
+      "cells": 356,
+      "colors": 17,
+      "min_r_px": 0.0,
+      "med_r_px": 5.0,
+      "med_r_mm": 0.53,
+      "flags": [
+        "dense",
+        "narrow_cells"
+      ]
+    },
+    {
+      "page": 23,
+      "title": "Cat in the Kitchen",
+      "slug": "gemini-j2eorn-2k",
+      "cells": 472,
+      "colors": 2,
+      "min_r_px": 0.0,
+      "med_r_px": 10.63,
+      "med_r_mm": 1.13,
+      "flags": [
+        "dense",
+        "few_colors"
+      ]
+    },
+    {
+      "page": 24,
+      "title": "Star in the Palm",
+      "slug": "gemini-kvoys0-2k",
+      "cells": 192,
+      "colors": 17,
+      "min_r_px": 0.0,
+      "med_r_px": 8.0,
+      "med_r_mm": 0.85,
+      "flags": [
+        "narrow_cells"
+      ]
+    },
+    {
+      "page": 25,
+      "title": "Blue Door",
+      "slug": "gemini-kwh9f1-2k",
+      "cells": 525,
+      "colors": 20,
+      "min_r_px": 0.0,
+      "med_r_px": 15.23,
+      "med_r_mm": 1.62,
+      "flags": [
+        "many_cells"
+      ]
+    },
+    {
+      "page": 26,
+      "title": "Breakfast Icons",
+      "slug": "gemini-yn0360-2k",
+      "cells": 229,
+      "colors": 21,
+      "min_r_px": 0.0,
+      "med_r_px": 8.49,
+      "med_r_mm": 0.9,
+      "flags": [
+        "tiny_numbers?"
+      ]
+    },
+    {
+      "page": 27,
+      "title": "Breakfast on Checks",
+      "slug": "gemini-m9des8-2k",
+      "cells": 443,
+      "colors": 22,
+      "min_r_px": 0.0,
+      "med_r_px": 14.0,
+      "med_r_mm": 1.49,
+      "flags": [
+        "dense"
+      ]
+    },
+    {
+      "page": 28,
+      "title": "Cat and Banana",
+      "slug": "gemini-ccay63-2k",
+      "cells": 250,
+      "colors": 18,
+      "min_r_px": 0.0,
+      "med_r_px": 6.4,
+      "med_r_mm": 0.68,
+      "flags": [
+        "narrow_cells"
+      ]
+    },
+    {
+      "page": 29,
+      "title": "Egg on a String",
+      "slug": "gemini-pdr9nw-2k",
+      "cells": 223,
+      "colors": 14,
+      "min_r_px": 0.0,
+      "med_r_px": 10.2,
+      "med_r_mm": 1.08,
+      "flags": [
+        "tiny_numbers?"
+      ]
+    },
+    {
+      "page": 30,
+      "title": "Paper Boat",
+      "slug": "gemini-hms970-2k",
+      "cells": 257,
+      "colors": 18,
+      "min_r_px": 0.0,
+      "med_r_px": 13.42,
+      "med_r_mm": 1.43,
+      "flags": []
+    },
+    {
+      "page": 31,
+      "title": "Winter Fisherman",
+      "slug": "gemini-qmku6l-2k",
+      "cells": 300,
+      "colors": 15,
+      "min_r_px": 0.0,
+      "med_r_px": 10.44,
+      "med_r_mm": 1.11,
+      "flags": []
+    },
+    {
+      "page": 32,
+      "title": "Glossy Mosaic",
+      "slug": "gemini-bztg93-2k",
+      "cells": 233,
+      "colors": 20,
+      "min_r_px": 0.0,
+      "med_r_px": 11.18,
+      "med_r_mm": 1.19,
+      "flags": []
+    },
+    {
+      "page": 33,
+      "title": "Ocean Hair",
+      "slug": "gemini-epcfkf-2k",
+      "cells": 465,
+      "colors": 16,
+      "min_r_px": 0.0,
+      "med_r_px": 8.54,
+      "med_r_mm": 0.91,
+      "flags": [
+        "dense",
+        "tiny_numbers?"
+      ]
+    },
+    {
+      "page": 34,
+      "title": "Skyscrapers from Below",
+      "slug": "gemini-m4158x-2k",
+      "cells": 606,
+      "colors": 13,
+      "min_r_px": 0.0,
+      "med_r_px": 14.32,
+      "med_r_mm": 1.52,
+      "flags": [
+        "many_cells"
+      ]
+    },
+    {
+      "page": 35,
+      "title": "House in the Snow",
+      "slug": "gemini-elgzp1-2k",
+      "cells": 156,
+      "colors": 8,
+      "min_r_px": 0.0,
+      "med_r_px": 6.32,
+      "med_r_mm": 0.67,
+      "flags": [
+        "calm",
+        "narrow_cells"
+      ]
+    },
+    {
+      "page": 36,
+      "title": "Night Fountain",
+      "slug": "gemini-5g6b9x-2k",
+      "cells": 689,
+      "colors": 19,
+      "min_r_px": 0.0,
+      "med_r_px": 12.53,
+      "med_r_mm": 1.33,
+      "flags": [
+        "many_cells"
+      ]
+    },
+    {
+      "page": 37,
+      "title": "Sakura Patterns",
+      "slug": "gemini-gfc46i-2k",
+      "cells": 882,
+      "colors": 19,
+      "min_r_px": 0.0,
+      "med_r_px": 14.21,
+      "med_r_mm": 1.51,
+      "flags": [
+        "many_cells"
+      ]
+    },
+    {
+      "page": 38,
+      "title": "Branch and Moon",
+      "slug": "gemini-49oyeu-2k",
+      "cells": 480,
+      "colors": 13,
+      "min_r_px": 0.0,
+      "med_r_px": 6.0,
+      "med_r_mm": 0.64,
+      "flags": [
+        "dense",
+        "narrow_cells"
+      ]
+    },
+    {
+      "page": 39,
+      "title": "Coffee Still Life",
+      "slug": "gemini-24a0os-2k",
+      "cells": 299,
+      "colors": 20,
+      "min_r_px": 0.0,
+      "med_r_px": 17.0,
+      "med_r_mm": 1.81,
+      "flags": []
+    },
+    {
+      "page": 40,
+      "title": "Sushi and Fuji",
+      "slug": "gemini-3wik56-2k",
+      "cells": 467,
+      "colors": 20,
+      "min_r_px": 0.0,
+      "med_r_px": 16.28,
+      "med_r_mm": 1.73,
+      "flags": [
+        "dense"
+      ]
+    },
+    {
+      "page": 41,
+      "title": "Goose with Headphones",
+      "slug": "gemini-8ciwo3-2k",
+      "cells": 232,
+      "colors": 13,
+      "min_r_px": 0.0,
+      "med_r_px": 11.66,
+      "med_r_mm": 1.24,
+      "flags": []
+    },
+    {
+      "page": 42,
+      "title": "Coastal Train",
+      "slug": "gemini-puox5c-2k",
+      "cells": 575,
+      "colors": 21,
+      "min_r_px": 0.0,
+      "med_r_px": 10.0,
+      "med_r_mm": 1.06,
+      "flags": [
+        "many_cells",
+        "tiny_numbers?"
+      ]
+    },
+    {
+      "page": 43,
+      "title": "Skeleton in Moss",
+      "slug": "peeinr-2k",
+      "cells": 554,
+      "colors": 21,
+      "min_r_px": 0.0,
+      "med_r_px": 15.65,
+      "med_r_mm": 1.66,
+      "flags": [
+        "many_cells"
+      ]
+    }
+  ]
+}

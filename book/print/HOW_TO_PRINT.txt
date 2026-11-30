@@ -1,0 +1,26 @@
+HOW TO PRINT
+
+All files are A4 portrait.
+Print at 100% scale (actual size).
+Do not use fit-to-page.
+Black outlines are intentional — do not boost contrast or lighten them.
+Left binding margin is already 16 mm. Do not crop it.
+Coil / spiral binding on the left.
+
+1. 0_cover_COLOR.pdf
+   Color cover (card stock optional).
+
+2. 1_pages_BW.pdf
+   Black-and-white, SINGLE-SIDED.
+   Paper 160–200 gsm, matte.
+   Starts with contents, then numbered art pages.
+
+3. 2_answers_COLOR.pdf
+   Color answer thumbnails (end of book or separate).
+
+4. 3_palettes_COLOR.pdf
+   Color palettes — bind at the end of the book.
+   Dashed blocks can be cut out and kept next to the page being colored.
+
+Pictures: 43.
+Quality report: BOOK_REPORT.md

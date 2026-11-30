@@ -1,0 +1,491 @@
+{
+  "carvedCells": 25,
+  "cellsAfter": 465,
+  "paletteColors": 23,
+  "microRegionsDetected": 30,
+  "microRegions": [
+    {
+      "area": 52,
+      "meanDelta": 32.1,
+      "eccentricity": 0.993,
+      "kind": "ribbon",
+      "bbox": [
+        1207,
+        1260,
+        1220,
+        1281
+      ],
+      "centroid": [
+        1212,
+        1268
+      ]
+    },
+    {
+      "area": 11,
+      "meanDelta": 29.01,
+      "eccentricity": 0.989,
+      "kind": "dot",
+      "bbox": [
+        1070,
+        1314,
+        1074,
+        1322
+      ],
+      "centroid": [
+        1071,
+        1317
+      ]
+    },
+    {
+      "area": 11,
+      "meanDelta": 28.64,
+      "eccentricity": 0.986,
+      "kind": "dot",
+      "bbox": [
+        440,
+        671,
+        447,
+        676
+      ],
+      "centroid": [
+        442,
+        672
+      ]
+    },
+    {
+      "area": 62,
+      "meanDelta": 28.08,
+      "eccentricity": 0.999,
+      "kind": "ribbon",
+      "bbox": [
+        985,
+        1192,
+        1018,
+        1217
+      ],
+      "centroid": [
+        1001,
+        1204
+      ]
+    },
+    {
+      "area": 26,
+      "meanDelta": 27.61,
+      "eccentricity": 0.998,
+      "kind": "dot",
+      "bbox": [
+        1224,
+        1289,
+        1232,
+        1308
+      ],
+      "centroid": [
+        1227,
+        1297
+      ]
+    },
+    {
+      "area": 16,
+      "meanDelta": 26.39,
+      "eccentricity": 0.99,
+      "kind": "dot",
+      "bbox": [
+        1018,
+        1185,
+        1027,
+        1192
+      ],
+      "centroid": [
+        1022,
+        1188
+      ]
+    },
+    {
+      "area": 13,
+      "meanDelta": 25.92,
+      "eccentricity": 0.994,
+      "kind": "dot",
+      "bbox": [
+        1232,
+        1308,
+        1235,
+        1319
+      ],
+      "centroid": [
+        1233,
+        1312
+      ]
+    },
+    {
+      "area": 83,
+      "meanDelta": 25.89,
+      "eccentricity": 0.998,
+      "kind": "ribbon",
+      "bbox": [
+        1238,
+        1058,
+        1248,
+        1104
+      ],
+      "centroid": [
+        1243,
+        1080
+      ]
+    },
+    {
+      "area": 14,
+      "meanDelta": 25.83,
+      "eccentricity": 0.944,
+      "kind": "dot",
+      "bbox": [
+        1055,
+        1355,
+        1058,
+        1362
+      ],
+      "centroid": [
+        1056,
+        1358
+      ]
+    },
+    {
+      "area": 24,
+      "meanDelta": 24.98,
+      "eccentricity": 0.997,
+      "kind": "dot",
+      "bbox": [
+        1053,
+        739,
+        1061,
+        755
+      ],
+      "centroid": [
+        1056,
+        746
+      ]
+    },
+    {
+      "area": 23,
+      "meanDelta": 24.54,
+      "eccentricity": 0.987,
+      "kind": "dot",
+      "bbox": [
+        517,
+        359,
+        528,
+        370
+      ],
+      "centroid": [
+        522,
+        364
+      ]
+    },
+    {
+      "area": 23,
+      "meanDelta": 24.08,
+      "eccentricity": 0.98,
+      "kind": "dot",
+      "bbox": [
+        1069,
+        1530,
+        1076,
+        1541
+      ],
+      "centroid": [
+        1071,
+        1535
+      ]
+    },
+    {
+      "area": 15,
+      "meanDelta": 23.93,
+      "eccentricity": 0.973,
+      "kind": "dot",
+      "bbox": [
+        884,
+        1324,
+        888,
+        1333
+      ],
+      "centroid": [
+        885,
+        1328
+      ]
+    },
+    {
+      "area": 33,
+      "meanDelta": 23.9,
+      "eccentricity": 0.99,
+      "kind": "dot",
+      "bbox": [
+        1236,
+        1325,
+        1239,
+        1345
+      ],
+      "centroid": [
+        1236,
+        1334
+      ]
+    },
+    {
+      "area": 10,
+      "meanDelta": 23.77,
+      "eccentricity": 0.87,
+      "kind": "dot",
+      "bbox": [
+        1269,
+        1020,
+        1274,
+        1024
+      ],
+      "centroid": [
+        1271,
+        1021
+      ]
+    },
+    {
+      "area": 13,
+      "meanDelta": 23.76,
+      "eccentricity": 0.953,
+      "kind": "dot",
+      "bbox": [
+        890,
+        1313,
+        895,
+        1320
+      ],
+      "centroid": [
+        891,
+        1316
+      ]
+    },
+    {
+      "area": 52,
+      "meanDelta": 23.38,
+      "eccentricity": 0.999,
+      "kind": "ribbon",
+      "bbox": [
+        507,
+        2027,
+        532,
+        2054
+      ],
+      "centroid": [
+        519,
+        2040
+      ]
+    },
+    {
+      "area": 9,
+      "meanDelta": 23.32,
+      "eccentricity": 1.0,
+      "kind": "dot",
+      "bbox": [
+        628,
+        2057,
+        637,
+        2058
+      ],
+      "centroid": [
+        632,
+        2057
+      ]
+    },
+    {
+      "area": 17,
+      "meanDelta": 23.06,
+      "eccentricity": 1.0,
+      "kind": "dot",
+      "bbox": [
+        430,
+        536,
+        447,
+        537
+      ],
+      "centroid": [
+        438,
+        536
+      ]
+    },
+    {
+      "area": 9,
+      "meanDelta": 22.87,
+      "eccentricity": 0.922,
+      "kind": "dot",
+      "bbox": [
+        328,
+        1776,
+        331,
+        1781
+      ],
+      "centroid": [
+        328,
+        1778
+      ]
+    },
+    {
+      "area": 33,
+      "meanDelta": 22.81,
+      "eccentricity": 0.994,
+      "kind": "dot",
+      "bbox": [
+        1050,
+        1355,
+        1055,
+        1372
+      ],
+      "centroid": [
+        1051,
+        1362
+      ]
+    },
+    {
+      "area": 10,
+      "meanDelta": 22.75,
+      "eccentricity": 0.985,
+      "kind": "dot",
+      "bbox": [
+        693,
+        2018,
+        698,
+        2024
+      ],
+      "centroid": [
+        695,
+        2020
+      ]
+    },
+    {
+      "area": 11,
+      "meanDelta": 22.42,
+      "eccentricity": 0.98,
+      "kind": "dot",
+      "bbox": [
+        472,
+        453,
+        475,
+        462
+      ],
+      "centroid": [
+        472,
+        456
+      ]
+    },
+    {
+      "area": 15,
+      "meanDelta": 22.31,
+      "eccentricity": 0.993,
+      "kind": "dot",
+      "bbox": [
+        1528,
+        1337,
+        1536,
+        1345
+      ],
+      "centroid": [
+        1531,
+        1340
+      ]
+    },
+    {
+      "area": 12,
+      "meanDelta": 21.97,
+      "eccentricity": 0.946,
+      "kind": "dot",
+      "bbox": [
+        585,
+        1850,
+        591,
+        1855
+      ],
+      "centroid": [
+        587,
+        1851
+      ]
+    },
+    {
+      "area": 14,
+      "meanDelta": 21.66,
+      "eccentricity": 0.369,
+      "kind": "dot",
+      "bbox": [
+        1456,
+        447,
+        1461,
+        452
+      ],
+      "centroid": [
+        1457,
+        448
+      ]
+    },
+    {
+      "area": 26,
+      "meanDelta": 21.51,
+      "eccentricity": 0.991,
+      "kind": "dot",
+      "bbox": [
+        1051,
+        1367,
+        1055,
+        1382
+      ],
+      "centroid": [
+        1052,
+        1374
+      ]
+    },
+    {
+      "area": 20,
+      "meanDelta": 21.3,
+      "eccentricity": 0.981,
+      "kind": "dot",
+      "bbox": [
+        440,
+        1221,
+        447,
+        1230
+      ],
+      "centroid": [
+        442,
+        1225
+      ]
+    },
+    {
+      "area": 74,
+      "meanDelta": 18.52,
+      "eccentricity": 0.999,
+      "kind": "ribbon",
+      "bbox": [
+        681,
+        1437,
+        684,
+        1488
+      ],
+      "centroid": [
+        682,
+        1461
+      ]
+    },
+    {
+      "area": 28,
+      "meanDelta": 17.7,
+      "eccentricity": 0.988,
+      "kind": "ribbon",
+      "bbox": [
+        1062,
+        1315,
+        1069,
+        1331
+      ],
+      "centroid": [
+        1064,
+        1322
+      ]
+    }
+  ],
+  "deltaThreshold": 10.0,
+  "minArea": 9,
+  "maxArea": 105
+}

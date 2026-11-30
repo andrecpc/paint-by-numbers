@@ -1,0 +1,75 @@
+{
+  "carvedCells": 4,
+  "cellsAfter": 353,
+  "paletteColors": 20,
+  "microRegionsDetected": 4,
+  "microRegions": [
+    {
+      "area": 19,
+      "meanDelta": 21.22,
+      "eccentricity": 0.998,
+      "kind": "dot",
+      "bbox": [
+        1363,
+        505,
+        1381,
+        507
+      ],
+      "centroid": [
+        1371,
+        505
+      ]
+    },
+    {
+      "area": 10,
+      "meanDelta": 20.48,
+      "eccentricity": 0.951,
+      "kind": "dot",
+      "bbox": [
+        705,
+        1759,
+        711,
+        1761
+      ],
+      "centroid": [
+        707,
+        1759
+      ]
+    },
+    {
+      "area": 20,
+      "meanDelta": 20.41,
+      "eccentricity": 1.0,
+      "kind": "dot",
+      "bbox": [
+        1338,
+        558,
+        1339,
+        578
+      ],
+      "centroid": [
+        1338,
+        567
+      ]
+    },
+    {
+      "area": 15,
+      "meanDelta": 20.37,
+      "eccentricity": 0.942,
+      "kind": "dot",
+      "bbox": [
+        696,
+        1765,
+        700,
+        1772
+      ],
+      "centroid": [
+        697,
+        1768
+      ]
+    }
+  ],
+  "deltaThreshold": 10.0,
+  "minArea": 9,
+  "maxArea": 105
+}

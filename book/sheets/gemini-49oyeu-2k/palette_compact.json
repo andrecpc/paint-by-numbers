@@ -1,0 +1,82 @@
+{
+  "slug": "gemini-49oyeu-2k",
+  "steps": [
+    {
+      "step": "prune_tiny",
+      "pruned": [
+        {
+          "oldIndex": 3,
+          "oldRgb": [
+            138,
+            36,
+            37
+          ],
+          "areaFrac": 0.0018137168441761074,
+          "area": 6684.0,
+          "toIndex": 2,
+          "toRgb": [
+            202,
+            34,
+            40
+          ],
+          "de": 12.799511905529029
+        },
+        {
+          "oldIndex": 10,
+          "oldRgb": [
+            177,
+            91,
+            43
+          ],
+          "areaFrac": 0.0014042466589783598,
+          "area": 5175.0,
+          "toIndex": 2,
+          "toRgb": [
+            202,
+            34,
+            40
+          ],
+          "de": 15.15399380972841
+        },
+        {
+          "oldIndex": 15,
+          "oldRgb": [
+            243,
+            87,
+            16
+          ],
+          "areaFrac": 9.741537209144563e-05,
+          "area": 359.0,
+          "toIndex": 5,
+          "toRgb": [
+            252,
+            112,
+            26
+          ],
+          "de": 6.369222497975839
+        }
+      ],
+      "oldCount": 16,
+      "newCount": 13,
+      "massIndexes": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11
+      ],
+      "tinyFrac": 0.002,
+      "massFrac": 0.01,
+      "mode": "prune_tiny"
+    }
+  ],
+  "oldColors": 16,
+  "newColors": 13,
+  "reducedBy": 3,
+  "changed": true
+}
