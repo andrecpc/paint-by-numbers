@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "input": "sources\\gemini_generated\\next-01.jpg",
+  "input": "sources/gemini_generated/next-01.jpg",
   "width": 1792,
   "height": 2400,
   "cells": 573,
@@ -14,7 +14,7 @@
   "unprotectedBelowSizeThreshold": 0,
   "protectedCells": 52,
   "invisibleCells": 0,
-  "protectionMask": "results\\gemini-1box-2k-pass1\\lost_detail_mask.png",
+  "protectionMask": "results/gemini-1box-2k-pass1/lost_detail_mask.png",
   "inkMode": "outline",
   "inkThreshold": 42,
   "inkStrokeRadius": 8.2,

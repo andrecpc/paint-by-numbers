@@ -1029,5 +1029,5 @@
       ]
     }
   ],
-  "mask": "C:\\Users\\a.pedchenko\\Downloads\\prototype\\prototype\\results\\gemini-m4158x-2k\\lost_detail_mask.png"
+  "mask": "results/gemini-m4158x-2k/lost_detail_mask.png"
 }

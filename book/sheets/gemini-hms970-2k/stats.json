@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "input": "C:\\Users\\a.pedchenko\\Downloads\\prototype\\prototype\\sources\\gemini_generated\\Gemini_Generated_Image_hms970hms970hms9.jfif",
+  "input": "sources/gemini_generated/Gemini_Generated_Image_hms970hms970hms9.jfif",
   "width": 1792,
   "height": 2400,
   "cells": 257,
@@ -14,7 +14,7 @@
   "unprotectedBelowSizeThreshold": 0,
   "protectedCells": 49,
   "invisibleCells": 0,
-  "protectionMask": "C:\\Users\\a.pedchenko\\Downloads\\prototype\\prototype\\results\\gemini-hms970-2k-pass1\\lost_detail_mask.png",
+  "protectionMask": "results/gemini-hms970-2k-pass1/lost_detail_mask.png",
   "inkMode": "outline",
   "inkThreshold": 42,
   "inkStrokeRadius": 8.2,

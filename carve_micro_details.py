@@ -24,6 +24,7 @@ from cell_engine import (
     render_lines,
     topology_errors,
 )
+from repo_paths import ROOT
 
 
 def load_rgb(path: Path) -> np.ndarray:
@@ -132,6 +133,8 @@ def carve(folder: Path, unit: float = 2.0, delta_threshold: float = 10.0,
     meta = json.loads((folder / "regions.json").read_text(encoding="utf-8"))
     stats = meta["stats"]
     src_path = Path(stats["input"])
+    if not src_path.is_absolute():
+        src_path = ROOT / src_path
     source = load_rgb(src_path)
     flat_path = folder / "color_flat.png"
     if not flat_path.exists():

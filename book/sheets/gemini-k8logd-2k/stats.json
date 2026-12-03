@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "input": "C:\\Users\\a.pedchenko\\Downloads\\prototype\\prototype\\sources\\gemini_generated\\Gemini_Generated_Image_k8logdk8logdk8lo.jfif",
+  "input": "sources/gemini_generated/Gemini_Generated_Image_k8logdk8logdk8lo.jfif",
   "width": 1792,
   "height": 2400,
   "cells": 356,
@@ -14,7 +14,7 @@
   "unprotectedBelowSizeThreshold": 0,
   "protectedCells": 35,
   "invisibleCells": 0,
-  "protectionMask": "C:\\Users\\a.pedchenko\\Downloads\\prototype\\prototype\\results\\gemini-k8logd-2k-pass1\\lost_detail_mask.png",
+  "protectionMask": "results/gemini-k8logd-2k-pass1/lost_detail_mask.png",
   "inkMode": "outline",
   "inkThreshold": 42,
   "inkStrokeRadius": 8.2,

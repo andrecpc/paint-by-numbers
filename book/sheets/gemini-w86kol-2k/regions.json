@@ -1,1 +1,6502 @@
-{"palette": [[181, 125, 154], [227, 35, 124], [248, 234, 201], [226, 170, 38], [46, 34, 96], [76, 143, 98], [44, 67, 151], [65, 150, 151], [226, 44, 97], [232, 55, 72], [236, 96, 156], [196, 34, 114], [192, 53, 76], [204, 95, 144]], "regions": [{"id": 1, "paletteIndex": 0, "area": 65781, "visibleArea": 62895, "maxInteriorRadius": 69.03, "anchor": [70, 70], "protected": false, "bbox": [0, 0, 439, 421]}, {"id": 2, "paletteIndex": 11, "area": 594, "visibleArea": 42, "maxInteriorRadius": 3.0, "anchor": [443, 5], "protected": false, "bbox": [369, 0, 448, 80]}, {"id": 3, "paletteIndex": 1, "area": 88070, "visibleArea": 83191, "maxInteriorRadius": 75.66, "anchor": [117, 422], "protected": false, "bbox": [0, 0, 623, 640]}, {"id": 4, "paletteIndex": 11, "area": 1641, "visibleArea": 94, "maxInteriorRadius": 3.16, "anchor": [628, 4], "protected": false, "bbox": [426, 0, 634, 211]}, {"id": 5, "paletteIndex": 6, "area": 133032, "visibleArea": 124267, "maxInteriorRadius": 79.91, "anchor": [84, 686], "protected": false, "bbox": [0, 0, 890, 881]}, {"id": 6, "paletteIndex": 3, "area": 67613, "visibleArea": 63093, "maxInteriorRadius": 84.5, "anchor": [882, 143], "protected": false, "bbox": [575, 0, 1143, 433]}, {"id": 7, "paletteIndex": 3, "area": 13484, "visibleArea": 4587, "maxInteriorRadius": 5.39, "anchor": [702, 439], "protected": false, "bbox": [558, 0, 1155, 454]}, {"id": 8, "paletteIndex": 0, "area": 44505, "visibleArea": 41527, "maxInteriorRadius": 72.12, "anchor": [1217, 118], "protected": false, "bbox": [1087, 0, 1641, 243]}, {"id": 9, "paletteIndex": 11, "area": 280, "visibleArea": 37, "maxInteriorRadius": 2.24, "anchor": [1645, 3], "protected": false, "bbox": [1617, 0, 1650, 40]}, {"id": 10, "paletteIndex": 11, "area": 2728, "visibleArea": 198, "maxInteriorRadius": 2.24, "anchor": [1788, 148], "protected": false, "bbox": [1549, 0, 1792, 380]}, {"id": 11, "paletteIndex": 1, "area": 62344, "visibleArea": 58459, "maxInteriorRadius": 93.34, "anchor": [1688, 106], "protected": false, "bbox": [1339, 4, 1790, 372]}, {"id": 12, "paletteIndex": 0, "area": 40882, "visibleArea": 35955, "maxInteriorRadius": 39.0, "anchor": [1046, 175], "protected": false, "bbox": [859, 5, 1222, 596]}, {"id": 13, "paletteIndex": 0, "area": 22023, "visibleArea": 20209, "maxInteriorRadius": 59.0, "anchor": [1497, 65], "protected": false, "bbox": [1369, 5, 1642, 184]}, {"id": 14, "paletteIndex": 11, "area": 4606, "visibleArea": 1125, "maxInteriorRadius": 3.61, "anchor": [1347, 329], "protected": false, "bbox": [1325, 35, 1618, 338]}, {"id": 15, "paletteIndex": 4, "area": 29705, "visibleArea": 27869, "maxInteriorRadius": 66.4, "anchor": [180, 158], "protected": false, "bbox": [92, 71, 327, 300]}, {"id": 16, "paletteIndex": 2, "area": 33019, "visibleArea": 30768, "maxInteriorRadius": 70.29, "anchor": [1356, 188], "protected": false, "bbox": [1182, 78, 1465, 326]}, {"id": 17, "paletteIndex": 11, "area": 2514, "visibleArea": 802, "maxInteriorRadius": 2.0, "anchor": [568, 147], "protected": false, "bbox": [565, 97, 679, 212]}, {"id": 18, "paletteIndex": 1, "area": 7789, "visibleArea": 7009, "maxInteriorRadius": 46.1, "anchor": [621, 153], "protected": false, "bbox": [572, 105, 672, 204]}, {"id": 19, "paletteIndex": 3, "area": 7214, "visibleArea": 2204, "maxInteriorRadius": 5.66, "anchor": [1785, 165], "protected": false, "bbox": [1499, 153, 1792, 579]}, {"id": 20, "paletteIndex": 3, "area": 46743, "visibleArea": 44101, "maxInteriorRadius": 67.88, "anchor": [1680, 362], "protected": false, "bbox": [1519, 172, 1785, 566]}, {"id": 21, "paletteIndex": 3, "area": 4140, "visibleArea": 1068, "maxInteriorRadius": 4.47, "anchor": [242, 378], "protected": false, "bbox": [220, 187, 425, 388]}, {"id": 22, "paletteIndex": 3, "area": 16083, "visibleArea": 14657, "maxInteriorRadius": 42.43, "anchor": [293, 266], "protected": false, "bbox": [227, 194, 410, 372]}, {"id": 23, "paletteIndex": 11, "area": 4323, "visibleArea": 1515, "maxInteriorRadius": 2.83, "anchor": [1180, 273], "protected": false, "bbox": [993, 203, 1186, 371]}, {"id": 24, "paletteIndex": 7, "area": 30461, "visibleArea": 27879, "maxInteriorRadius": 49.65, "anchor": [1404, 361], "protected": false, "bbox": [1264, 204, 1558, 541]}, {"id": 25, "paletteIndex": 5, "area": 26849, "visibleArea": 24814, "maxInteriorRadius": 55.46, "anchor": [1486, 443], "protected": false, "bbox": [1396, 205, 1577, 535]}, {"id": 26, "paletteIndex": 7, "area": 22794, "visibleArea": 20776, "maxInteriorRadius": 47.76, "anchor": [774, 441], "protected": false, "bbox": [716, 210, 847, 533]}, {"id": 27, "paletteIndex": 0, "area": 29401, "visibleArea": 27588, "maxInteriorRadius": 67.18, "anchor": [379, 353], "protected": false, "bbox": [242, 211, 470, 441]}, {"id": 28, "paletteIndex": 5, "area": 23191, "visibleArea": 20867, "maxInteriorRadius": 41.98, "anchor": [851, 371], "protected": false, "bbox": [739, 211, 957, 548]}, {"id": 29, "paletteIndex": 1, "area": 19684, "visibleArea": 18370, "maxInteriorRadius": 61.07, "anchor": [1109, 279], "protected": false, "bbox": [1001, 211, 1176, 362]}, {"id": 30, "paletteIndex": 11, "area": 14568, "visibleArea": 13359, "maxInteriorRadius": 53.6, "anchor": [1238, 301], "protected": false, "bbox": [1161, 240, 1320, 388]}, {"id": 31, "paletteIndex": 11, "area": 5671, "visibleArea": 4724, "maxInteriorRadius": 23.26, "anchor": [989, 326], "protected": false, "bbox": [943, 270, 1073, 381]}, {"id": 32, "paletteIndex": 10, "area": 1670, "visibleArea": 1230, "maxInteriorRadius": 12.65, "anchor": [947, 333], "protected": false, "bbox": [928, 277, 968, 351]}, {"id": 33, "paletteIndex": 13, "area": 3011, "visibleArea": 953, "maxInteriorRadius": 5.0, "anchor": [662, 493], "protected": false, "bbox": [612, 315, 696, 506]}, {"id": 34, "paletteIndex": 10, "area": 6327, "visibleArea": 5413, "maxInteriorRadius": 25.5, "anchor": [650, 362], "protected": false, "bbox": [620, 322, 688, 486]}, {"id": 35, "paletteIndex": 11, "area": 5263, "visibleArea": 4369, "maxInteriorRadius": 25.55, "anchor": [1299, 362], "protected": false, "bbox": [1201, 325, 1346, 403]}, {"id": 36, "paletteIndex": 11, "area": 2461, "visibleArea": 676, "maxInteriorRadius": 5.1, "anchor": [596, 361], "protected": false, "bbox": [456, 334, 613, 419]}, {"id": 37, "paletteIndex": 10, "area": 6746, "visibleArea": 5670, "maxInteriorRadius": 29.0, "anchor": [1269, 421], "protected": false, "bbox": [1218, 339, 1353, 471]}, {"id": 38, "paletteIndex": 11, "area": 3448, "visibleArea": 2659, "maxInteriorRadius": 14.32, "anchor": [517, 382], "protected": false, "bbox": [462, 342, 590, 408]}, {"id": 39, "paletteIndex": 13, "area": 2814, "visibleArea": 666, "maxInteriorRadius": 4.0, "anchor": [1112, 416], "protected": false, "bbox": [934, 347, 1121, 439]}, {"id": 40, "paletteIndex": 3, "area": 4090, "visibleArea": 3411, "maxInteriorRadius": 25.55, "anchor": [1135, 379], "protected": false, "bbox": [1081, 348, 1193, 412]}, {"id": 41, "paletteIndex": 3, "area": 1743, "visibleArea": 350, "maxInteriorRadius": 3.0, "anchor": [1076, 377], "protected": false, "bbox": [1070, 349, 1202, 420]}, {"id": 42, "paletteIndex": 10, "area": 6134, "visibleArea": 5172, "maxInteriorRadius": 25.06, "anchor": [1003, 395], "protected": false, "bbox": [941, 354, 1107, 428]}, {"id": 43, "paletteIndex": 13, "area": 4662, "visibleArea": 1390, "maxInteriorRadius": 5.0, "anchor": [577, 588], "protected": false, "bbox": [467, 367, 657, 596]}, {"id": 44, "paletteIndex": 2, "area": 14860, "visibleArea": 13503, "maxInteriorRadius": 45.97, "anchor": [1745, 475], "protected": false, "bbox": [1653, 368, 1792, 605]}, {"id": 45, "paletteIndex": 10, "area": 23326, "visibleArea": 21756, "maxInteriorRadius": 58.73, "anchor": [581, 449], "protected": false, "bbox": [474, 374, 648, 584]}, {"id": 46, "paletteIndex": 13, "area": 3198, "visibleArea": 929, "maxInteriorRadius": 3.0, "anchor": [1022, 437], "protected": false, "bbox": [1015, 396, 1241, 498]}, {"id": 47, "paletteIndex": 11, "area": 1907, "visibleArea": 37, "maxInteriorRadius": 2.83, "anchor": [3, 643], "protected": false, "bbox": [0, 401, 253, 648]}, {"id": 48, "paletteIndex": 13, "area": 2608, "visibleArea": 860, "maxInteriorRadius": 6.32, "anchor": [497, 413], "protected": false, "bbox": [408, 404, 516, 527]}, {"id": 49, "paletteIndex": 10, "area": 12039, "visibleArea": 10808, "maxInteriorRadius": 31.78, "anchor": [1172, 446], "protected": false, "bbox": [1027, 405, 1239, 491]}, {"id": 50, "paletteIndex": 10, "area": 4143, "visibleArea": 3422, "maxInteriorRadius": 20.25, "anchor": [438, 494], "protected": false, "bbox": [414, 416, 490, 519]}, {"id": 51, "paletteIndex": 0, "area": 8169, "visibleArea": 6729, "maxInteriorRadius": 23.41, "anchor": [711, 553], "protected": false, "bbox": [668, 434, 754, 659]}, {"id": 52, "paletteIndex": 11, "area": 1931, "visibleArea": 472, "maxInteriorRadius": 3.0, "anchor": [411, 526], "protected": false, "bbox": [350, 446, 419, 571]}, {"id": 53, "paletteIndex": 11, "area": 3468, "visibleArea": 2794, "maxInteriorRadius": 18.38, "anchor": [381, 525], "protected": false, "bbox": [357, 453, 411, 561]}, {"id": 54, "paletteIndex": 6, "area": 13110, "visibleArea": 10739, "maxInteriorRadius": 19.42, "anchor": [1244, 488], "protected": false, "bbox": [1123, 458, 1271, 726]}, {"id": 55, "paletteIndex": 2, "area": 6972, "visibleArea": 6129, "maxInteriorRadius": 28.16, "anchor": [876, 524], "protected": false, "bbox": [844, 462, 912, 607]}, {"id": 56, "paletteIndex": 2, "area": 8608, "visibleArea": 7648, "maxInteriorRadius": 32.89, "anchor": [958, 532], "protected": false, "bbox": [905, 465, 1003, 610]}, {"id": 57, "paletteIndex": 5, "area": 16230, "visibleArea": 14364, "maxInteriorRadius": 41.23, "anchor": [626, 576], "protected": false, "bbox": [502, 480, 695, 682]}, {"id": 58, "paletteIndex": 2, "area": 6039, "visibleArea": 5180, "maxInteriorRadius": 23.77, "anchor": [822, 541], "protected": false, "bbox": [787, 487, 872, 621]}, {"id": 59, "paletteIndex": 12, "area": 4177, "visibleArea": 1310, "maxInteriorRadius": 4.0, "anchor": [1262, 665], "protected": false, "bbox": [1239, 494, 1353, 685]}, {"id": 60, "paletteIndex": 5, "area": 4631, "visibleArea": 3671, "maxInteriorRadius": 17.12, "anchor": [1117, 517], "protected": false, "bbox": [1090, 495, 1151, 663]}, {"id": 61, "paletteIndex": 6, "area": 711, "visibleArea": 86, "maxInteriorRadius": 2.0, "anchor": [1220, 501], "protected": false, "bbox": [1143, 497, 1227, 571]}, {"id": 62, "paletteIndex": 12, "area": 3596, "visibleArea": 1197, "maxInteriorRadius": 3.61, "anchor": [1354, 645], "protected": false, "bbox": [1332, 498, 1474, 653]}, {"id": 63, "paletteIndex": 0, "area": 21393, "visibleArea": 19881, "maxInteriorRadius": 62.23, "anchor": [1647, 593], "protected": false, "bbox": [1566, 500, 1733, 705]}, {"id": 64, "paletteIndex": 9, "area": 8866, "visibleArea": 7596, "maxInteriorRadius": 32.39, "anchor": [1292, 578], "protected": false, "bbox": [1246, 501, 1340, 673]}, {"id": 65, "paletteIndex": 7, "area": 12288, "visibleArea": 11060, "maxInteriorRadius": 39.81, "anchor": [1164, 626], "protected": false, "bbox": [1119, 506, 1225, 711]}, {"id": 66, "paletteIndex": 9, "area": 13373, "visibleArea": 12282, "maxInteriorRadius": 53.0, "anchor": [1403, 564], "protected": false, "bbox": [1339, 506, 1466, 640]}, {"id": 67, "paletteIndex": 2, "area": 5234, "visibleArea": 4328, "maxInteriorRadius": 24.41, "anchor": [768, 551], "protected": false, "bbox": [734, 517, 848, 634]}, {"id": 68, "paletteIndex": 2, "area": 7138, "visibleArea": 6151, "maxInteriorRadius": 27.46, "anchor": [1022, 564], "protected": false, "bbox": [937, 518, 1077, 629]}, {"id": 69, "paletteIndex": 13, "area": 3896, "visibleArea": 1152, "maxInteriorRadius": 5.0, "anchor": [555, 596], "protected": false, "bbox": [343, 523, 570, 660]}, {"id": 70, "paletteIndex": 12, "area": 3381, "visibleArea": 1091, "maxInteriorRadius": 3.0, "anchor": [1498, 532], "protected": false, "bbox": [1446, 526, 1580, 696]}, {"id": 71, "paletteIndex": 0, "area": 10230, "visibleArea": 9330, "maxInteriorRadius": 53.67, "anchor": [181, 583], "protected": false, "bbox": [124, 527, 238, 642]}, {"id": 72, "paletteIndex": 10, "area": 15746, "visibleArea": 14478, "maxInteriorRadius": 56.57, "anchor": [449, 592], "protected": false, "bbox": [350, 529, 549, 651]}, {"id": 73, "paletteIndex": 9, "area": 11552, "visibleArea": 10483, "maxInteriorRadius": 48.01, "anchor": [1520, 614], "protected": false, "bbox": [1456, 536, 1572, 686]}, {"id": 74, "paletteIndex": 3, "area": 4727, "visibleArea": 890, "maxInteriorRadius": 5.0, "anchor": [456, 666], "protected": false, "bbox": [0, 544, 469, 888]}, {"id": 75, "paletteIndex": 4, "area": 29433, "visibleArea": 26859, "maxInteriorRadius": 61.52, "anchor": [1702, 719], "protected": false, "bbox": [1572, 550, 1792, 931]}, {"id": 76, "paletteIndex": 3, "area": 46010, "visibleArea": 41785, "maxInteriorRadius": 51.87, "anchor": [157, 815], "protected": false, "bbox": [0, 560, 450, 1037]}, {"id": 77, "paletteIndex": 2, "area": 7223, "visibleArea": 6344, "maxInteriorRadius": 28.3, "anchor": [751, 615], "protected": false, "bbox": [693, 579, 834, 662]}, {"id": 78, "paletteIndex": 2, "area": 8175, "visibleArea": 7252, "maxInteriorRadius": 29.41, "anchor": [1034, 625], "protected": false, "bbox": [944, 589, 1105, 661]}, {"id": 79, "paletteIndex": 6, "area": 84, "visibleArea": 16, "maxInteriorRadius": 2.0, "anchor": [1127, 597], "protected": false, "bbox": [1123, 594, 1134, 605]}, {"id": 80, "paletteIndex": 3, "area": 2708, "visibleArea": 897, "maxInteriorRadius": 2.24, "anchor": [904, 604], "protected": false, "bbox": [817, 600, 948, 712]}, {"id": 81, "paletteIndex": 3, "area": 7650, "visibleArea": 6830, "maxInteriorRadius": 35.34, "anchor": [882, 654], "protected": false, "bbox": [824, 609, 939, 703]}, {"id": 82, "paletteIndex": 11, "area": 3139, "visibleArea": 878, "maxInteriorRadius": 3.0, "anchor": [1280, 623], "protected": false, "bbox": [1265, 619, 1366, 811]}, {"id": 83, "paletteIndex": 4, "area": 8696, "visibleArea": 7037, "maxInteriorRadius": 19.24, "anchor": [1410, 718], "protected": false, "bbox": [1346, 626, 1490, 748]}, {"id": 84, "paletteIndex": 11, "area": 5451, "visibleArea": 4416, "maxInteriorRadius": 20.52, "anchor": [1330, 774], "protected": false, "bbox": [1273, 628, 1357, 801]}, {"id": 85, "paletteIndex": 6, "area": 10326, "visibleArea": 8928, "maxInteriorRadius": 27.29, "anchor": [568, 683], "protected": false, "bbox": [450, 633, 677, 718]}, {"id": 86, "paletteIndex": 13, "area": 2655, "visibleArea": 1989, "maxInteriorRadius": 16.97, "anchor": [1077, 665], "protected": false, "bbox": [1031, 633, 1098, 732]}, {"id": 87, "paletteIndex": 3, "area": 2721, "visibleArea": 2191, "maxInteriorRadius": 17.03, "anchor": [1429, 681], "protected": false, "bbox": [1387, 643, 1462, 705]}, {"id": 88, "paletteIndex": 2, "area": 5982, "visibleArea": 5208, "maxInteriorRadius": 26.68, "anchor": [739, 675], "protected": false, "bbox": [680, 644, 818, 705]}, {"id": 89, "paletteIndex": 6, "area": 821, "visibleArea": 166, "maxInteriorRadius": 2.83, "anchor": [1219, 730], "protected": false, "bbox": [1214, 645, 1267, 737]}, {"id": 90, "paletteIndex": 12, "area": 7785, "visibleArea": 3085, "maxInteriorRadius": 8.25, "anchor": [1471, 794], "protected": false, "bbox": [1301, 654, 1623, 815]}, {"id": 91, "paletteIndex": 6, "area": 128, "visibleArea": 29, "maxInteriorRadius": 2.0, "anchor": [501, 661], "protected": false, "bbox": [488, 655, 507, 665]}, {"id": 92, "paletteIndex": 6, "area": 441, "visibleArea": 106, "maxInteriorRadius": 3.0, "anchor": [681, 696], "protected": false, "bbox": [652, 655, 691, 703]}, {"id": 93, "paletteIndex": 2, "area": 4954, "visibleArea": 4050, "maxInteriorRadius": 24.74, "anchor": [990, 685], "protected": false, "bbox": [928, 655, 1075, 719]}, {"id": 94, "paletteIndex": 2, "area": 6163, "visibleArea": 5381, "maxInteriorRadius": 24.52, "anchor": [1119, 711], "protected": false, "bbox": [1092, 657, 1152, 796]}, {"id": 95, "paletteIndex": 6, "area": 420, "visibleArea": 58, "maxInteriorRadius": 2.0, "anchor": [451, 687], "protected": false, "bbox": [440, 658, 479, 700]}, {"id": 96, "paletteIndex": 2, "area": 6530, "visibleArea": 5680, "maxInteriorRadius": 26.25, "anchor": [1185, 728], "protected": false, "bbox": [1147, 663, 1224, 802]}, {"id": 97, "paletteIndex": 9, "area": 13307, "visibleArea": 12063, "maxInteriorRadius": 49.09, "anchor": [1550, 733], "protected": false, "bbox": [1471, 665, 1614, 807]}, {"id": 98, "paletteIndex": 2, "area": 5709, "visibleArea": 4858, "maxInteriorRadius": 27.2, "anchor": [965, 741], "protected": false, "bbox": [906, 677, 1017, 778]}, {"id": 99, "paletteIndex": 9, "area": 6744, "visibleArea": 5574, "maxInteriorRadius": 18.38, "anchor": [1351, 719], "protected": false, "bbox": [1308, 682, 1498, 785]}, {"id": 100, "paletteIndex": 2, "area": 6932, "visibleArea": 6011, "maxInteriorRadius": 25.81, "anchor": [1056, 732], "protected": false, "bbox": [1016, 683, 1118, 817]}, {"id": 101, "paletteIndex": 10, "area": 2436, "visibleArea": 1758, "maxInteriorRadius": 11.18, "anchor": [660, 709], "protected": false, "bbox": [608, 686, 721, 742]}, {"id": 102, "paletteIndex": 11, "area": 590, "visibleArea": 107, "maxInteriorRadius": 3.0, "anchor": [603, 698], "protected": false, "bbox": [587, 688, 662, 729]}, {"id": 103, "paletteIndex": 2, "area": 3616, "visibleArea": 2937, "maxInteriorRadius": 22.14, "anchor": [790, 720], "protected": false, "bbox": [728, 688, 833, 757]}, {"id": 104, "paletteIndex": 3, "area": 6274, "visibleArea": 2048, "maxInteriorRadius": 5.0, "anchor": [173, 749], "protected": false, "bbox": [0, 689, 372, 1047]}, {"id": 105, "paletteIndex": 5, "area": 18380, "visibleArea": 16625, "maxInteriorRadius": 43.57, "anchor": [418, 740], "protected": false, "bbox": [186, 694, 523, 800]}, {"id": 106, "paletteIndex": 2, "area": 6377, "visibleArea": 5529, "maxInteriorRadius": 28.18, "anchor": [912, 773], "protected": false, "bbox": [881, 696, 947, 836]}, {"id": 107, "paletteIndex": 5, "area": 705, "visibleArea": 426, "maxInteriorRadius": 8.06, "anchor": [719, 714], "protected": false, "bbox": [691, 700, 735, 731]}, {"id": 108, "paletteIndex": 6, "area": 394, "visibleArea": 73, "maxInteriorRadius": 2.0, "anchor": [523, 717], "protected": false, "bbox": [487, 701, 544, 722]}, {"id": 109, "paletteIndex": 11, "area": 5517, "visibleArea": 4354, "maxInteriorRadius": 16.55, "anchor": [697, 759], "protected": false, "bbox": [584, 705, 741, 828]}, {"id": 110, "paletteIndex": 2, "area": 3526, "visibleArea": 2780, "maxInteriorRadius": 17.72, "anchor": [807, 766], "protected": false, "bbox": [784, 707, 854, 827]}, {"id": 111, "paletteIndex": 2, "area": 5779, "visibleArea": 4997, "maxInteriorRadius": 24.17, "anchor": [854, 774], "protected": false, "bbox": [818, 707, 884, 841]}, {"id": 112, "paletteIndex": 6, "area": 231, "visibleArea": 100, "maxInteriorRadius": 4.0, "anchor": [1152, 716], "protected": false, "bbox": [1147, 708, 1162, 731]}, {"id": 113, "paletteIndex": 2, "area": 5020, "visibleArea": 4178, "maxInteriorRadius": 23.32, "anchor": [1245, 748], "protected": false, "bbox": [1171, 710, 1279, 817]}, {"id": 114, "paletteIndex": 1, "area": 1733, "visibleArea": 1330, "maxInteriorRadius": 16.0, "anchor": [563, 731], "protected": false, "bbox": [528, 711, 589, 754]}, {"id": 115, "paletteIndex": 11, "area": 527, "visibleArea": 100, "maxInteriorRadius": 2.83, "anchor": [523, 733], "protected": false, "bbox": [517, 712, 569, 756]}, {"id": 116, "paletteIndex": 4, "area": 2424, "visibleArea": 1691, "maxInteriorRadius": 11.31, "anchor": [1031, 770], "protected": false, "bbox": [985, 713, 1078, 806]}, {"id": 117, "paletteIndex": 11, "area": 1400, "visibleArea": 564, "maxInteriorRadius": 5.0, "anchor": [725, 749], "protected": false, "bbox": [680, 721, 764, 784]}, {"id": 118, "paletteIndex": 10, "area": 3831, "visibleArea": 2894, "maxInteriorRadius": 12.0, "anchor": [789, 821], "protected": false, "bbox": [757, 727, 805, 898]}, {"id": 119, "paletteIndex": 11, "area": 1046, "visibleArea": 21, "maxInteriorRadius": 2.24, "anchor": [1788, 732], "protected": false, "bbox": [1642, 728, 1792, 870]}, {"id": 120, "paletteIndex": 11, "area": 4463, "visibleArea": 3575, "maxInteriorRadius": 18.0, "anchor": [756, 834], "protected": false, "bbox": [729, 729, 777, 900]}, {"id": 121, "paletteIndex": 11, "area": 2682, "visibleArea": 658, "maxInteriorRadius": 4.12, "anchor": [540, 753], "protected": false, "bbox": [416, 736, 551, 873]}, {"id": 122, "paletteIndex": 11, "area": 325, "visibleArea": 90, "maxInteriorRadius": 3.0, "anchor": [593, 745], "protected": false, "bbox": [584, 736, 619, 754]}, {"id": 123, "paletteIndex": 1, "area": 18518, "visibleArea": 16854, "maxInteriorRadius": 50.21, "anchor": [1740, 853], "protected": false, "bbox": [1636, 736, 1792, 1021]}, {"id": 124, "paletteIndex": 13, "area": 2131, "visibleArea": 459, "maxInteriorRadius": 3.16, "anchor": [674, 772], "protected": false, "bbox": [560, 743, 682, 843]}, {"id": 125, "paletteIndex": 11, "area": 5002, "visibleArea": 4083, "maxInteriorRadius": 18.87, "anchor": [446, 830], "protected": false, "bbox": [424, 744, 535, 866]}, {"id": 126, "paletteIndex": 5, "area": 19264, "visibleArea": 17622, "maxInteriorRadius": 51.08, "anchor": [362, 827], "protected": false, "bbox": [180, 746, 439, 893]}, {"id": 127, "paletteIndex": 4, "area": 206, "visibleArea": 80, "maxInteriorRadius": 4.12, "anchor": [1278, 758], "protected": false, "bbox": [1269, 749, 1288, 766]}, {"id": 128, "paletteIndex": 10, "area": 3266, "visibleArea": 2670, "maxInteriorRadius": 20.88, "anchor": [636, 775], "protected": false, "bbox": [600, 750, 669, 834]}, {"id": 129, "paletteIndex": 10, "area": 2735, "visibleArea": 2036, "maxInteriorRadius": 15.56, "anchor": [524, 790], "protected": false, "bbox": [489, 754, 592, 830]}, {"id": 130, "paletteIndex": 2, "area": 5241, "visibleArea": 4462, "maxInteriorRadius": 24.33, "anchor": [1261, 799], "protected": false, "bbox": [1186, 763, 1309, 838]}, {"id": 131, "paletteIndex": 11, "area": 2529, "visibleArea": 724, "maxInteriorRadius": 3.61, "anchor": [610, 814], "protected": false, "bbox": [492, 767, 618, 886]}, {"id": 132, "paletteIndex": 2, "area": 8339, "visibleArea": 7412, "maxInteriorRadius": 30.59, "anchor": [993, 806], "protected": false, "bbox": [938, 771, 1095, 849]}, {"id": 133, "paletteIndex": 11, "area": 2325, "visibleArea": 665, "maxInteriorRadius": 5.0, "anchor": [1491, 818], "protected": false, "bbox": [1351, 774, 1501, 848]}, {"id": 134, "paletteIndex": 13, "area": 3640, "visibleArea": 1016, "maxInteriorRadius": 2.24, "anchor": [739, 913], "protected": false, "bbox": [617, 775, 745, 991]}, {"id": 135, "paletteIndex": 11, "area": 4634, "visibleArea": 3842, "maxInteriorRadius": 20.52, "anchor": [526, 848], "protected": false, "bbox": [502, 777, 606, 875]}, {"id": 136, "paletteIndex": 13, "area": 654, "visibleArea": 71, "maxInteriorRadius": 3.0, "anchor": [492, 834], "protected": false, "bbox": [488, 778, 559, 843]}, {"id": 137, "paletteIndex": 7, "area": 18395, "visibleArea": 15713, "maxInteriorRadius": 29.07, "anchor": [1407, 880], "protected": false, "bbox": [1258, 779, 1677, 1028]}, {"id": 138, "paletteIndex": 5, "area": 29173, "visibleArea": 26363, "maxInteriorRadius": 44.0, "anchor": [1476, 932], "protected": false, "bbox": [1248, 783, 1683, 1054]}, {"id": 139, "paletteIndex": 10, "area": 15405, "visibleArea": 14168, "maxInteriorRadius": 53.37, "anchor": [680, 899], "protected": false, "bbox": [624, 784, 737, 982]}, {"id": 140, "paletteIndex": 4, "area": 5391, "visibleArea": 4417, "maxInteriorRadius": 22.36, "anchor": [895, 850], "protected": false, "bbox": [856, 785, 946, 944]}, {"id": 141, "paletteIndex": 11, "area": 4207, "visibleArea": 3512, "maxInteriorRadius": 21.0, "anchor": [1428, 818], "protected": false, "bbox": [1362, 787, 1485, 841]}, {"id": 142, "paletteIndex": 3, "area": 2226, "visibleArea": 700, "maxInteriorRadius": 3.0, "anchor": [1151, 891], "protected": false, "bbox": [1091, 793, 1195, 896]}, {"id": 143, "paletteIndex": 3, "area": 6000, "visibleArea": 5320, "maxInteriorRadius": 38.18, "anchor": [1144, 844], "protected": false, "bbox": [1099, 801, 1187, 887]}, {"id": 144, "paletteIndex": 5, "area": 1349, "visibleArea": 977, "maxInteriorRadius": 13.93, "anchor": [1341, 824], "protected": false, "bbox": [1320, 801, 1365, 854]}, {"id": 145, "paletteIndex": 4, "area": 972, "visibleArea": 652, "maxInteriorRadius": 11.18, "anchor": [1311, 818], "protected": false, "bbox": [1276, 802, 1328, 835]}, {"id": 146, "paletteIndex": 3, "area": 2551, "visibleArea": 731, "maxInteriorRadius": 3.61, "anchor": [637, 843], "protected": false, "bbox": [528, 818, 647, 949]}, {"id": 147, "paletteIndex": 4, "area": 3878, "visibleArea": 3085, "maxInteriorRadius": 21.1, "anchor": [977, 861], "protected": false, "bbox": [941, 819, 1064, 901]}, {"id": 148, "paletteIndex": 4, "area": 1051, "visibleArea": 715, "maxInteriorRadius": 10.0, "anchor": [814, 841], "protected": false, "bbox": [802, 822, 845, 866]}, {"id": 149, "paletteIndex": 4, "area": 2918, "visibleArea": 2168, "maxInteriorRadius": 15.26, "anchor": [1368, 846], "protected": false, "bbox": [1307, 823, 1401, 921]}, {"id": 150, "paletteIndex": 2, "area": 6074, "visibleArea": 5273, "maxInteriorRadius": 25.96, "anchor": [1274, 854], "protected": false, "bbox": [1194, 824, 1338, 884]}, {"id": 151, "paletteIndex": 3, "area": 5861, "visibleArea": 4985, "maxInteriorRadius": 25.08, "anchor": [585, 892], "protected": false, "bbox": [535, 827, 632, 938]}, {"id": 152, "paletteIndex": 11, "area": 1209, "visibleArea": 428, "maxInteriorRadius": 5.0, "anchor": [1633, 897], "protected": false, "bbox": [1623, 827, 1725, 914]}, {"id": 153, "paletteIndex": 5, "area": 4402, "visibleArea": 3315, "maxInteriorRadius": 12.17, "anchor": [967, 964], "protected": false, "bbox": [919, 829, 994, 1022]}, {"id": 154, "paletteIndex": 5, "area": 1117, "visibleArea": 758, "maxInteriorRadius": 10.05, "anchor": [856, 857], "protected": false, "bbox": [837, 831, 881, 881]}, {"id": 155, "paletteIndex": 11, "area": 2386, "visibleArea": 754, "maxInteriorRadius": 4.24, "anchor": [485, 847], "protected": false, "bbox": [460, 840, 538, 984]}, {"id": 156, "paletteIndex": 2, "area": 8544, "visibleArea": 7550, "maxInteriorRadius": 30.81, "anchor": [1011, 907], "protected": false, "bbox": [958, 845, 1104, 952]}, {"id": 157, "paletteIndex": 0, "area": 2887, "visibleArea": 2271, "maxInteriorRadius": 20.25, "anchor": [297, 880], "protected": false, "bbox": [265, 846, 334, 931]}, {"id": 158, "paletteIndex": 13, "area": 191, "visibleArea": 19, "maxInteriorRadius": 2.0, "anchor": [466, 854], "protected": false, "bbox": [446, 850, 470, 876]}, {"id": 159, "paletteIndex": 7, "area": 12959, "visibleArea": 10934, "maxInteriorRadius": 25.5, "anchor": [878, 914], "protected": false, "bbox": [796, 851, 1024, 1133]}, {"id": 160, "paletteIndex": 0, "area": 38838, "visibleArea": 36504, "maxInteriorRadius": 52.01, "anchor": [118, 1013], "protected": false, "bbox": [0, 853, 278, 1199]}, {"id": 161, "paletteIndex": 11, "area": 3987, "visibleArea": 3296, "maxInteriorRadius": 22.14, "anchor": [500, 908], "protected": false, "bbox": [472, 854, 527, 975]}, {"id": 162, "paletteIndex": 10, "area": 3549, "visibleArea": 2805, "maxInteriorRadius": 19.0, "anchor": [450, 924], "protected": false, "bbox": [430, 860, 475, 986]}, {"id": 163, "paletteIndex": 2, "area": 6533, "visibleArea": 5641, "maxInteriorRadius": 28.28, "anchor": [1270, 921], "protected": false, "bbox": [1186, 861, 1315, 959]}, {"id": 164, "paletteIndex": 5, "area": 14600, "visibleArea": 12755, "maxInteriorRadius": 29.0, "anchor": [914, 1023], "protected": false, "bbox": [788, 869, 1000, 1123]}, {"id": 165, "paletteIndex": 11, "area": 2854, "visibleArea": 721, "maxInteriorRadius": 4.0, "anchor": [435, 877], "protected": false, "bbox": [393, 871, 478, 1051]}, {"id": 166, "paletteIndex": 11, "area": 402, "visibleArea": 102, "maxInteriorRadius": 4.12, "anchor": [749, 906], "protected": false, "bbox": [743, 871, 771, 914]}, {"id": 167, "paletteIndex": 2, "area": 40533, "visibleArea": 37750, "maxInteriorRadius": 67.42, "anchor": [224, 1107], "protected": false, "bbox": [150, 875, 415, 1189]}, {"id": 168, "paletteIndex": 2, "area": 7202, "visibleArea": 6275, "maxInteriorRadius": 27.66, "anchor": [1073, 944], "protected": false, "bbox": [1027, 875, 1130, 1009]}, {"id": 169, "paletteIndex": 5, "area": 716, "visibleArea": 454, "maxInteriorRadius": 9.9, "anchor": [1303, 892], "protected": false, "bbox": [1288, 878, 1324, 912]}, {"id": 170, "paletteIndex": 11, "area": 4521, "visibleArea": 3574, "maxInteriorRadius": 21.0, "anchor": [438, 1006], "protected": false, "bbox": [399, 879, 466, 1040]}, {"id": 171, "paletteIndex": 2, "area": 7029, "visibleArea": 6138, "maxInteriorRadius": 29.0, "anchor": [1224, 964], "protected": false, "bbox": [1159, 881, 1261, 1007]}, {"id": 172, "paletteIndex": 4, "area": 151, "visibleArea": 51, "maxInteriorRadius": 3.0, "anchor": [1285, 886], "protected": false, "bbox": [1274, 882, 1292, 894]}, {"id": 173, "paletteIndex": 4, "area": 11013, "visibleArea": 9292, "maxInteriorRadius": 23.32, "anchor": [815, 994], "protected": false, "bbox": [756, 886, 956, 1117]}, {"id": 174, "paletteIndex": 11, "area": 136, "visibleArea": 39, "maxInteriorRadius": 2.83, "anchor": [1619, 898], "protected": false, "bbox": [1612, 889, 1626, 904]}, {"id": 175, "paletteIndex": 10, "area": 3433, "visibleArea": 2597, "maxInteriorRadius": 13.34, "anchor": [395, 962], "protected": false, "bbox": [374, 891, 427, 1044]}, {"id": 176, "paletteIndex": 11, "area": 190, "visibleArea": 36, "maxInteriorRadius": 2.24, "anchor": [762, 901], "protected": false, "bbox": [756, 891, 780, 909]}, {"id": 177, "paletteIndex": 0, "area": 10281, "visibleArea": 9385, "maxInteriorRadius": 53.81, "anchor": [1672, 948], "protected": false, "bbox": [1616, 892, 1729, 1007]}, {"id": 178, "paletteIndex": 2, "area": 6786, "visibleArea": 5982, "maxInteriorRadius": 27.29, "anchor": [1136, 983], "protected": false, "bbox": [1104, 893, 1170, 1031]}, {"id": 179, "paletteIndex": 0, "area": 27492, "visibleArea": 25114, "maxInteriorRadius": 53.67, "anchor": [1561, 1094], "protected": false, "bbox": [1480, 901, 1706, 1196]}, {"id": 180, "paletteIndex": 11, "area": 578, "visibleArea": 146, "maxInteriorRadius": 2.0, "anchor": [1731, 935], "protected": false, "bbox": [1714, 909, 1736, 990]}, {"id": 181, "paletteIndex": 11, "area": 3754, "visibleArea": 1053, "maxInteriorRadius": 3.16, "anchor": [750, 918], "protected": false, "bbox": [613, 911, 779, 1105]}, {"id": 182, "paletteIndex": 11, "area": 7958, "visibleArea": 6706, "maxInteriorRadius": 20.81, "anchor": [645, 1070], "protected": false, "bbox": [622, 923, 768, 1094]}, {"id": 183, "paletteIndex": 4, "area": 115, "visibleArea": 25, "maxInteriorRadius": 2.24, "anchor": [1570, 930], "protected": false, "bbox": [1564, 923, 1578, 938]}, {"id": 184, "paletteIndex": 13, "area": 4013, "visibleArea": 1094, "maxInteriorRadius": 3.61, "anchor": [478, 987], "protected": false, "bbox": [444, 927, 674, 1064]}, {"id": 185, "paletteIndex": 4, "area": 8298, "visibleArea": 7012, "maxInteriorRadius": 25.71, "anchor": [1030, 1034], "protected": false, "bbox": [980, 929, 1066, 1142]}, {"id": 186, "paletteIndex": 4, "area": 1121, "visibleArea": 655, "maxInteriorRadius": 7.21, "anchor": [1521, 972], "protected": false, "bbox": [1499, 931, 1570, 983]}, {"id": 187, "paletteIndex": 0, "area": 94, "visibleArea": 21, "maxInteriorRadius": 2.24, "anchor": [780, 940], "protected": false, "bbox": [776, 933, 787, 945]}, {"id": 188, "paletteIndex": 10, "area": 15484, "visibleArea": 14253, "maxInteriorRadius": 52.8, "anchor": [583, 997], "protected": false, "bbox": [474, 934, 662, 1057]}, {"id": 189, "paletteIndex": 5, "area": 3366, "visibleArea": 2543, "maxInteriorRadius": 12.53, "anchor": [1180, 985], "protected": false, "bbox": [1147, 936, 1198, 1093]}, {"id": 190, "paletteIndex": 10, "area": 6305, "visibleArea": 5065, "maxInteriorRadius": 18.03, "anchor": [729, 1046], "protected": false, "bbox": [647, 945, 792, 1113]}, {"id": 191, "paletteIndex": 11, "area": 1898, "visibleArea": 538, "maxInteriorRadius": 4.0, "anchor": [1787, 955], "protected": false, "bbox": [1636, 947, 1792, 1106]}, {"id": 192, "paletteIndex": 5, "area": 5399, "visibleArea": 4260, "maxInteriorRadius": 13.42, "anchor": [1081, 1008], "protected": false, "bbox": [1035, 951, 1111, 1163]}, {"id": 193, "paletteIndex": 5, "area": 3242, "visibleArea": 2344, "maxInteriorRadius": 12.04, "anchor": [1243, 1025], "protected": false, "bbox": [1203, 951, 1285, 1092]}, {"id": 194, "paletteIndex": 8, "area": 40853, "visibleArea": 38725, "maxInteriorRadius": 82.02, "anchor": [1708, 1155], "protected": false, "bbox": [1542, 961, 1792, 1279]}, {"id": 195, "paletteIndex": 7, "area": 8384, "visibleArea": 7331, "maxInteriorRadius": 36.0, "anchor": [354, 1035], "protected": false, "bbox": [281, 967, 441, 1073]}, {"id": 196, "paletteIndex": 5, "area": 10513, "visibleArea": 9366, "maxInteriorRadius": 38.95, "anchor": [1489, 1018], "protected": false, "bbox": [1381, 976, 1584, 1065]}, {"id": 197, "paletteIndex": 4, "area": 4031, "visibleArea": 3367, "maxInteriorRadius": 19.92, "anchor": [1204, 1023], "protected": false, "bbox": [1167, 985, 1234, 1088]}, {"id": 198, "paletteIndex": 4, "area": 7607, "visibleArea": 6592, "maxInteriorRadius": 32.02, "anchor": [1114, 1068], "protected": false, "bbox": [1063, 1001, 1154, 1163]}, {"id": 199, "paletteIndex": 5, "area": 3979, "visibleArea": 3097, "maxInteriorRadius": 14.14, "anchor": [857, 1093], "protected": false, "bbox": [779, 1009, 893, 1118]}, {"id": 200, "paletteIndex": 7, "area": 18331, "visibleArea": 16221, "maxInteriorRadius": 34.67, "anchor": [1435, 1076], "protected": false, "bbox": [1237, 1019, 1538, 1242]}, {"id": 201, "paletteIndex": 11, "area": 2914, "visibleArea": 928, "maxInteriorRadius": 5.83, "anchor": [604, 1065], "protected": false, "bbox": [434, 1032, 615, 1108]}, {"id": 202, "paletteIndex": 4, "area": 1169, "visibleArea": 808, "maxInteriorRadius": 11.66, "anchor": [781, 1056], "protected": false, "bbox": [753, 1037, 814, 1071]}, {"id": 203, "paletteIndex": 13, "area": 857, "visibleArea": 213, "maxInteriorRadius": 3.0, "anchor": [697, 1098], "protected": false, "bbox": [679, 1039, 774, 1111]}, {"id": 204, "paletteIndex": 11, "area": 4799, "visibleArea": 3924, "maxInteriorRadius": 20.59, "anchor": [475, 1067], "protected": false, "bbox": [443, 1042, 599, 1101]}, {"id": 205, "paletteIndex": 3, "area": 6201, "visibleArea": 1822, "maxInteriorRadius": 6.4, "anchor": [142, 1078], "protected": false, "bbox": [0, 1058, 294, 1470]}, {"id": 206, "paletteIndex": 7, "area": 5837, "visibleArea": 4632, "maxInteriorRadius": 21.1, "anchor": [413, 1105], "protected": false, "bbox": [372, 1058, 564, 1165]}, {"id": 207, "paletteIndex": 7, "area": 14768, "visibleArea": 12765, "maxInteriorRadius": 31.89, "anchor": [1418, 1152], "protected": false, "bbox": [1213, 1064, 1532, 1243]}, {"id": 208, "paletteIndex": 5, "area": 2091, "visibleArea": 1467, "maxInteriorRadius": 10.0, "anchor": [753, 1081], "protected": false, "bbox": [702, 1068, 824, 1105]}, {"id": 209, "paletteIndex": 13, "area": 828, "visibleArea": 278, "maxInteriorRadius": 5.0, "anchor": [602, 1092], "protected": false, "bbox": [553, 1072, 616, 1135]}, {"id": 210, "paletteIndex": 7, "area": 23097, "visibleArea": 20737, "maxInteriorRadius": 41.0, "anchor": [710, 1260], "protected": false, "bbox": [622, 1077, 841, 1451]}, {"id": 211, "paletteIndex": 3, "area": 46559, "visibleArea": 44260, "maxInteriorRadius": 87.68, "anchor": [107, 1233], "protected": false, "bbox": [0, 1085, 267, 1459]}, {"id": 212, "paletteIndex": 13, "area": 502, "visibleArea": 176, "maxInteriorRadius": 4.47, "anchor": [447, 1100], "protected": false, "bbox": [435, 1085, 470, 1126]}, {"id": 213, "paletteIndex": 2, "area": 1667, "visibleArea": 1031, "maxInteriorRadius": 8.94, "anchor": [618, 1104], "protected": false, "bbox": [548, 1085, 638, 1160]}, {"id": 214, "paletteIndex": 5, "area": 11397, "visibleArea": 9741, "maxInteriorRadius": 22.0, "anchor": [1232, 1217], "protected": false, "bbox": [1151, 1085, 1297, 1357]}, {"id": 215, "paletteIndex": 4, "area": 717, "visibleArea": 447, "maxInteriorRadius": 8.6, "anchor": [1267, 1100], "protected": false, "bbox": [1243, 1090, 1291, 1115]}, {"id": 216, "paletteIndex": 10, "area": 3996, "visibleArea": 3173, "maxInteriorRadius": 19.24, "anchor": [502, 1113], "protected": false, "bbox": [454, 1092, 599, 1137]}, {"id": 217, "paletteIndex": 6, "area": 4502, "visibleArea": 3826, "maxInteriorRadius": 26.4, "anchor": [1145, 1125], "protected": false, "bbox": [1090, 1092, 1195, 1160]}, {"id": 218, "paletteIndex": 7, "area": 15493, "visibleArea": 13492, "maxInteriorRadius": 27.89, "anchor": [635, 1265], "protected": false, "bbox": [603, 1093, 760, 1442]}, {"id": 219, "paletteIndex": 5, "area": 10487, "visibleArea": 9077, "maxInteriorRadius": 25.08, "anchor": [1284, 1220], "protected": false, "bbox": [1216, 1094, 1313, 1356]}, {"id": 220, "paletteIndex": 3, "area": 4388, "visibleArea": 3593, "maxInteriorRadius": 16.4, "anchor": [1295, 1119], "protected": false, "bbox": [1269, 1094, 1347, 1220]}, {"id": 221, "paletteIndex": 0, "area": 15499, "visibleArea": 13818, "maxInteriorRadius": 45.88, "anchor": [1417, 1245], "protected": false, "bbox": [1307, 1099, 1503, 1328]}, {"id": 222, "paletteIndex": 11, "area": 3196, "visibleArea": 1601, "maxInteriorRadius": 4.24, "anchor": [838, 1108], "protected": false, "bbox": [811, 1101, 1046, 1169]}, {"id": 223, "paletteIndex": 2, "area": 9336, "visibleArea": 7884, "maxInteriorRadius": 27.46, "anchor": [584, 1222], "protected": false, "bbox": [549, 1103, 706, 1314]}, {"id": 224, "paletteIndex": 11, "area": 898, "visibleArea": 69, "maxInteriorRadius": 2.0, "anchor": [1538, 1206], "protected": false, "bbox": [1534, 1103, 1637, 1220]}, {"id": 225, "paletteIndex": 5, "area": 5665, "visibleArea": 4452, "maxInteriorRadius": 20.0, "anchor": [543, 1185], "protected": false, "bbox": [500, 1104, 673, 1236]}, {"id": 226, "paletteIndex": 11, "area": 475, "visibleArea": 82, "maxInteriorRadius": 2.83, "anchor": [808, 1108], "protected": false, "bbox": [766, 1104, 815, 1153]}, {"id": 227, "paletteIndex": 1, "area": 126021, "visibleArea": 118065, "maxInteriorRadius": 79.81, "anchor": [195, 1808], "protected": false, "bbox": [0, 1112, 810, 2051]}, {"id": 228, "paletteIndex": 8, "area": 4847, "visibleArea": 3609, "maxInteriorRadius": 11.0, "anchor": [927, 1138], "protected": false, "bbox": [805, 1112, 1033, 1158]}, {"id": 229, "paletteIndex": 12, "area": 1870, "visibleArea": 580, "maxInteriorRadius": 5.1, "anchor": [374, 1125], "protected": false, "bbox": [284, 1116, 384, 1185]}, {"id": 230, "paletteIndex": 11, "area": 82, "visibleArea": 16, "maxInteriorRadius": 2.0, "anchor": [387, 1126], "protected": false, "bbox": [384, 1120, 395, 1131]}, {"id": 231, "paletteIndex": 8, "area": 2682, "visibleArea": 2176, "maxInteriorRadius": 18.0, "anchor": [339, 1145], "protected": false, "bbox": [291, 1124, 367, 1174]}, {"id": 232, "paletteIndex": 12, "area": 4241, "visibleArea": 1285, "maxInteriorRadius": 3.0, "anchor": [370, 1144], "protected": false, "bbox": [364, 1127, 540, 1337]}, {"id": 233, "paletteIndex": 11, "area": 672, "visibleArea": 232, "maxInteriorRadius": 2.0, "anchor": [868, 1150], "protected": false, "bbox": [815, 1131, 918, 1155]}, {"id": 234, "paletteIndex": 9, "area": 16629, "visibleArea": 15253, "maxInteriorRadius": 40.31, "anchor": [446, 1191], "protected": false, "bbox": [375, 1136, 530, 1329]}, {"id": 235, "paletteIndex": 0, "area": 28847, "visibleArea": 27108, "maxInteriorRadius": 66.91, "anchor": [869, 1223], "protected": false, "bbox": [797, 1136, 1001, 1366]}, {"id": 236, "paletteIndex": 3, "area": 9586, "visibleArea": 8693, "maxInteriorRadius": 34.37, "anchor": [1169, 1187], "protected": false, "bbox": [1064, 1145, 1209, 1224]}, {"id": 237, "paletteIndex": 11, "area": 145, "visibleArea": 51, "maxInteriorRadius": 3.0, "anchor": [797, 1161], "protected": false, "bbox": [793, 1151, 803, 1169]}, {"id": 238, "paletteIndex": 6, "area": 9518, "visibleArea": 8269, "maxInteriorRadius": 27.0, "anchor": [1032, 1194], "protected": false, "bbox": [931, 1162, 1067, 1341]}, {"id": 239, "paletteIndex": 11, "area": 2801, "visibleArea": 946, "maxInteriorRadius": 3.0, "anchor": [372, 1176], "protected": false, "bbox": [271, 1171, 389, 1300]}, {"id": 240, "paletteIndex": 11, "area": 538, "visibleArea": 223, "maxInteriorRadius": 3.61, "anchor": [791, 1188], "protected": false, "bbox": [771, 1174, 801, 1226]}, {"id": 241, "paletteIndex": 11, "area": 8514, "visibleArea": 7674, "maxInteriorRadius": 41.63, "anchor": [331, 1225], "protected": false, "bbox": [279, 1177, 379, 1291]}, {"id": 242, "paletteIndex": 6, "area": 2989, "visibleArea": 2312, "maxInteriorRadius": 11.0, "anchor": [789, 1256], "protected": false, "bbox": [777, 1193, 807, 1337]}, {"id": 243, "paletteIndex": 7, "area": 61603, "visibleArea": 58563, "maxInteriorRadius": 72.11, "anchor": [154, 1428], "protected": false, "bbox": [0, 1205, 329, 1676]}, {"id": 244, "paletteIndex": 3, "area": 2161, "visibleArea": 621, "maxInteriorRadius": 4.47, "anchor": [391, 1224], "protected": false, "bbox": [380, 1213, 465, 1330]}, {"id": 245, "paletteIndex": 11, "area": 2451, "visibleArea": 912, "maxInteriorRadius": 5.83, "anchor": [1302, 1363], "protected": false, "bbox": [1221, 1214, 1360, 1374]}, {"id": 246, "paletteIndex": 12, "area": 8509, "visibleArea": 3208, "maxInteriorRadius": 8.54, "anchor": [1536, 1252], "protected": false, "bbox": [1398, 1214, 1792, 1526]}, {"id": 247, "paletteIndex": 11, "area": 6078, "visibleArea": 2409, "maxInteriorRadius": 6.0, "anchor": [983, 1387], "protected": false, "bbox": [958, 1222, 1233, 1459]}, {"id": 248, "paletteIndex": 1, "area": 61821, "visibleArea": 58086, "maxInteriorRadius": 91.55, "anchor": [1132, 1324], "protected": false, "bbox": [965, 1225, 1385, 1472]}, {"id": 249, "paletteIndex": 11, "area": 97, "visibleArea": 26, "maxInteriorRadius": 2.0, "anchor": [772, 1234], "protected": false, "bbox": [769, 1229, 778, 1242]}, {"id": 250, "paletteIndex": 3, "area": 3294, "visibleArea": 2636, "maxInteriorRadius": 17.72, "anchor": [417, 1279], "protected": false, "bbox": [386, 1230, 453, 1321]}, {"id": 251, "paletteIndex": 12, "area": 1619, "visibleArea": 419, "maxInteriorRadius": 3.61, "anchor": [521, 1410], "protected": false, "bbox": [514, 1233, 570, 1418]}, {"id": 252, "paletteIndex": 2, "area": 27026, "visibleArea": 25329, "maxInteriorRadius": 67.88, "anchor": [1601, 1314], "protected": false, "bbox": [1516, 1233, 1730, 1448]}, {"id": 253, "paletteIndex": 3, "area": 31579, "visibleArea": 29896, "maxInteriorRadius": 74.0, "anchor": [1717, 1407], "protected": false, "bbox": [1566, 1235, 1792, 1490]}, {"id": 254, "paletteIndex": 11, "area": 159, "visibleArea": 46, "maxInteriorRadius": 2.24, "anchor": [1361, 1249], "protected": false, "bbox": [1354, 1237, 1368, 1256]}, {"id": 255, "paletteIndex": 8, "area": 18594, "visibleArea": 16889, "maxInteriorRadius": 41.3, "anchor": [1464, 1338], "protected": false, "bbox": [1413, 1241, 1551, 1508]}, {"id": 256, "paletteIndex": 9, "area": 4018, "visibleArea": 3189, "maxInteriorRadius": 17.0, "anchor": [542, 1329], "protected": false, "bbox": [520, 1245, 561, 1406]}, {"id": 257, "paletteIndex": 11, "area": 152, "visibleArea": 33, "maxInteriorRadius": 2.83, "anchor": [1365, 1260], "protected": false, "bbox": [1357, 1252, 1373, 1280]}, {"id": 258, "paletteIndex": 11, "area": 661, "visibleArea": 158, "maxInteriorRadius": 2.0, "anchor": [996, 1280], "protected": false, "bbox": [992, 1256, 1031, 1297]}, {"id": 259, "paletteIndex": 12, "area": 2451, "visibleArea": 762, "maxInteriorRadius": 4.12, "anchor": [384, 1271], "protected": false, "bbox": [318, 1259, 437, 1424]}, {"id": 260, "paletteIndex": 4, "area": 547, "visibleArea": 355, "maxInteriorRadius": 9.9, "anchor": [1012, 1277], "protected": false, "bbox": [1000, 1264, 1026, 1290]}, {"id": 261, "paletteIndex": 11, "area": 154, "visibleArea": 42, "maxInteriorRadius": 2.0, "anchor": [1374, 1279], "protected": false, "bbox": [1366, 1265, 1380, 1285]}, {"id": 262, "paletteIndex": 8, "area": 11012, "visibleArea": 9878, "maxInteriorRadius": 39.05, "anchor": [408, 1369], "protected": false, "bbox": [325, 1271, 466, 1415]}, {"id": 263, "paletteIndex": 12, "area": 506, "visibleArea": 90, "maxInteriorRadius": 2.0, "anchor": [520, 1327], "protected": false, "bbox": [515, 1278, 539, 1359]}, {"id": 264, "paletteIndex": 11, "area": 1626, "visibleArea": 552, "maxInteriorRadius": 4.0, "anchor": [1390, 1326], "protected": false, "bbox": [1305, 1283, 1398, 1450]}, {"id": 265, "paletteIndex": 12, "area": 968, "visibleArea": 316, "maxInteriorRadius": 4.24, "anchor": [466, 1331], "protected": false, "bbox": [411, 1320, 475, 1396]}, {"id": 266, "paletteIndex": 2, "area": 9342, "visibleArea": 8027, "maxInteriorRadius": 21.21, "anchor": [882, 1419], "protected": false, "bbox": [779, 1324, 974, 1462]}, {"id": 267, "paletteIndex": 11, "area": 2941, "visibleArea": 891, "maxInteriorRadius": 4.47, "anchor": [515, 1422], "protected": false, "bbox": [379, 1326, 526, 1512]}, {"id": 268, "paletteIndex": 2, "area": 41787, "visibleArea": 38411, "maxInteriorRadius": 55.66, "anchor": [1259, 1543], "protected": false, "bbox": [1029, 1331, 1421, 1769]}, {"id": 269, "paletteIndex": 2, "area": 6728, "visibleArea": 5780, "maxInteriorRadius": 21.47, "anchor": [934, 1364], "protected": false, "bbox": [843, 1337, 1020, 1398]}, {"id": 270, "paletteIndex": 11, "area": 4703, "visibleArea": 4024, "maxInteriorRadius": 25.63, "anchor": [479, 1411], "protected": false, "bbox": [447, 1340, 514, 1443]}, {"id": 271, "paletteIndex": 2, "area": 14852, "visibleArea": 13259, "maxInteriorRadius": 43.42, "anchor": [328, 1425], "protected": false, "bbox": [215, 1359, 449, 1506]}, {"id": 272, "paletteIndex": 0, "area": 62044, "visibleArea": 58338, "maxInteriorRadius": 62.94, "anchor": [479, 1737], "protected": false, "bbox": [379, 1360, 794, 1865]}, {"id": 273, "paletteIndex": 6, "area": 6557, "visibleArea": 2359, "maxInteriorRadius": 6.0, "anchor": [1420, 1396], "protected": false, "bbox": [1298, 1381, 1497, 1735]}, {"id": 274, "paletteIndex": 6, "area": 1227, "visibleArea": 341, "maxInteriorRadius": 3.0, "anchor": [946, 1392], "protected": false, "bbox": [940, 1383, 1015, 1466]}, {"id": 275, "paletteIndex": 0, "area": 1289, "visibleArea": 887, "maxInteriorRadius": 11.7, "anchor": [929, 1403], "protected": false, "bbox": [896, 1389, 957, 1433]}, {"id": 276, "paletteIndex": 11, "area": 240, "visibleArea": 54, "maxInteriorRadius": 2.24, "anchor": [444, 1401], "protected": false, "bbox": [430, 1391, 457, 1414]}, {"id": 277, "paletteIndex": 6, "area": 22465, "visibleArea": 19111, "maxInteriorRadius": 31.89, "anchor": [951, 1545], "protected": false, "bbox": [799, 1391, 1070, 1738]}, {"id": 278, "paletteIndex": 2, "area": 897, "visibleArea": 608, "maxInteriorRadius": 11.0, "anchor": [803, 1414], "protected": false, "bbox": [790, 1394, 827, 1434]}, {"id": 279, "paletteIndex": 11, "area": 173, "visibleArea": 32, "maxInteriorRadius": 2.24, "anchor": [535, 1407], "protected": false, "bbox": [524, 1399, 545, 1419]}, {"id": 280, "paletteIndex": 6, "area": 32294, "visibleArea": 30322, "maxInteriorRadius": 75.69, "anchor": [1402, 1572], "protected": false, "bbox": [1306, 1404, 1487, 1720]}, {"id": 281, "paletteIndex": 0, "area": 3209, "visibleArea": 2579, "maxInteriorRadius": 21.47, "anchor": [831, 1445], "protected": false, "bbox": [793, 1416, 899, 1473]}, {"id": 282, "paletteIndex": 4, "area": 10735, "visibleArea": 9651, "maxInteriorRadius": 33.54, "anchor": [1113, 1460], "protected": false, "bbox": [1056, 1417, 1249, 1499]}, {"id": 283, "paletteIndex": 6, "area": 5416, "visibleArea": 1502, "maxInteriorRadius": 7.28, "anchor": [788, 1685], "protected": false, "bbox": [761, 1423, 1079, 1748]}, {"id": 284, "paletteIndex": 2, "area": 6463, "visibleArea": 5495, "maxInteriorRadius": 21.1, "anchor": [815, 1498], "protected": false, "bbox": [766, 1432, 892, 1551]}, {"id": 285, "paletteIndex": 11, "area": 370, "visibleArea": 103, "maxInteriorRadius": 2.0, "anchor": [1278, 1465], "protected": false, "bbox": [1268, 1435, 1314, 1474]}, {"id": 286, "paletteIndex": 4, "area": 31418, "visibleArea": 29218, "maxInteriorRadius": 77.08, "anchor": [1583, 1550], "protected": false, "bbox": [1482, 1449, 1776, 1689]}, {"id": 287, "paletteIndex": 11, "area": 365, "visibleArea": 100, "maxInteriorRadius": 3.61, "anchor": [1253, 1476], "protected": false, "bbox": [1230, 1454, 1272, 1483]}, {"id": 288, "paletteIndex": 2, "area": 8169, "visibleArea": 7121, "maxInteriorRadius": 21.0, "anchor": [924, 1482], "protected": false, "bbox": [826, 1458, 1032, 1512]}, {"id": 289, "paletteIndex": 6, "area": 752, "visibleArea": 167, "maxInteriorRadius": 2.0, "anchor": [999, 1514], "protected": false, "bbox": [983, 1461, 1038, 1518]}, {"id": 290, "paletteIndex": 7, "area": 67339, "visibleArea": 63516, "maxInteriorRadius": 65.76, "anchor": [1718, 1625], "protected": false, "bbox": [1315, 1462, 1792, 1982]}, {"id": 291, "paletteIndex": 4, "area": 60344, "visibleArea": 57409, "maxInteriorRadius": 67.18, "anchor": [170, 1613], "protected": false, "bbox": [0, 1465, 379, 1872]}, {"id": 292, "paletteIndex": 2, "area": 1451, "visibleArea": 1057, "maxInteriorRadius": 14.21, "anchor": [770, 1509], "protected": false, "bbox": [743, 1485, 798, 1534]}, {"id": 293, "paletteIndex": 0, "area": 760, "visibleArea": 477, "maxInteriorRadius": 8.6, "anchor": [892, 1515], "protected": false, "bbox": [868, 1504, 918, 1530]}, {"id": 294, "paletteIndex": 6, "area": 750, "visibleArea": 174, "maxInteriorRadius": 2.0, "anchor": [928, 1508], "protected": false, "bbox": [880, 1505, 978, 1553]}, {"id": 295, "paletteIndex": 0, "area": 23545, "visibleArea": 21912, "maxInteriorRadius": 59.4, "anchor": [337, 1634], "protected": false, "bbox": [209, 1507, 415, 1714]}, {"id": 296, "paletteIndex": 0, "area": 2089, "visibleArea": 1610, "maxInteriorRadius": 15.03, "anchor": [795, 1537], "protected": false, "bbox": [753, 1517, 837, 1558]}, {"id": 297, "paletteIndex": 2, "area": 5770, "visibleArea": 4860, "maxInteriorRadius": 19.8, "anchor": [751, 1571], "protected": false, "bbox": [714, 1520, 830, 1635]}, {"id": 298, "paletteIndex": 2, "area": 5864, "visibleArea": 5021, "maxInteriorRadius": 20.0, "anchor": [873, 1572], "protected": false, "bbox": [771, 1549, 930, 1601]}, {"id": 299, "paletteIndex": 3, "area": 66931, "visibleArea": 64143, "maxInteriorRadius": 104.32, "anchor": [1043, 1665], "protected": false, "bbox": [836, 1553, 1244, 1846]}, {"id": 300, "paletteIndex": 2, "area": 1245, "visibleArea": 898, "maxInteriorRadius": 13.0, "anchor": [715, 1593], "protected": false, "bbox": [693, 1573, 743, 1615]}, {"id": 301, "paletteIndex": 2, "area": 125619, "visibleArea": 117751, "maxInteriorRadius": 62.27, "anchor": [1415, 1746], "protected": false, "bbox": [216, 1577, 1554, 2130]}, {"id": 302, "paletteIndex": 6, "area": 519, "visibleArea": 137, "maxInteriorRadius": 2.0, "anchor": [903, 1604], "protected": false, "bbox": [866, 1584, 935, 1608]}, {"id": 303, "paletteIndex": 0, "area": 866, "visibleArea": 578, "maxInteriorRadius": 10.63, "anchor": [829, 1602], "protected": false, "bbox": [803, 1590, 849, 1621]}, {"id": 304, "paletteIndex": 2, "area": 5526, "visibleArea": 4684, "maxInteriorRadius": 20.62, "anchor": [686, 1634], "protected": false, "bbox": [658, 1597, 756, 1713]}, {"id": 305, "paletteIndex": 0, "area": 1614, "visibleArea": 1204, "maxInteriorRadius": 13.6, "anchor": [740, 1618], "protected": false, "bbox": [703, 1599, 772, 1638]}, {"id": 306, "paletteIndex": 2, "area": 5706, "visibleArea": 4895, "maxInteriorRadius": 20.88, "anchor": [812, 1657], "protected": false, "bbox": [719, 1629, 865, 1689]}, {"id": 307, "paletteIndex": 6, "area": 816, "visibleArea": 499, "maxInteriorRadius": 6.71, "anchor": [641, 1671], "protected": false, "bbox": [630, 1638, 667, 1686]}, {"id": 308, "paletteIndex": 2, "area": 714, "visibleArea": 445, "maxInteriorRadius": 9.22, "anchor": [668, 1669], "protected": false, "bbox": [648, 1650, 686, 1684]}, {"id": 309, "paletteIndex": 11, "area": 1668, "visibleArea": 81, "maxInteriorRadius": 2.83, "anchor": [1587, 1856], "protected": false, "bbox": [1580, 1655, 1792, 1862]}, {"id": 310, "paletteIndex": 1, "area": 23381, "visibleArea": 21674, "maxInteriorRadius": 53.74, "anchor": [1693, 1832], "protected": false, "bbox": [1592, 1663, 1792, 1933]}, {"id": 311, "paletteIndex": 2, "area": 4183, "visibleArea": 3441, "maxInteriorRadius": 20.88, "anchor": [635, 1720], "protected": false, "bbox": [596, 1668, 685, 1768]}, {"id": 312, "paletteIndex": 11, "area": 1674, "visibleArea": 477, "maxInteriorRadius": 2.24, "anchor": [211, 1683], "protected": false, "bbox": [188, 1669, 396, 1721]}, {"id": 313, "paletteIndex": 0, "area": 25562, "visibleArea": 23422, "maxInteriorRadius": 40.71, "anchor": [1019, 1850], "protected": false, "bbox": [938, 1671, 1243, 1905]}, {"id": 314, "paletteIndex": 0, "area": 434, "visibleArea": 239, "maxInteriorRadius": 7.0, "anchor": [756, 1680], "protected": false, "bbox": [743, 1672, 773, 1695]}, {"id": 315, "paletteIndex": 0, "area": 1429, "visibleArea": 1058, "maxInteriorRadius": 12.21, "anchor": [681, 1693], "protected": false, "bbox": [644, 1676, 706, 1710]}, {"id": 316, "paletteIndex": 11, "area": 3826, "visibleArea": 1200, "maxInteriorRadius": 5.66, "anchor": [752, 1710], "protected": false, "bbox": [682, 1693, 955, 1865]}, {"id": 317, "paletteIndex": 11, "area": 1375, "visibleArea": 28, "maxInteriorRadius": 2.24, "anchor": [3, 1876], "protected": false, "bbox": [0, 1694, 189, 1882]}, {"id": 318, "paletteIndex": 1, "area": 37408, "visibleArea": 34643, "maxInteriorRadius": 67.18, "anchor": [806, 1836], "protected": false, "bbox": [648, 1701, 995, 1970]}, {"id": 319, "paletteIndex": 2, "area": 4835, "visibleArea": 4111, "maxInteriorRadius": 20.25, "anchor": [732, 1735], "protected": false, "bbox": [659, 1707, 781, 1769]}, {"id": 320, "paletteIndex": 6, "area": 367, "visibleArea": 192, "maxInteriorRadius": 5.66, "anchor": [593, 1723], "protected": false, "bbox": [582, 1708, 607, 1732]}, {"id": 321, "paletteIndex": 6, "area": 90, "visibleArea": 16, "maxInteriorRadius": 2.0, "anchor": [1552, 1715], "protected": false, "bbox": [1544, 1710, 1558, 1720]}, {"id": 322, "paletteIndex": 6, "area": 40145, "visibleArea": 35301, "maxInteriorRadius": 22.85, "anchor": [850, 2139], "protected": false, "bbox": [801, 1718, 1561, 2174]}, {"id": 323, "paletteIndex": 2, "area": 159, "visibleArea": 53, "maxInteriorRadius": 3.16, "anchor": [607, 1729], "protected": false, "bbox": [599, 1721, 615, 1737]}, {"id": 324, "paletteIndex": 2, "area": 7589, "visibleArea": 6530, "maxInteriorRadius": 21.21, "anchor": [654, 1782], "protected": false, "bbox": [545, 1725, 712, 1826]}, {"id": 325, "paletteIndex": 2, "area": 30666, "visibleArea": 28069, "maxInteriorRadius": 45.97, "anchor": [185, 2000], "protected": false, "bbox": [71, 1740, 405, 2050]}, {"id": 326, "paletteIndex": 0, "area": 219, "visibleArea": 91, "maxInteriorRadius": 4.24, "anchor": [688, 1754], "protected": false, "bbox": [679, 1748, 700, 1764]}, {"id": 327, "paletteIndex": 6, "area": 9315, "visibleArea": 8182, "maxInteriorRadius": 29.41, "anchor": [544, 1810], "protected": false, "bbox": [499, 1762, 668, 1871]}, {"id": 328, "paletteIndex": 0, "area": 1506, "visibleArea": 1077, "maxInteriorRadius": 9.85, "anchor": [590, 1789], "protected": false, "bbox": [565, 1769, 638, 1808]}, {"id": 329, "paletteIndex": 11, "area": 4944, "visibleArea": 1624, "maxInteriorRadius": 5.0, "anchor": [1001, 1904], "protected": false, "bbox": [639, 1790, 1012, 1982]}, {"id": 330, "paletteIndex": 2, "area": 36305, "visibleArea": 33894, "maxInteriorRadius": 61.39, "anchor": [490, 1890], "protected": false, "bbox": [307, 1809, 727, 1966]}, {"id": 331, "paletteIndex": 11, "area": 1011, "visibleArea": 65, "maxInteriorRadius": 2.24, "anchor": [1667, 1936], "protected": false, "bbox": [1663, 1819, 1792, 1943]}, {"id": 332, "paletteIndex": 6, "area": 3518, "visibleArea": 918, "maxInteriorRadius": 5.0, "anchor": [1577, 2042], "protected": false, "bbox": [1564, 1828, 1792, 2049]}, {"id": 333, "paletteIndex": 6, "area": 22922, "visibleArea": 21492, "maxInteriorRadius": 61.0, "anchor": [1730, 1980], "protected": false, "bbox": [1584, 1840, 1792, 2043]}, {"id": 334, "paletteIndex": 3, "area": 3840, "visibleArea": 1175, "maxInteriorRadius": 4.0, "anchor": [1557, 2042], "protected": false, "bbox": [1509, 1858, 1667, 2048]}, {"id": 335, "paletteIndex": 3, "area": 16224, "visibleArea": 14972, "maxInteriorRadius": 51.62, "anchor": [1591, 1931], "protected": false, "bbox": [1515, 1865, 1660, 2037]}, {"id": 336, "paletteIndex": 6, "area": 10507, "visibleArea": 3695, "maxInteriorRadius": 5.0, "anchor": [855, 1980], "protected": false, "bbox": [235, 1879, 867, 2069]}, {"id": 337, "paletteIndex": 6, "area": 53669, "visibleArea": 50340, "maxInteriorRadius": 52.09, "anchor": [599, 1994], "protected": false, "bbox": [248, 1894, 849, 2062]}, {"id": 338, "paletteIndex": 3, "area": 24182, "visibleArea": 22219, "maxInteriorRadius": 53.23, "anchor": [1295, 1993], "protected": false, "bbox": [1092, 1924, 1455, 2049]}, {"id": 339, "paletteIndex": 11, "area": 1013, "visibleArea": 75, "maxInteriorRadius": 2.24, "anchor": [1510, 1931], "protected": false, "bbox": [1388, 1925, 1516, 2049]}, {"id": 340, "paletteIndex": 11, "area": 874, "visibleArea": 235, "maxInteriorRadius": 3.61, "anchor": [1505, 1944], "protected": false, "bbox": [1402, 1935, 1523, 2038]}, {"id": 341, "paletteIndex": 1, "area": 5835, "visibleArea": 4965, "maxInteriorRadius": 29.0, "anchor": [1477, 2010], "protected": false, "bbox": [1402, 1947, 1531, 2042]}, {"id": 342, "paletteIndex": 11, "area": 241, "visibleArea": 22, "maxInteriorRadius": 2.24, "anchor": [1542, 2044], "protected": false, "bbox": [1519, 2018, 1549, 2049]}, {"id": 343, "paletteIndex": 11, "area": 1079, "visibleArea": 455, "maxInteriorRadius": 3.0, "anchor": [1531, 2044], "protected": false, "bbox": [1397, 2031, 1538, 2049]}, {"id": 344, "paletteIndex": 0, "area": 397869, "visibleArea": 388534, "maxInteriorRadius": 130.0, "anchor": [130, 2269], "protected": false, "bbox": [0, 2044, 1792, 2400]}, {"id": 345, "paletteIndex": 11, "area": 12736, "visibleArea": 6334, "maxInteriorRadius": 5.39, "anchor": [220, 2065], "protected": false, "bbox": [212, 2055, 827, 2237]}, {"id": 346, "paletteIndex": 1, "area": 61965, "visibleArea": 58901, "maxInteriorRadius": 56.08, "anchor": [605, 2155], "protected": false, "bbox": [222, 2069, 811, 2223]}, {"id": 347, "paletteIndex": 11, "area": 80, "visibleArea": 16, "maxInteriorRadius": 2.0, "anchor": [215, 2087], "protected": false, "bbox": [212, 2080, 219, 2094]}, {"id": 348, "paletteIndex": 4, "area": 111174, "visibleArea": 106159, "maxInteriorRadius": 80.75, "anchor": [1028, 2177], "protected": false, "bbox": [518, 2090, 1604, 2262]}, {"id": 349, "paletteIndex": 4, "area": 184, "visibleArea": 70, "maxInteriorRadius": 4.0, "anchor": [512, 2238], "protected": false, "bbox": [500, 2232, 520, 2245]}, {"id": 350, "paletteIndex": 9, "area": 57, "visibleArea": 0, "maxInteriorRadius": 0.0, "anchor": [1365, 507], "protected": true, "bbox": [1362, 504, 1382, 508]}, {"id": 351, "paletteIndex": 9, "area": 62, "visibleArea": 0, "maxInteriorRadius": 0.0, "anchor": [1338, 557], "protected": true, "bbox": [1337, 557, 1340, 579]}, {"id": 352, "paletteIndex": 1, "area": 24, "visibleArea": 0, "maxInteriorRadius": 0.0, "anchor": [709, 1758], "protected": true, "bbox": [704, 1758, 712, 1762]}, {"id": 353, "paletteIndex": 1, "area": 34, "visibleArea": 0, "maxInteriorRadius": 0.0, "anchor": [699, 1764], "protected": true, "bbox": [695, 1764, 701, 1773]}], "stats": {"version": 2, "input": "C:\\Users\\a.pedchenko\\Downloads\\prototype\\prototype\\sources\\gemini_generated\\Gemini_Generated_Image_w86kolw86kolw86k.jfif", "width": 1792, "height": 2400, "cells": 353, "paletteColors": 14, "initialCells": 1514, "samePaletteMerges": 11, "minVisibleArea": 188, "minInteriorRadius": 7.5, "cellsWithInteriorRadiusBelow3px": 45, "belowSizeThreshold": 125, "unprotectedBelowSizeThreshold": 0, "protectedCells": 4, "invisibleCells": 0, "protectionMask": "results\\gemini-w86kol-2k-pass1\\lost_detail_mask.png", "inkMode": "outline", "inkThreshold": 42, "inkStrokeRadius": 8.2, "sourceInkStrength": 1.0, "lineWidth": 3.63, "lineRgb": [0, 0, 0], "lineSoftness": 1.35, "boundarySmooth": 4.22, "unprotectedCrossIdAdjacencies": 0, "visibleLineCoverageErrors": 0, "cleanupPasses": [{"pass": 1, "merged": 1101, "remaining": 413}, {"pass": 2, "merged": 43, "remaining": 370}, {"pass": 1, "merged": 10, "remaining": 360}, {"pass": 1, "merged": 6, "remaining": 360}, {"pass": 1, "merged": 65, "remaining": 351}, {"pass": 2, "merged": 2, "remaining": 349}], "seconds": 744.57, "limitations": ["ID map covers the image under ink; merged regions may share decorative strokes.", "Near-black pixels are treated as outlines only.", "No semantic face or text recognition.", "ID data needs lossless storage and nearest-neighbor sampling."], "microCarvedCells": 4}}
+{
+  "palette": [
+    [
+      181,
+      125,
+      154
+    ],
+    [
+      227,
+      35,
+      124
+    ],
+    [
+      248,
+      234,
+      201
+    ],
+    [
+      226,
+      170,
+      38
+    ],
+    [
+      46,
+      34,
+      96
+    ],
+    [
+      76,
+      143,
+      98
+    ],
+    [
+      44,
+      67,
+      151
+    ],
+    [
+      65,
+      150,
+      151
+    ],
+    [
+      226,
+      44,
+      97
+    ],
+    [
+      232,
+      55,
+      72
+    ],
+    [
+      236,
+      96,
+      156
+    ],
+    [
+      196,
+      34,
+      114
+    ],
+    [
+      192,
+      53,
+      76
+    ],
+    [
+      204,
+      95,
+      144
+    ]
+  ],
+  "regions": [
+    {
+      "id": 1,
+      "paletteIndex": 0,
+      "area": 65781,
+      "visibleArea": 62895,
+      "maxInteriorRadius": 69.03,
+      "anchor": [
+        70,
+        70
+      ],
+      "protected": false,
+      "bbox": [
+        0,
+        0,
+        439,
+        421
+      ]
+    },
+    {
+      "id": 2,
+      "paletteIndex": 11,
+      "area": 594,
+      "visibleArea": 42,
+      "maxInteriorRadius": 3.0,
+      "anchor": [
+        443,
+        5
+      ],
+      "protected": false,
+      "bbox": [
+        369,
+        0,
+        448,
+        80
+      ]
+    },
+    {
+      "id": 3,
+      "paletteIndex": 1,
+      "area": 88070,
+      "visibleArea": 83191,
+      "maxInteriorRadius": 75.66,
+      "anchor": [
+        117,
+        422
+      ],
+      "protected": false,
+      "bbox": [
+        0,
+        0,
+        623,
+        640
+      ]
+    },
+    {
+      "id": 4,
+      "paletteIndex": 11,
+      "area": 1641,
+      "visibleArea": 94,
+      "maxInteriorRadius": 3.16,
+      "anchor": [
+        628,
+        4
+      ],
+      "protected": false,
+      "bbox": [
+        426,
+        0,
+        634,
+        211
+      ]
+    },
+    {
+      "id": 5,
+      "paletteIndex": 6,
+      "area": 133032,
+      "visibleArea": 124267,
+      "maxInteriorRadius": 79.91,
+      "anchor": [
+        84,
+        686
+      ],
+      "protected": false,
+      "bbox": [
+        0,
+        0,
+        890,
+        881
+      ]
+    },
+    {
+      "id": 6,
+      "paletteIndex": 3,
+      "area": 67613,
+      "visibleArea": 63093,
+      "maxInteriorRadius": 84.5,
+      "anchor": [
+        882,
+        143
+      ],
+      "protected": false,
+      "bbox": [
+        575,
+        0,
+        1143,
+        433
+      ]
+    },
+    {
+      "id": 7,
+      "paletteIndex": 3,
+      "area": 13484,
+      "visibleArea": 4587,
+      "maxInteriorRadius": 5.39,
+      "anchor": [
+        702,
+        439
+      ],
+      "protected": false,
+      "bbox": [
+        558,
+        0,
+        1155,
+        454
+      ]
+    },
+    {
+      "id": 8,
+      "paletteIndex": 0,
+      "area": 44505,
+      "visibleArea": 41527,
+      "maxInteriorRadius": 72.12,
+      "anchor": [
+        1217,
+        118
+      ],
+      "protected": false,
+      "bbox": [
+        1087,
+        0,
+        1641,
+        243
+      ]
+    },
+    {
+      "id": 9,
+      "paletteIndex": 11,
+      "area": 280,
+      "visibleArea": 37,
+      "maxInteriorRadius": 2.24,
+      "anchor": [
+        1645,
+        3
+      ],
+      "protected": false,
+      "bbox": [
+        1617,
+        0,
+        1650,
+        40
+      ]
+    },
+    {
+      "id": 10,
+      "paletteIndex": 11,
+      "area": 2728,
+      "visibleArea": 198,
+      "maxInteriorRadius": 2.24,
+      "anchor": [
+        1788,
+        148
+      ],
+      "protected": false,
+      "bbox": [
+        1549,
+        0,
+        1792,
+        380
+      ]
+    },
+    {
+      "id": 11,
+      "paletteIndex": 1,
+      "area": 62344,
+      "visibleArea": 58459,
+      "maxInteriorRadius": 93.34,
+      "anchor": [
+        1688,
+        106
+      ],
+      "protected": false,
+      "bbox": [
+        1339,
+        4,
+        1790,
+        372
+      ]
+    },
+    {
+      "id": 12,
+      "paletteIndex": 0,
+      "area": 40882,
+      "visibleArea": 35955,
+      "maxInteriorRadius": 39.0,
+      "anchor": [
+        1046,
+        175
+      ],
+      "protected": false,
+      "bbox": [
+        859,
+        5,
+        1222,
+        596
+      ]
+    },
+    {
+      "id": 13,
+      "paletteIndex": 0,
+      "area": 22023,
+      "visibleArea": 20209,
+      "maxInteriorRadius": 59.0,
+      "anchor": [
+        1497,
+        65
+      ],
+      "protected": false,
+      "bbox": [
+        1369,
+        5,
+        1642,
+        184
+      ]
+    },
+    {
+      "id": 14,
+      "paletteIndex": 11,
+      "area": 4606,
+      "visibleArea": 1125,
+      "maxInteriorRadius": 3.61,
+      "anchor": [
+        1347,
+        329
+      ],
+      "protected": false,
+      "bbox": [
+        1325,
+        35,
+        1618,
+        338
+      ]
+    },
+    {
+      "id": 15,
+      "paletteIndex": 4,
+      "area": 29705,
+      "visibleArea": 27869,
+      "maxInteriorRadius": 66.4,
+      "anchor": [
+        180,
+        158
+      ],
+      "protected": false,
+      "bbox": [
+        92,
+        71,
+        327,
+        300
+      ]
+    },
+    {
+      "id": 16,
+      "paletteIndex": 2,
+      "area": 33019,
+      "visibleArea": 30768,
+      "maxInteriorRadius": 70.29,
+      "anchor": [
+        1356,
+        188
+      ],
+      "protected": false,
+      "bbox": [
+        1182,
+        78,
+        1465,
+        326
+      ]
+    },
+    {
+      "id": 17,
+      "paletteIndex": 11,
+      "area": 2514,
+      "visibleArea": 802,
+      "maxInteriorRadius": 2.0,
+      "anchor": [
+        568,
+        147
+      ],
+      "protected": false,
+      "bbox": [
+        565,
+        97,
+        679,
+        212
+      ]
+    },
+    {
+      "id": 18,
+      "paletteIndex": 1,
+      "area": 7789,
+      "visibleArea": 7009,
+      "maxInteriorRadius": 46.1,
+      "anchor": [
+        621,
+        153
+      ],
+      "protected": false,
+      "bbox": [
+        572,
+        105,
+        672,
+        204
+      ]
+    },
+    {
+      "id": 19,
+      "paletteIndex": 3,
+      "area": 7214,
+      "visibleArea": 2204,
+      "maxInteriorRadius": 5.66,
+      "anchor": [
+        1785,
+        165
+      ],
+      "protected": false,
+      "bbox": [
+        1499,
+        153,
+        1792,
+        579
+      ]
+    },
+    {
+      "id": 20,
+      "paletteIndex": 3,
+      "area": 46743,
+      "visibleArea": 44101,
+      "maxInteriorRadius": 67.88,
+      "anchor": [
+        1680,
+        362
+      ],
+      "protected": false,
+      "bbox": [
+        1519,
+        172,
+        1785,
+        566
+      ]
+    },
+    {
+      "id": 21,
+      "paletteIndex": 3,
+      "area": 4140,
+      "visibleArea": 1068,
+      "maxInteriorRadius": 4.47,
+      "anchor": [
+        242,
+        378
+      ],
+      "protected": false,
+      "bbox": [
+        220,
+        187,
+        425,
+        388
+      ]
+    },
+    {
+      "id": 22,
+      "paletteIndex": 3,
+      "area": 16083,
+      "visibleArea": 14657,
+      "maxInteriorRadius": 42.43,
+      "anchor": [
+        293,
+        266
+      ],
+      "protected": false,
+      "bbox": [
+        227,
+        194,
+        410,
+        372
+      ]
+    },
+    {
+      "id": 23,
+      "paletteIndex": 11,
+      "area": 4323,
+      "visibleArea": 1515,
+      "maxInteriorRadius": 2.83,
+      "anchor": [
+        1180,
+        273
+      ],
+      "protected": false,
+      "bbox": [
+        993,
+        203,
+        1186,
+        371
+      ]
+    },
+    {
+      "id": 24,
+      "paletteIndex": 7,
+      "area": 30461,
+      "visibleArea": 27879,
+      "maxInteriorRadius": 49.65,
+      "anchor": [
+        1404,
+        361
+      ],
+      "protected": false,
+      "bbox": [
+        1264,
+        204,
+        1558,
+        541
+      ]
+    },
+    {
+      "id": 25,
+      "paletteIndex": 5,
+      "area": 26849,
+      "visibleArea": 24814,
+      "maxInteriorRadius": 55.46,
+      "anchor": [
+        1486,
+        443
+      ],
+      "protected": false,
+      "bbox": [
+        1396,
+        205,
+        1577,
+        535
+      ]
+    },
+    {
+      "id": 26,
+      "paletteIndex": 7,
+      "area": 22794,
+      "visibleArea": 20776,
+      "maxInteriorRadius": 47.76,
+      "anchor": [
+        774,
+        441
+      ],
+      "protected": false,
+      "bbox": [
+        716,
+        210,
+        847,
+        533
+      ]
+    },
+    {
+      "id": 27,
+      "paletteIndex": 0,
+      "area": 29401,
+      "visibleArea": 27588,
+      "maxInteriorRadius": 67.18,
+      "anchor": [
+        379,
+        353
+      ],
+      "protected": false,
+      "bbox": [
+        242,
+        211,
+        470,
+        441
+      ]
+    },
+    {
+      "id": 28,
+      "paletteIndex": 5,
+      "area": 23191,
+      "visibleArea": 20867,
+      "maxInteriorRadius": 41.98,
+      "anchor": [
+        851,
+        371
+      ],
+      "protected": false,
+      "bbox": [
+        739,
+        211,
+        957,
+        548
+      ]
+    },
+    {
+      "id": 29,
+      "paletteIndex": 1,
+      "area": 19684,
+      "visibleArea": 18370,
+      "maxInteriorRadius": 61.07,
+      "anchor": [
+        1109,
+        279
+      ],
+      "protected": false,
+      "bbox": [
+        1001,
+        211,
+        1176,
+        362
+      ]
+    },
+    {
+      "id": 30,
+      "paletteIndex": 11,
+      "area": 14568,
+      "visibleArea": 13359,
+      "maxInteriorRadius": 53.6,
+      "anchor": [
+        1238,
+        301
+      ],
+      "protected": false,
+      "bbox": [
+        1161,
+        240,
+        1320,
+        388
+      ]
+    },
+    {
+      "id": 31,
+      "paletteIndex": 11,
+      "area": 5671,
+      "visibleArea": 4724,
+      "maxInteriorRadius": 23.26,
+      "anchor": [
+        989,
+        326
+      ],
+      "protected": false,
+      "bbox": [
+        943,
+        270,
+        1073,
+        381
+      ]
+    },
+    {
+      "id": 32,
+      "paletteIndex": 10,
+      "area": 1670,
+      "visibleArea": 1230,
+      "maxInteriorRadius": 12.65,
+      "anchor": [
+        947,
+        333
+      ],
+      "protected": false,
+      "bbox": [
+        928,
+        277,
+        968,
+        351
+      ]
+    },
+    {
+      "id": 33,
+      "paletteIndex": 13,
+      "area": 3011,
+      "visibleArea": 953,
+      "maxInteriorRadius": 5.0,
+      "anchor": [
+        662,
+        493
+      ],
+      "protected": false,
+      "bbox": [
+        612,
+        315,
+        696,
+        506
+      ]
+    },
+    {
+      "id": 34,
+      "paletteIndex": 10,
+      "area": 6327,
+      "visibleArea": 5413,
+      "maxInteriorRadius": 25.5,
+      "anchor": [
+        650,
+        362
+      ],
+      "protected": false,
+      "bbox": [
+        620,
+        322,
+        688,
+        486
+      ]
+    },
+    {
+      "id": 35,
+      "paletteIndex": 11,
+      "area": 5263,
+      "visibleArea": 4369,
+      "maxInteriorRadius": 25.55,
+      "anchor": [
+        1299,
+        362
+      ],
+      "protected": false,
+      "bbox": [
+        1201,
+        325,
+        1346,
+        403
+      ]
+    },
+    {
+      "id": 36,
+      "paletteIndex": 11,
+      "area": 2461,
+      "visibleArea": 676,
+      "maxInteriorRadius": 5.1,
+      "anchor": [
+        596,
+        361
+      ],
+      "protected": false,
+      "bbox": [
+        456,
+        334,
+        613,
+        419
+      ]
+    },
+    {
+      "id": 37,
+      "paletteIndex": 10,
+      "area": 6746,
+      "visibleArea": 5670,
+      "maxInteriorRadius": 29.0,
+      "anchor": [
+        1269,
+        421
+      ],
+      "protected": false,
+      "bbox": [
+        1218,
+        339,
+        1353,
+        471
+      ]
+    },
+    {
+      "id": 38,
+      "paletteIndex": 11,
+      "area": 3448,
+      "visibleArea": 2659,
+      "maxInteriorRadius": 14.32,
+      "anchor": [
+        517,
+        382
+      ],
+      "protected": false,
+      "bbox": [
+        462,
+        342,
+        590,
+        408
+      ]
+    },
+    {
+      "id": 39,
+      "paletteIndex": 13,
+      "area": 2814,
+      "visibleArea": 666,
+      "maxInteriorRadius": 4.0,
+      "anchor": [
+        1112,
+        416
+      ],
+      "protected": false,
+      "bbox": [
+        934,
+        347,
+        1121,
+        439
+      ]
+    },
+    {
+      "id": 40,
+      "paletteIndex": 3,
+      "area": 4090,
+      "visibleArea": 3411,
+      "maxInteriorRadius": 25.55,
+      "anchor": [
+        1135,
+        379
+      ],
+      "protected": false,
+      "bbox": [
+        1081,
+        348,
+        1193,
+        412
+      ]
+    },
+    {
+      "id": 41,
+      "paletteIndex": 3,
+      "area": 1743,
+      "visibleArea": 350,
+      "maxInteriorRadius": 3.0,
+      "anchor": [
+        1076,
+        377
+      ],
+      "protected": false,
+      "bbox": [
+        1070,
+        349,
+        1202,
+        420
+      ]
+    },
+    {
+      "id": 42,
+      "paletteIndex": 10,
+      "area": 6134,
+      "visibleArea": 5172,
+      "maxInteriorRadius": 25.06,
+      "anchor": [
+        1003,
+        395
+      ],
+      "protected": false,
+      "bbox": [
+        941,
+        354,
+        1107,
+        428
+      ]
+    },
+    {
+      "id": 43,
+      "paletteIndex": 13,
+      "area": 4662,
+      "visibleArea": 1390,
+      "maxInteriorRadius": 5.0,
+      "anchor": [
+        577,
+        588
+      ],
+      "protected": false,
+      "bbox": [
+        467,
+        367,
+        657,
+        596
+      ]
+    },
+    {
+      "id": 44,
+      "paletteIndex": 2,
+      "area": 14860,
+      "visibleArea": 13503,
+      "maxInteriorRadius": 45.97,
+      "anchor": [
+        1745,
+        475
+      ],
+      "protected": false,
+      "bbox": [
+        1653,
+        368,
+        1792,
+        605
+      ]
+    },
+    {
+      "id": 45,
+      "paletteIndex": 10,
+      "area": 23326,
+      "visibleArea": 21756,
+      "maxInteriorRadius": 58.73,
+      "anchor": [
+        581,
+        449
+      ],
+      "protected": false,
+      "bbox": [
+        474,
+        374,
+        648,
+        584
+      ]
+    },
+    {
+      "id": 46,
+      "paletteIndex": 13,
+      "area": 3198,
+      "visibleArea": 929,
+      "maxInteriorRadius": 3.0,
+      "anchor": [
+        1022,
+        437
+      ],
+      "protected": false,
+      "bbox": [
+        1015,
+        396,
+        1241,
+        498
+      ]
+    },
+    {
+      "id": 47,
+      "paletteIndex": 11,
+      "area": 1907,
+      "visibleArea": 37,
+      "maxInteriorRadius": 2.83,
+      "anchor": [
+        3,
+        643
+      ],
+      "protected": false,
+      "bbox": [
+        0,
+        401,
+        253,
+        648
+      ]
+    },
+    {
+      "id": 48,
+      "paletteIndex": 13,
+      "area": 2608,
+      "visibleArea": 860,
+      "maxInteriorRadius": 6.32,
+      "anchor": [
+        497,
+        413
+      ],
+      "protected": false,
+      "bbox": [
+        408,
+        404,
+        516,
+        527
+      ]
+    },
+    {
+      "id": 49,
+      "paletteIndex": 10,
+      "area": 12039,
+      "visibleArea": 10808,
+      "maxInteriorRadius": 31.78,
+      "anchor": [
+        1172,
+        446
+      ],
+      "protected": false,
+      "bbox": [
+        1027,
+        405,
+        1239,
+        491
+      ]
+    },
+    {
+      "id": 50,
+      "paletteIndex": 10,
+      "area": 4143,
+      "visibleArea": 3422,
+      "maxInteriorRadius": 20.25,
+      "anchor": [
+        438,
+        494
+      ],
+      "protected": false,
+      "bbox": [
+        414,
+        416,
+        490,
+        519
+      ]
+    },
+    {
+      "id": 51,
+      "paletteIndex": 0,
+      "area": 8169,
+      "visibleArea": 6729,
+      "maxInteriorRadius": 23.41,
+      "anchor": [
+        711,
+        553
+      ],
+      "protected": false,
+      "bbox": [
+        668,
+        434,
+        754,
+        659
+      ]
+    },
+    {
+      "id": 52,
+      "paletteIndex": 11,
+      "area": 1931,
+      "visibleArea": 472,
+      "maxInteriorRadius": 3.0,
+      "anchor": [
+        411,
+        526
+      ],
+      "protected": false,
+      "bbox": [
+        350,
+        446,
+        419,
+        571
+      ]
+    },
+    {
+      "id": 53,
+      "paletteIndex": 11,
+      "area": 3468,
+      "visibleArea": 2794,
+      "maxInteriorRadius": 18.38,
+      "anchor": [
+        381,
+        525
+      ],
+      "protected": false,
+      "bbox": [
+        357,
+        453,
+        411,
+        561
+      ]
+    },
+    {
+      "id": 54,
+      "paletteIndex": 6,
+      "area": 13110,
+      "visibleArea": 10739,
+      "maxInteriorRadius": 19.42,
+      "anchor": [
+        1244,
+        488
+      ],
+      "protected": false,
+      "bbox": [
+        1123,
+        458,
+        1271,
+        726
+      ]
+    },
+    {
+      "id": 55,
+      "paletteIndex": 2,
+      "area": 6972,
+      "visibleArea": 6129,
+      "maxInteriorRadius": 28.16,
+      "anchor": [
+        876,
+        524
+      ],
+      "protected": false,
+      "bbox": [
+        844,
+        462,
+        912,
+        607
+      ]
+    },
+    {
+      "id": 56,
+      "paletteIndex": 2,
+      "area": 8608,
+      "visibleArea": 7648,
+      "maxInteriorRadius": 32.89,
+      "anchor": [
+        958,
+        532
+      ],
+      "protected": false,
+      "bbox": [
+        905,
+        465,
+        1003,
+        610
+      ]
+    },
+    {
+      "id": 57,
+      "paletteIndex": 5,
+      "area": 16230,
+      "visibleArea": 14364,
+      "maxInteriorRadius": 41.23,
+      "anchor": [
+        626,
+        576
+      ],
+      "protected": false,
+      "bbox": [
+        502,
+        480,
+        695,
+        682
+      ]
+    },
+    {
+      "id": 58,
+      "paletteIndex": 2,
+      "area": 6039,
+      "visibleArea": 5180,
+      "maxInteriorRadius": 23.77,
+      "anchor": [
+        822,
+        541
+      ],
+      "protected": false,
+      "bbox": [
+        787,
+        487,
+        872,
+        621
+      ]
+    },
+    {
+      "id": 59,
+      "paletteIndex": 12,
+      "area": 4177,
+      "visibleArea": 1310,
+      "maxInteriorRadius": 4.0,
+      "anchor": [
+        1262,
+        665
+      ],
+      "protected": false,
+      "bbox": [
+        1239,
+        494,
+        1353,
+        685
+      ]
+    },
+    {
+      "id": 60,
+      "paletteIndex": 5,
+      "area": 4631,
+      "visibleArea": 3671,
+      "maxInteriorRadius": 17.12,
+      "anchor": [
+        1117,
+        517
+      ],
+      "protected": false,
+      "bbox": [
+        1090,
+        495,
+        1151,
+        663
+      ]
+    },
+    {
+      "id": 61,
+      "paletteIndex": 6,
+      "area": 711,
+      "visibleArea": 86,
+      "maxInteriorRadius": 2.0,
+      "anchor": [
+        1220,
+        501
+      ],
+      "protected": false,
+      "bbox": [
+        1143,
+        497,
+        1227,
+        571
+      ]
+    },
+    {
+      "id": 62,
+      "paletteIndex": 12,
+      "area": 3596,
+      "visibleArea": 1197,
+      "maxInteriorRadius": 3.61,
+      "anchor": [
+        1354,
+        645
+      ],
+      "protected": false,
+      "bbox": [
+        1332,
+        498,
+        1474,
+        653
+      ]
+    },
+    {
+      "id": 63,
+      "paletteIndex": 0,
+      "area": 21393,
+      "visibleArea": 19881,
+      "maxInteriorRadius": 62.23,
+      "anchor": [
+        1647,
+        593
+      ],
+      "protected": false,
+      "bbox": [
+        1566,
+        500,
+        1733,
+        705
+      ]
+    },
+    {
+      "id": 64,
+      "paletteIndex": 9,
+      "area": 8866,
+      "visibleArea": 7596,
+      "maxInteriorRadius": 32.39,
+      "anchor": [
+        1292,
+        578
+      ],
+      "protected": false,
+      "bbox": [
+        1246,
+        501,
+        1340,
+        673
+      ]
+    },
+    {
+      "id": 65,
+      "paletteIndex": 7,
+      "area": 12288,
+      "visibleArea": 11060,
+      "maxInteriorRadius": 39.81,
+      "anchor": [
+        1164,
+        626
+      ],
+      "protected": false,
+      "bbox": [
+        1119,
+        506,
+        1225,
+        711
+      ]
+    },
+    {
+      "id": 66,
+      "paletteIndex": 9,
+      "area": 13373,
+      "visibleArea": 12282,
+      "maxInteriorRadius": 53.0,
+      "anchor": [
+        1403,
+        564
+      ],
+      "protected": false,
+      "bbox": [
+        1339,
+        506,
+        1466,
+        640
+      ]
+    },
+    {
+      "id": 67,
+      "paletteIndex": 2,
+      "area": 5234,
+      "visibleArea": 4328,
+      "maxInteriorRadius": 24.41,
+      "anchor": [
+        768,
+        551
+      ],
+      "protected": false,
+      "bbox": [
+        734,
+        517,
+        848,
+        634
+      ]
+    },
+    {
+      "id": 68,
+      "paletteIndex": 2,
+      "area": 7138,
+      "visibleArea": 6151,
+      "maxInteriorRadius": 27.46,
+      "anchor": [
+        1022,
+        564
+      ],
+      "protected": false,
+      "bbox": [
+        937,
+        518,
+        1077,
+        629
+      ]
+    },
+    {
+      "id": 69,
+      "paletteIndex": 13,
+      "area": 3896,
+      "visibleArea": 1152,
+      "maxInteriorRadius": 5.0,
+      "anchor": [
+        555,
+        596
+      ],
+      "protected": false,
+      "bbox": [
+        343,
+        523,
+        570,
+        660
+      ]
+    },
+    {
+      "id": 70,
+      "paletteIndex": 12,
+      "area": 3381,
+      "visibleArea": 1091,
+      "maxInteriorRadius": 3.0,
+      "anchor": [
+        1498,
+        532
+      ],
+      "protected": false,
+      "bbox": [
+        1446,
+        526,
+        1580,
+        696
+      ]
+    },
+    {
+      "id": 71,
+      "paletteIndex": 0,
+      "area": 10230,
+      "visibleArea": 9330,
+      "maxInteriorRadius": 53.67,
+      "anchor": [
+        181,
+        583
+      ],
+      "protected": false,
+      "bbox": [
+        124,
+        527,
+        238,
+        642
+      ]
+    },
+    {
+      "id": 72,
+      "paletteIndex": 10,
+      "area": 15746,
+      "visibleArea": 14478,
+      "maxInteriorRadius": 56.57,
+      "anchor": [
+        449,
+        592
+      ],
+      "protected": false,
+      "bbox": [
+        350,
+        529,
+        549,
+        651
+      ]
+    },
+    {
+      "id": 73,
+      "paletteIndex": 9,
+      "area": 11552,
+      "visibleArea": 10483,
+      "maxInteriorRadius": 48.01,
+      "anchor": [
+        1520,
+        614
+      ],
+      "protected": false,
+      "bbox": [
+        1456,
+        536,
+        1572,
+        686
+      ]
+    },
+    {
+      "id": 74,
+      "paletteIndex": 3,
+      "area": 4727,
+      "visibleArea": 890,
+      "maxInteriorRadius": 5.0,
+      "anchor": [
+        456,
+        666
+      ],
+      "protected": false,
+      "bbox": [
+        0,
+        544,
+        469,
+        888
+      ]
+    },
+    {
+      "id": 75,
+      "paletteIndex": 4,
+      "area": 29433,
+      "visibleArea": 26859,
+      "maxInteriorRadius": 61.52,
+      "anchor": [
+        1702,
+        719
+      ],
+      "protected": false,
+      "bbox": [
+        1572,
+        550,
+        1792,
+        931
+      ]
+    },
+    {
+      "id": 76,
+      "paletteIndex": 3,
+      "area": 46010,
+      "visibleArea": 41785,
+      "maxInteriorRadius": 51.87,
+      "anchor": [
+        157,
+        815
+      ],
+      "protected": false,
+      "bbox": [
+        0,
+        560,
+        450,
+        1037
+      ]
+    },
+    {
+      "id": 77,
+      "paletteIndex": 2,
+      "area": 7223,
+      "visibleArea": 6344,
+      "maxInteriorRadius": 28.3,
+      "anchor": [
+        751,
+        615
+      ],
+      "protected": false,
+      "bbox": [
+        693,
+        579,
+        834,
+        662
+      ]
+    },
+    {
+      "id": 78,
+      "paletteIndex": 2,
+      "area": 8175,
+      "visibleArea": 7252,
+      "maxInteriorRadius": 29.41,
+      "anchor": [
+        1034,
+        625
+      ],
+      "protected": false,
+      "bbox": [
+        944,
+        589,
+        1105,
+        661
+      ]
+    },
+    {
+      "id": 79,
+      "paletteIndex": 6,
+      "area": 84,
+      "visibleArea": 16,
+      "maxInteriorRadius": 2.0,
+      "anchor": [
+        1127,
+        597
+      ],
+      "protected": false,
+      "bbox": [
+        1123,
+        594,
+        1134,
+        605
+      ]
+    },
+    {
+      "id": 80,
+      "paletteIndex": 3,
+      "area": 2708,
+      "visibleArea": 897,
+      "maxInteriorRadius": 2.24,
+      "anchor": [
+        904,
+        604
+      ],
+      "protected": false,
+      "bbox": [
+        817,
+        600,
+        948,
+        712
+      ]
+    },
+    {
+      "id": 81,
+      "paletteIndex": 3,
+      "area": 7650,
+      "visibleArea": 6830,
+      "maxInteriorRadius": 35.34,
+      "anchor": [
+        882,
+        654
+      ],
+      "protected": false,
+      "bbox": [
+        824,
+        609,
+        939,
+        703
+      ]
+    },
+    {
+      "id": 82,
+      "paletteIndex": 11,
+      "area": 3139,
+      "visibleArea": 878,
+      "maxInteriorRadius": 3.0,
+      "anchor": [
+        1280,
+        623
+      ],
+      "protected": false,
+      "bbox": [
+        1265,
+        619,
+        1366,
+        811
+      ]
+    },
+    {
+      "id": 83,
+      "paletteIndex": 4,
+      "area": 8696,
+      "visibleArea": 7037,
+      "maxInteriorRadius": 19.24,
+      "anchor": [
+        1410,
+        718
+      ],
+      "protected": false,
+      "bbox": [
+        1346,
+        626,
+        1490,
+        748
+      ]
+    },
+    {
+      "id": 84,
+      "paletteIndex": 11,
+      "area": 5451,
+      "visibleArea": 4416,
+      "maxInteriorRadius": 20.52,
+      "anchor": [
+        1330,
+        774
+      ],
+      "protected": false,
+      "bbox": [
+        1273,
+        628,
+        1357,
+        801
+      ]
+    },
+    {
+      "id": 85,
+      "paletteIndex": 6,
+      "area": 10326,
+      "visibleArea": 8928,
+      "maxInteriorRadius": 27.29,
+      "anchor": [
+        568,
+        683
+      ],
+      "protected": false,
+      "bbox": [
+        450,
+        633,
+        677,
+        718
+      ]
+    },
+    {
+      "id": 86,
+      "paletteIndex": 13,
+      "area": 2655,
+      "visibleArea": 1989,
+      "maxInteriorRadius": 16.97,
+      "anchor": [
+        1077,
+        665
+      ],
+      "protected": false,
+      "bbox": [
+        1031,
+        633,
+        1098,
+        732
+      ]
+    },
+    {
+      "id": 87,
+      "paletteIndex": 3,
+      "area": 2721,
+      "visibleArea": 2191,
+      "maxInteriorRadius": 17.03,
+      "anchor": [
+        1429,
+        681
+      ],
+      "protected": false,
+      "bbox": [
+        1387,
+        643,
+        1462,
+        705
+      ]
+    },
+    {
+      "id": 88,
+      "paletteIndex": 2,
+      "area": 5982,
+      "visibleArea": 5208,
+      "maxInteriorRadius": 26.68,
+      "anchor": [
+        739,
+        675
+      ],
+      "protected": false,
+      "bbox": [
+        680,
+        644,
+        818,
+        705
+      ]
+    },
+    {
+      "id": 89,
+      "paletteIndex": 6,
+      "area": 821,
+      "visibleArea": 166,
+      "maxInteriorRadius": 2.83,
+      "anchor": [
+        1219,
+        730
+      ],
+      "protected": false,
+      "bbox": [
+        1214,
+        645,
+        1267,
+        737
+      ]
+    },
+    {
+      "id": 90,
+      "paletteIndex": 12,
+      "area": 7785,
+      "visibleArea": 3085,
+      "maxInteriorRadius": 8.25,
+      "anchor": [
+        1471,
+        794
+      ],
+      "protected": false,
+      "bbox": [
+        1301,
+        654,
+        1623,
+        815
+      ]
+    },
+    {
+      "id": 91,
+      "paletteIndex": 6,
+      "area": 128,
+      "visibleArea": 29,
+      "maxInteriorRadius": 2.0,
+      "anchor": [
+        501,
+        661
+      ],
+      "protected": false,
+      "bbox": [
+        488,
+        655,
+        507,
+        665
+      ]
+    },
+    {
+      "id": 92,
+      "paletteIndex": 6,
+      "area": 441,
+      "visibleArea": 106,
+      "maxInteriorRadius": 3.0,
+      "anchor": [
+        681,
+        696
+      ],
+      "protected": false,
+      "bbox": [
+        652,
+        655,
+        691,
+        703
+      ]
+    },
+    {
+      "id": 93,
+      "paletteIndex": 2,
+      "area": 4954,
+      "visibleArea": 4050,
+      "maxInteriorRadius": 24.74,
+      "anchor": [
+        990,
+        685
+      ],
+      "protected": false,
+      "bbox": [
+        928,
+        655,
+        1075,
+        719
+      ]
+    },
+    {
+      "id": 94,
+      "paletteIndex": 2,
+      "area": 6163,
+      "visibleArea": 5381,
+      "maxInteriorRadius": 24.52,
+      "anchor": [
+        1119,
+        711
+      ],
+      "protected": false,
+      "bbox": [
+        1092,
+        657,
+        1152,
+        796
+      ]
+    },
+    {
+      "id": 95,
+      "paletteIndex": 6,
+      "area": 420,
+      "visibleArea": 58,
+      "maxInteriorRadius": 2.0,
+      "anchor": [
+        451,
+        687
+      ],
+      "protected": false,
+      "bbox": [
+        440,
+        658,
+        479,
+        700
+      ]
+    },
+    {
+      "id": 96,
+      "paletteIndex": 2,
+      "area": 6530,
+      "visibleArea": 5680,
+      "maxInteriorRadius": 26.25,
+      "anchor": [
+        1185,
+        728
+      ],
+      "protected": false,
+      "bbox": [
+        1147,
+        663,
+        1224,
+        802
+      ]
+    },
+    {
+      "id": 97,
+      "paletteIndex": 9,
+      "area": 13307,
+      "visibleArea": 12063,
+      "maxInteriorRadius": 49.09,
+      "anchor": [
+        1550,
+        733
+      ],
+      "protected": false,
+      "bbox": [
+        1471,
+        665,
+        1614,
+        807
+      ]
+    },
+    {
+      "id": 98,
+      "paletteIndex": 2,
+      "area": 5709,
+      "visibleArea": 4858,
+      "maxInteriorRadius": 27.2,
+      "anchor": [
+        965,
+        741
+      ],
+      "protected": false,
+      "bbox": [
+        906,
+        677,
+        1017,
+        778
+      ]
+    },
+    {
+      "id": 99,
+      "paletteIndex": 9,
+      "area": 6744,
+      "visibleArea": 5574,
+      "maxInteriorRadius": 18.38,
+      "anchor": [
+        1351,
+        719
+      ],
+      "protected": false,
+      "bbox": [
+        1308,
+        682,
+        1498,
+        785
+      ]
+    },
+    {
+      "id": 100,
+      "paletteIndex": 2,
+      "area": 6932,
+      "visibleArea": 6011,
+      "maxInteriorRadius": 25.81,
+      "anchor": [
+        1056,
+        732
+      ],
+      "protected": false,
+      "bbox": [
+        1016,
+        683,
+        1118,
+        817
+      ]
+    },
+    {
+      "id": 101,
+      "paletteIndex": 10,
+      "area": 2436,
+      "visibleArea": 1758,
+      "maxInteriorRadius": 11.18,
+      "anchor": [
+        660,
+        709
+      ],
+      "protected": false,
+      "bbox": [
+        608,
+        686,
+        721,
+        742
+      ]
+    },
+    {
+      "id": 102,
+      "paletteIndex": 11,
+      "area": 590,
+      "visibleArea": 107,
+      "maxInteriorRadius": 3.0,
+      "anchor": [
+        603,
+        698
+      ],
+      "protected": false,
+      "bbox": [
+        587,
+        688,
+        662,
+        729
+      ]
+    },
+    {
+      "id": 103,
+      "paletteIndex": 2,
+      "area": 3616,
+      "visibleArea": 2937,
+      "maxInteriorRadius": 22.14,
+      "anchor": [
+        790,
+        720
+      ],
+      "protected": false,
+      "bbox": [
+        728,
+        688,
+        833,
+        757
+      ]
+    },
+    {
+      "id": 104,
+      "paletteIndex": 3,
+      "area": 6274,
+      "visibleArea": 2048,
+      "maxInteriorRadius": 5.0,
+      "anchor": [
+        173,
+        749
+      ],
+      "protected": false,
+      "bbox": [
+        0,
+        689,
+        372,
+        1047
+      ]
+    },
+    {
+      "id": 105,
+      "paletteIndex": 5,
+      "area": 18380,
+      "visibleArea": 16625,
+      "maxInteriorRadius": 43.57,
+      "anchor": [
+        418,
+        740
+      ],
+      "protected": false,
+      "bbox": [
+        186,
+        694,
+        523,
+        800
+      ]
+    },
+    {
+      "id": 106,
+      "paletteIndex": 2,
+      "area": 6377,
+      "visibleArea": 5529,
+      "maxInteriorRadius": 28.18,
+      "anchor": [
+        912,
+        773
+      ],
+      "protected": false,
+      "bbox": [
+        881,
+        696,
+        947,
+        836
+      ]
+    },
+    {
+      "id": 107,
+      "paletteIndex": 5,
+      "area": 705,
+      "visibleArea": 426,
+      "maxInteriorRadius": 8.06,
+      "anchor": [
+        719,
+        714
+      ],
+      "protected": false,
+      "bbox": [
+        691,
+        700,
+        735,
+        731
+      ]
+    },
+    {
+      "id": 108,
+      "paletteIndex": 6,
+      "area": 394,
+      "visibleArea": 73,
+      "maxInteriorRadius": 2.0,
+      "anchor": [
+        523,
+        717
+      ],
+      "protected": false,
+      "bbox": [
+        487,
+        701,
+        544,
+        722
+      ]
+    },
+    {
+      "id": 109,
+      "paletteIndex": 11,
+      "area": 5517,
+      "visibleArea": 4354,
+      "maxInteriorRadius": 16.55,
+      "anchor": [
+        697,
+        759
+      ],
+      "protected": false,
+      "bbox": [
+        584,
+        705,
+        741,
+        828
+      ]
+    },
+    {
+      "id": 110,
+      "paletteIndex": 2,
+      "area": 3526,
+      "visibleArea": 2780,
+      "maxInteriorRadius": 17.72,
+      "anchor": [
+        807,
+        766
+      ],
+      "protected": false,
+      "bbox": [
+        784,
+        707,
+        854,
+        827
+      ]
+    },
+    {
+      "id": 111,
+      "paletteIndex": 2,
+      "area": 5779,
+      "visibleArea": 4997,
+      "maxInteriorRadius": 24.17,
+      "anchor": [
+        854,
+        774
+      ],
+      "protected": false,
+      "bbox": [
+        818,
+        707,
+        884,
+        841
+      ]
+    },
+    {
+      "id": 112,
+      "paletteIndex": 6,
+      "area": 231,
+      "visibleArea": 100,
+      "maxInteriorRadius": 4.0,
+      "anchor": [
+        1152,
+        716
+      ],
+      "protected": false,
+      "bbox": [
+        1147,
+        708,
+        1162,
+        731
+      ]
+    },
+    {
+      "id": 113,
+      "paletteIndex": 2,
+      "area": 5020,
+      "visibleArea": 4178,
+      "maxInteriorRadius": 23.32,
+      "anchor": [
+        1245,
+        748
+      ],
+      "protected": false,
+      "bbox": [
+        1171,
+        710,
+        1279,
+        817
+      ]
+    },
+    {
+      "id": 114,
+      "paletteIndex": 1,
+      "area": 1733,
+      "visibleArea": 1330,
+      "maxInteriorRadius": 16.0,
+      "anchor": [
+        563,
+        731
+      ],
+      "protected": false,
+      "bbox": [
+        528,
+        711,
+        589,
+        754
+      ]
+    },
+    {
+      "id": 115,
+      "paletteIndex": 11,
+      "area": 527,
+      "visibleArea": 100,
+      "maxInteriorRadius": 2.83,
+      "anchor": [
+        523,
+        733
+      ],
+      "protected": false,
+      "bbox": [
+        517,
+        712,
+        569,
+        756
+      ]
+    },
+    {
+      "id": 116,
+      "paletteIndex": 4,
+      "area": 2424,
+      "visibleArea": 1691,
+      "maxInteriorRadius": 11.31,
+      "anchor": [
+        1031,
+        770
+      ],
+      "protected": false,
+      "bbox": [
+        985,
+        713,
+        1078,
+        806
+      ]
+    },
+    {
+      "id": 117,
+      "paletteIndex": 11,
+      "area": 1400,
+      "visibleArea": 564,
+      "maxInteriorRadius": 5.0,
+      "anchor": [
+        725,
+        749
+      ],
+      "protected": false,
+      "bbox": [
+        680,
+        721,
+        764,
+        784
+      ]
+    },
+    {
+      "id": 118,
+      "paletteIndex": 10,
+      "area": 3831,
+      "visibleArea": 2894,
+      "maxInteriorRadius": 12.0,
+      "anchor": [
+        789,
+        821
+      ],
+      "protected": false,
+      "bbox": [
+        757,
+        727,
+        805,
+        898
+      ]
+    },
+    {
+      "id": 119,
+      "paletteIndex": 11,
+      "area": 1046,
+      "visibleArea": 21,
+      "maxInteriorRadius": 2.24,
+      "anchor": [
+        1788,
+        732
+      ],
+      "protected": false,
+      "bbox": [
+        1642,
+        728,
+        1792,
+        870
+      ]
+    },
+    {
+      "id": 120,
+      "paletteIndex": 11,
+      "area": 4463,
+      "visibleArea": 3575,
+      "maxInteriorRadius": 18.0,
+      "anchor": [
+        756,
+        834
+      ],
+      "protected": false,
+      "bbox": [
+        729,
+        729,
+        777,
+        900
+      ]
+    },
+    {
+      "id": 121,
+      "paletteIndex": 11,
+      "area": 2682,
+      "visibleArea": 658,
+      "maxInteriorRadius": 4.12,
+      "anchor": [
+        540,
+        753
+      ],
+      "protected": false,
+      "bbox": [
+        416,
+        736,
+        551,
+        873
+      ]
+    },
+    {
+      "id": 122,
+      "paletteIndex": 11,
+      "area": 325,
+      "visibleArea": 90,
+      "maxInteriorRadius": 3.0,
+      "anchor": [
+        593,
+        745
+      ],
+      "protected": false,
+      "bbox": [
+        584,
+        736,
+        619,
+        754
+      ]
+    },
+    {
+      "id": 123,
+      "paletteIndex": 1,
+      "area": 18518,
+      "visibleArea": 16854,
+      "maxInteriorRadius": 50.21,
+      "anchor": [
+        1740,
+        853
+      ],
+      "protected": false,
+      "bbox": [
+        1636,
+        736,
+        1792,
+        1021
+      ]
+    },
+    {
+      "id": 124,
+      "paletteIndex": 13,
+      "area": 2131,
+      "visibleArea": 459,
+      "maxInteriorRadius": 3.16,
+      "anchor": [
+        674,
+        772
+      ],
+      "protected": false,
+      "bbox": [
+        560,
+        743,
+        682,
+        843
+      ]
+    },
+    {
+      "id": 125,
+      "paletteIndex": 11,
+      "area": 5002,
+      "visibleArea": 4083,
+      "maxInteriorRadius": 18.87,
+      "anchor": [
+        446,
+        830
+      ],
+      "protected": false,
+      "bbox": [
+        424,
+        744,
+        535,
+        866
+      ]
+    },
+    {
+      "id": 126,
+      "paletteIndex": 5,
+      "area": 19264,
+      "visibleArea": 17622,
+      "maxInteriorRadius": 51.08,
+      "anchor": [
+        362,
+        827
+      ],
+      "protected": false,
+      "bbox": [
+        180,
+        746,
+        439,
+        893
+      ]
+    },
+    {
+      "id": 127,
+      "paletteIndex": 4,
+      "area": 206,
+      "visibleArea": 80,
+      "maxInteriorRadius": 4.12,
+      "anchor": [
+        1278,
+        758
+      ],
+      "protected": false,
+      "bbox": [
+        1269,
+        749,
+        1288,
+        766
+      ]
+    },
+    {
+      "id": 128,
+      "paletteIndex": 10,
+      "area": 3266,
+      "visibleArea": 2670,
+      "maxInteriorRadius": 20.88,
+      "anchor": [
+        636,
+        775
+      ],
+      "protected": false,
+      "bbox": [
+        600,
+        750,
+        669,
+        834
+      ]
+    },
+    {
+      "id": 129,
+      "paletteIndex": 10,
+      "area": 2735,
+      "visibleArea": 2036,
+      "maxInteriorRadius": 15.56,
+      "anchor": [
+        524,
+        790
+      ],
+      "protected": false,
+      "bbox": [
+        489,
+        754,
+        592,
+        830
+      ]
+    },
+    {
+      "id": 130,
+      "paletteIndex": 2,
+      "area": 5241,
+      "visibleArea": 4462,
+      "maxInteriorRadius": 24.33,
+      "anchor": [
+        1261,
+        799
+      ],
+      "protected": false,
+      "bbox": [
+        1186,
+        763,
+        1309,
+        838
+      ]
+    },
+    {
+      "id": 131,
+      "paletteIndex": 11,
+      "area": 2529,
+      "visibleArea": 724,
+      "maxInteriorRadius": 3.61,
+      "anchor": [
+        610,
+        814
+      ],
+      "protected": false,
+      "bbox": [
+        492,
+        767,
+        618,
+        886
+      ]
+    },
+    {
+      "id": 132,
+      "paletteIndex": 2,
+      "area": 8339,
+      "visibleArea": 7412,
+      "maxInteriorRadius": 30.59,
+      "anchor": [
+        993,
+        806
+      ],
+      "protected": false,
+      "bbox": [
+        938,
+        771,
+        1095,
+        849
+      ]
+    },
+    {
+      "id": 133,
+      "paletteIndex": 11,
+      "area": 2325,
+      "visibleArea": 665,
+      "maxInteriorRadius": 5.0,
+      "anchor": [
+        1491,
+        818
+      ],
+      "protected": false,
+      "bbox": [
+        1351,
+        774,
+        1501,
+        848
+      ]
+    },
+    {
+      "id": 134,
+      "paletteIndex": 13,
+      "area": 3640,
+      "visibleArea": 1016,
+      "maxInteriorRadius": 2.24,
+      "anchor": [
+        739,
+        913
+      ],
+      "protected": false,
+      "bbox": [
+        617,
+        775,
+        745,
+        991
+      ]
+    },
+    {
+      "id": 135,
+      "paletteIndex": 11,
+      "area": 4634,
+      "visibleArea": 3842,
+      "maxInteriorRadius": 20.52,
+      "anchor": [
+        526,
+        848
+      ],
+      "protected": false,
+      "bbox": [
+        502,
+        777,
+        606,
+        875
+      ]
+    },
+    {
+      "id": 136,
+      "paletteIndex": 13,
+      "area": 654,
+      "visibleArea": 71,
+      "maxInteriorRadius": 3.0,
+      "anchor": [
+        492,
+        834
+      ],
+      "protected": false,
+      "bbox": [
+        488,
+        778,
+        559,
+        843
+      ]
+    },
+    {
+      "id": 137,
+      "paletteIndex": 7,
+      "area": 18395,
+      "visibleArea": 15713,
+      "maxInteriorRadius": 29.07,
+      "anchor": [
+        1407,
+        880
+      ],
+      "protected": false,
+      "bbox": [
+        1258,
+        779,
+        1677,
+        1028
+      ]
+    },
+    {
+      "id": 138,
+      "paletteIndex": 5,
+      "area": 29173,
+      "visibleArea": 26363,
+      "maxInteriorRadius": 44.0,
+      "anchor": [
+        1476,
+        932
+      ],
+      "protected": false,
+      "bbox": [
+        1248,
+        783,
+        1683,
+        1054
+      ]
+    },
+    {
+      "id": 139,
+      "paletteIndex": 10,
+      "area": 15405,
+      "visibleArea": 14168,
+      "maxInteriorRadius": 53.37,
+      "anchor": [
+        680,
+        899
+      ],
+      "protected": false,
+      "bbox": [
+        624,
+        784,
+        737,
+        982
+      ]
+    },
+    {
+      "id": 140,
+      "paletteIndex": 4,
+      "area": 5391,
+      "visibleArea": 4417,
+      "maxInteriorRadius": 22.36,
+      "anchor": [
+        895,
+        850
+      ],
+      "protected": false,
+      "bbox": [
+        856,
+        785,
+        946,
+        944
+      ]
+    },
+    {
+      "id": 141,
+      "paletteIndex": 11,
+      "area": 4207,
+      "visibleArea": 3512,
+      "maxInteriorRadius": 21.0,
+      "anchor": [
+        1428,
+        818
+      ],
+      "protected": false,
+      "bbox": [
+        1362,
+        787,
+        1485,
+        841
+      ]
+    },
+    {
+      "id": 142,
+      "paletteIndex": 3,
+      "area": 2226,
+      "visibleArea": 700,
+      "maxInteriorRadius": 3.0,
+      "anchor": [
+        1151,
+        891
+      ],
+      "protected": false,
+      "bbox": [
+        1091,
+        793,
+        1195,
+        896
+      ]
+    },
+    {
+      "id": 143,
+      "paletteIndex": 3,
+      "area": 6000,
+      "visibleArea": 5320,
+      "maxInteriorRadius": 38.18,
+      "anchor": [
+        1144,
+        844
+      ],
+      "protected": false,
+      "bbox": [
+        1099,
+        801,
+        1187,
+        887
+      ]
+    },
+    {
+      "id": 144,
+      "paletteIndex": 5,
+      "area": 1349,
+      "visibleArea": 977,
+      "maxInteriorRadius": 13.93,
+      "anchor": [
+        1341,
+        824
+      ],
+      "protected": false,
+      "bbox": [
+        1320,
+        801,
+        1365,
+        854
+      ]
+    },
+    {
+      "id": 145,
+      "paletteIndex": 4,
+      "area": 972,
+      "visibleArea": 652,
+      "maxInteriorRadius": 11.18,
+      "anchor": [
+        1311,
+        818
+      ],
+      "protected": false,
+      "bbox": [
+        1276,
+        802,
+        1328,
+        835
+      ]
+    },
+    {
+      "id": 146,
+      "paletteIndex": 3,
+      "area": 2551,
+      "visibleArea": 731,
+      "maxInteriorRadius": 3.61,
+      "anchor": [
+        637,
+        843
+      ],
+      "protected": false,
+      "bbox": [
+        528,
+        818,
+        647,
+        949
+      ]
+    },
+    {
+      "id": 147,
+      "paletteIndex": 4,
+      "area": 3878,
+      "visibleArea": 3085,
+      "maxInteriorRadius": 21.1,
+      "anchor": [
+        977,
+        861
+      ],
+      "protected": false,
+      "bbox": [
+        941,
+        819,
+        1064,
+        901
+      ]
+    },
+    {
+      "id": 148,
+      "paletteIndex": 4,
+      "area": 1051,
+      "visibleArea": 715,
+      "maxInteriorRadius": 10.0,
+      "anchor": [
+        814,
+        841
+      ],
+      "protected": false,
+      "bbox": [
+        802,
+        822,
+        845,
+        866
+      ]
+    },
+    {
+      "id": 149,
+      "paletteIndex": 4,
+      "area": 2918,
+      "visibleArea": 2168,
+      "maxInteriorRadius": 15.26,
+      "anchor": [
+        1368,
+        846
+      ],
+      "protected": false,
+      "bbox": [
+        1307,
+        823,
+        1401,
+        921
+      ]
+    },
+    {
+      "id": 150,
+      "paletteIndex": 2,
+      "area": 6074,
+      "visibleArea": 5273,
+      "maxInteriorRadius": 25.96,
+      "anchor": [
+        1274,
+        854
+      ],
+      "protected": false,
+      "bbox": [
+        1194,
+        824,
+        1338,
+        884
+      ]
+    },
+    {
+      "id": 151,
+      "paletteIndex": 3,
+      "area": 5861,
+      "visibleArea": 4985,
+      "maxInteriorRadius": 25.08,
+      "anchor": [
+        585,
+        892
+      ],
+      "protected": false,
+      "bbox": [
+        535,
+        827,
+        632,
+        938
+      ]
+    },
+    {
+      "id": 152,
+      "paletteIndex": 11,
+      "area": 1209,
+      "visibleArea": 428,
+      "maxInteriorRadius": 5.0,
+      "anchor": [
+        1633,
+        897
+      ],
+      "protected": false,
+      "bbox": [
+        1623,
+        827,
+        1725,
+        914
+      ]
+    },
+    {
+      "id": 153,
+      "paletteIndex": 5,
+      "area": 4402,
+      "visibleArea": 3315,
+      "maxInteriorRadius": 12.17,
+      "anchor": [
+        967,
+        964
+      ],
+      "protected": false,
+      "bbox": [
+        919,
+        829,
+        994,
+        1022
+      ]
+    },
+    {
+      "id": 154,
+      "paletteIndex": 5,
+      "area": 1117,
+      "visibleArea": 758,
+      "maxInteriorRadius": 10.05,
+      "anchor": [
+        856,
+        857
+      ],
+      "protected": false,
+      "bbox": [
+        837,
+        831,
+        881,
+        881
+      ]
+    },
+    {
+      "id": 155,
+      "paletteIndex": 11,
+      "area": 2386,
+      "visibleArea": 754,
+      "maxInteriorRadius": 4.24,
+      "anchor": [
+        485,
+        847
+      ],
+      "protected": false,
+      "bbox": [
+        460,
+        840,
+        538,
+        984
+      ]
+    },
+    {
+      "id": 156,
+      "paletteIndex": 2,
+      "area": 8544,
+      "visibleArea": 7550,
+      "maxInteriorRadius": 30.81,
+      "anchor": [
+        1011,
+        907
+      ],
+      "protected": false,
+      "bbox": [
+        958,
+        845,
+        1104,
+        952
+      ]
+    },
+    {
+      "id": 157,
+      "paletteIndex": 0,
+      "area": 2887,
+      "visibleArea": 2271,
+      "maxInteriorRadius": 20.25,
+      "anchor": [
+        297,
+        880
+      ],
+      "protected": false,
+      "bbox": [
+        265,
+        846,
+        334,
+        931
+      ]
+    },
+    {
+      "id": 158,
+      "paletteIndex": 13,
+      "area": 191,
+      "visibleArea": 19,
+      "maxInteriorRadius": 2.0,
+      "anchor": [
+        466,
+        854
+      ],
+      "protected": false,
+      "bbox": [
+        446,
+        850,
+        470,
+        876
+      ]
+    },
+    {
+      "id": 159,
+      "paletteIndex": 7,
+      "area": 12959,
+      "visibleArea": 10934,
+      "maxInteriorRadius": 25.5,
+      "anchor": [
+        878,
+        914
+      ],
+      "protected": false,
+      "bbox": [
+        796,
+        851,
+        1024,
+        1133
+      ]
+    },
+    {
+      "id": 160,
+      "paletteIndex": 0,
+      "area": 38838,
+      "visibleArea": 36504,
+      "maxInteriorRadius": 52.01,
+      "anchor": [
+        118,
+        1013
+      ],
+      "protected": false,
+      "bbox": [
+        0,
+        853,
+        278,
+        1199
+      ]
+    },
+    {
+      "id": 161,
+      "paletteIndex": 11,
+      "area": 3987,
+      "visibleArea": 3296,
+      "maxInteriorRadius": 22.14,
+      "anchor": [
+        500,
+        908
+      ],
+      "protected": false,
+      "bbox": [
+        472,
+        854,
+        527,
+        975
+      ]
+    },
+    {
+      "id": 162,
+      "paletteIndex": 10,
+      "area": 3549,
+      "visibleArea": 2805,
+      "maxInteriorRadius": 19.0,
+      "anchor": [
+        450,
+        924
+      ],
+      "protected": false,
+      "bbox": [
+        430,
+        860,
+        475,
+        986
+      ]
+    },
+    {
+      "id": 163,
+      "paletteIndex": 2,
+      "area": 6533,
+      "visibleArea": 5641,
+      "maxInteriorRadius": 28.28,
+      "anchor": [
+        1270,
+        921
+      ],
+      "protected": false,
+      "bbox": [
+        1186,
+        861,
+        1315,
+        959
+      ]
+    },
+    {
+      "id": 164,
+      "paletteIndex": 5,
+      "area": 14600,
+      "visibleArea": 12755,
+      "maxInteriorRadius": 29.0,
+      "anchor": [
+        914,
+        1023
+      ],
+      "protected": false,
+      "bbox": [
+        788,
+        869,
+        1000,
+        1123
+      ]
+    },
+    {
+      "id": 165,
+      "paletteIndex": 11,
+      "area": 2854,
+      "visibleArea": 721,
+      "maxInteriorRadius": 4.0,
+      "anchor": [
+        435,
+        877
+      ],
+      "protected": false,
+      "bbox": [
+        393,
+        871,
+        478,
+        1051
+      ]
+    },
+    {
+      "id": 166,
+      "paletteIndex": 11,
+      "area": 402,
+      "visibleArea": 102,
+      "maxInteriorRadius": 4.12,
+      "anchor": [
+        749,
+        906
+      ],
+      "protected": false,
+      "bbox": [
+        743,
+        871,
+        771,
+        914
+      ]
+    },
+    {
+      "id": 167,
+      "paletteIndex": 2,
+      "area": 40533,
+      "visibleArea": 37750,
+      "maxInteriorRadius": 67.42,
+      "anchor": [
+        224,
+        1107
+      ],
+      "protected": false,
+      "bbox": [
+        150,
+        875,
+        415,
+        1189
+      ]
+    },
+    {
+      "id": 168,
+      "paletteIndex": 2,
+      "area": 7202,
+      "visibleArea": 6275,
+      "maxInteriorRadius": 27.66,
+      "anchor": [
+        1073,
+        944
+      ],
+      "protected": false,
+      "bbox": [
+        1027,
+        875,
+        1130,
+        1009
+      ]
+    },
+    {
+      "id": 169,
+      "paletteIndex": 5,
+      "area": 716,
+      "visibleArea": 454,
+      "maxInteriorRadius": 9.9,
+      "anchor": [
+        1303,
+        892
+      ],
+      "protected": false,
+      "bbox": [
+        1288,
+        878,
+        1324,
+        912
+      ]
+    },
+    {
+      "id": 170,
+      "paletteIndex": 11,
+      "area": 4521,
+      "visibleArea": 3574,
+      "maxInteriorRadius": 21.0,
+      "anchor": [
+        438,
+        1006
+      ],
+      "protected": false,
+      "bbox": [
+        399,
+        879,
+        466,
+        1040
+      ]
+    },
+    {
+      "id": 171,
+      "paletteIndex": 2,
+      "area": 7029,
+      "visibleArea": 6138,
+      "maxInteriorRadius": 29.0,
+      "anchor": [
+        1224,
+        964
+      ],
+      "protected": false,
+      "bbox": [
+        1159,
+        881,
+        1261,
+        1007
+      ]
+    },
+    {
+      "id": 172,
+      "paletteIndex": 4,
+      "area": 151,
+      "visibleArea": 51,
+      "maxInteriorRadius": 3.0,
+      "anchor": [
+        1285,
+        886
+      ],
+      "protected": false,
+      "bbox": [
+        1274,
+        882,
+        1292,
+        894
+      ]
+    },
+    {
+      "id": 173,
+      "paletteIndex": 4,
+      "area": 11013,
+      "visibleArea": 9292,
+      "maxInteriorRadius": 23.32,
+      "anchor": [
+        815,
+        994
+      ],
+      "protected": false,
+      "bbox": [
+        756,
+        886,
+        956,
+        1117
+      ]
+    },
+    {
+      "id": 174,
+      "paletteIndex": 11,
+      "area": 136,
+      "visibleArea": 39,
+      "maxInteriorRadius": 2.83,
+      "anchor": [
+        1619,
+        898
+      ],
+      "protected": false,
+      "bbox": [
+        1612,
+        889,
+        1626,
+        904
+      ]
+    },
+    {
+      "id": 175,
+      "paletteIndex": 10,
+      "area": 3433,
+      "visibleArea": 2597,
+      "maxInteriorRadius": 13.34,
+      "anchor": [
+        395,
+        962
+      ],
+      "protected": false,
+      "bbox": [
+        374,
+        891,
+        427,
+        1044
+      ]
+    },
+    {
+      "id": 176,
+      "paletteIndex": 11,
+      "area": 190,
+      "visibleArea": 36,
+      "maxInteriorRadius": 2.24,
+      "anchor": [
+        762,
+        901
+      ],
+      "protected": false,
+      "bbox": [
+        756,
+        891,
+        780,
+        909
+      ]
+    },
+    {
+      "id": 177,
+      "paletteIndex": 0,
+      "area": 10281,
+      "visibleArea": 9385,
+      "maxInteriorRadius": 53.81,
+      "anchor": [
+        1672,
+        948
+      ],
+      "protected": false,
+      "bbox": [
+        1616,
+        892,
+        1729,
+        1007
+      ]
+    },
+    {
+      "id": 178,
+      "paletteIndex": 2,
+      "area": 6786,
+      "visibleArea": 5982,
+      "maxInteriorRadius": 27.29,
+      "anchor": [
+        1136,
+        983
+      ],
+      "protected": false,
+      "bbox": [
+        1104,
+        893,
+        1170,
+        1031
+      ]
+    },
+    {
+      "id": 179,
+      "paletteIndex": 0,
+      "area": 27492,
+      "visibleArea": 25114,
+      "maxInteriorRadius": 53.67,
+      "anchor": [
+        1561,
+        1094
+      ],
+      "protected": false,
+      "bbox": [
+        1480,
+        901,
+        1706,
+        1196
+      ]
+    },
+    {
+      "id": 180,
+      "paletteIndex": 11,
+      "area": 578,
+      "visibleArea": 146,
+      "maxInteriorRadius": 2.0,
+      "anchor": [
+        1731,
+        935
+      ],
+      "protected": false,
+      "bbox": [
+        1714,
+        909,
+        1736,
+        990
+      ]
+    },
+    {
+      "id": 181,
+      "paletteIndex": 11,
+      "area": 3754,
+      "visibleArea": 1053,
+      "maxInteriorRadius": 3.16,
+      "anchor": [
+        750,
+        918
+      ],
+      "protected": false,
+      "bbox": [
+        613,
+        911,
+        779,
+        1105
+      ]
+    },
+    {
+      "id": 182,
+      "paletteIndex": 11,
+      "area": 7958,
+      "visibleArea": 6706,
+      "maxInteriorRadius": 20.81,
+      "anchor": [
+        645,
+        1070
+      ],
+      "protected": false,
+      "bbox": [
+        622,
+        923,
+        768,
+        1094
+      ]
+    },
+    {
+      "id": 183,
+      "paletteIndex": 4,
+      "area": 115,
+      "visibleArea": 25,
+      "maxInteriorRadius": 2.24,
+      "anchor": [
+        1570,
+        930
+      ],
+      "protected": false,
+      "bbox": [
+        1564,
+        923,
+        1578,
+        938
+      ]
+    },
+    {
+      "id": 184,
+      "paletteIndex": 13,
+      "area": 4013,
+      "visibleArea": 1094,
+      "maxInteriorRadius": 3.61,
+      "anchor": [
+        478,
+        987
+      ],
+      "protected": false,
+      "bbox": [
+        444,
+        927,
+        674,
+        1064
+      ]
+    },
+    {
+      "id": 185,
+      "paletteIndex": 4,
+      "area": 8298,
+      "visibleArea": 7012,
+      "maxInteriorRadius": 25.71,
+      "anchor": [
+        1030,
+        1034
+      ],
+      "protected": false,
+      "bbox": [
+        980,
+        929,
+        1066,
+        1142
+      ]
+    },
+    {
+      "id": 186,
+      "paletteIndex": 4,
+      "area": 1121,
+      "visibleArea": 655,
+      "maxInteriorRadius": 7.21,
+      "anchor": [
+        1521,
+        972
+      ],
+      "protected": false,
+      "bbox": [
+        1499,
+        931,
+        1570,
+        983
+      ]
+    },
+    {
+      "id": 187,
+      "paletteIndex": 0,
+      "area": 94,
+      "visibleArea": 21,
+      "maxInteriorRadius": 2.24,
+      "anchor": [
+        780,
+        940
+      ],
+      "protected": false,
+      "bbox": [
+        776,
+        933,
+        787,
+        945
+      ]
+    },
+    {
+      "id": 188,
+      "paletteIndex": 10,
+      "area": 15484,
+      "visibleArea": 14253,
+      "maxInteriorRadius": 52.8,
+      "anchor": [
+        583,
+        997
+      ],
+      "protected": false,
+      "bbox": [
+        474,
+        934,
+        662,
+        1057
+      ]
+    },
+    {
+      "id": 189,
+      "paletteIndex": 5,
+      "area": 3366,
+      "visibleArea": 2543,
+      "maxInteriorRadius": 12.53,
+      "anchor": [
+        1180,
+        985
+      ],
+      "protected": false,
+      "bbox": [
+        1147,
+        936,
+        1198,
+        1093
+      ]
+    },
+    {
+      "id": 190,
+      "paletteIndex": 10,
+      "area": 6305,
+      "visibleArea": 5065,
+      "maxInteriorRadius": 18.03,
+      "anchor": [
+        729,
+        1046
+      ],
+      "protected": false,
+      "bbox": [
+        647,
+        945,
+        792,
+        1113
+      ]
+    },
+    {
+      "id": 191,
+      "paletteIndex": 11,
+      "area": 1898,
+      "visibleArea": 538,
+      "maxInteriorRadius": 4.0,
+      "anchor": [
+        1787,
+        955
+      ],
+      "protected": false,
+      "bbox": [
+        1636,
+        947,
+        1792,
+        1106
+      ]
+    },
+    {
+      "id": 192,
+      "paletteIndex": 5,
+      "area": 5399,
+      "visibleArea": 4260,
+      "maxInteriorRadius": 13.42,
+      "anchor": [
+        1081,
+        1008
+      ],
+      "protected": false,
+      "bbox": [
+        1035,
+        951,
+        1111,
+        1163
+      ]
+    },
+    {
+      "id": 193,
+      "paletteIndex": 5,
+      "area": 3242,
+      "visibleArea": 2344,
+      "maxInteriorRadius": 12.04,
+      "anchor": [
+        1243,
+        1025
+      ],
+      "protected": false,
+      "bbox": [
+        1203,
+        951,
+        1285,
+        1092
+      ]
+    },
+    {
+      "id": 194,
+      "paletteIndex": 8,
+      "area": 40853,
+      "visibleArea": 38725,
+      "maxInteriorRadius": 82.02,
+      "anchor": [
+        1708,
+        1155
+      ],
+      "protected": false,
+      "bbox": [
+        1542,
+        961,
+        1792,
+        1279
+      ]
+    },
+    {
+      "id": 195,
+      "paletteIndex": 7,
+      "area": 8384,
+      "visibleArea": 7331,
+      "maxInteriorRadius": 36.0,
+      "anchor": [
+        354,
+        1035
+      ],
+      "protected": false,
+      "bbox": [
+        281,
+        967,
+        441,
+        1073
+      ]
+    },
+    {
+      "id": 196,
+      "paletteIndex": 5,
+      "area": 10513,
+      "visibleArea": 9366,
+      "maxInteriorRadius": 38.95,
+      "anchor": [
+        1489,
+        1018
+      ],
+      "protected": false,
+      "bbox": [
+        1381,
+        976,
+        1584,
+        1065
+      ]
+    },
+    {
+      "id": 197,
+      "paletteIndex": 4,
+      "area": 4031,
+      "visibleArea": 3367,
+      "maxInteriorRadius": 19.92,
+      "anchor": [
+        1204,
+        1023
+      ],
+      "protected": false,
+      "bbox": [
+        1167,
+        985,
+        1234,
+        1088
+      ]
+    },
+    {
+      "id": 198,
+      "paletteIndex": 4,
+      "area": 7607,
+      "visibleArea": 6592,
+      "maxInteriorRadius": 32.02,
+      "anchor": [
+        1114,
+        1068
+      ],
+      "protected": false,
+      "bbox": [
+        1063,
+        1001,
+        1154,
+        1163
+      ]
+    },
+    {
+      "id": 199,
+      "paletteIndex": 5,
+      "area": 3979,
+      "visibleArea": 3097,
+      "maxInteriorRadius": 14.14,
+      "anchor": [
+        857,
+        1093
+      ],
+      "protected": false,
+      "bbox": [
+        779,
+        1009,
+        893,
+        1118
+      ]
+    },
+    {
+      "id": 200,
+      "paletteIndex": 7,
+      "area": 18331,
+      "visibleArea": 16221,
+      "maxInteriorRadius": 34.67,
+      "anchor": [
+        1435,
+        1076
+      ],
+      "protected": false,
+      "bbox": [
+        1237,
+        1019,
+        1538,
+        1242
+      ]
+    },
+    {
+      "id": 201,
+      "paletteIndex": 11,
+      "area": 2914,
+      "visibleArea": 928,
+      "maxInteriorRadius": 5.83,
+      "anchor": [
+        604,
+        1065
+      ],
+      "protected": false,
+      "bbox": [
+        434,
+        1032,
+        615,
+        1108
+      ]
+    },
+    {
+      "id": 202,
+      "paletteIndex": 4,
+      "area": 1169,
+      "visibleArea": 808,
+      "maxInteriorRadius": 11.66,
+      "anchor": [
+        781,
+        1056
+      ],
+      "protected": false,
+      "bbox": [
+        753,
+        1037,
+        814,
+        1071
+      ]
+    },
+    {
+      "id": 203,
+      "paletteIndex": 13,
+      "area": 857,
+      "visibleArea": 213,
+      "maxInteriorRadius": 3.0,
+      "anchor": [
+        697,
+        1098
+      ],
+      "protected": false,
+      "bbox": [
+        679,
+        1039,
+        774,
+        1111
+      ]
+    },
+    {
+      "id": 204,
+      "paletteIndex": 11,
+      "area": 4799,
+      "visibleArea": 3924,
+      "maxInteriorRadius": 20.59,
+      "anchor": [
+        475,
+        1067
+      ],
+      "protected": false,
+      "bbox": [
+        443,
+        1042,
+        599,
+        1101
+      ]
+    },
+    {
+      "id": 205,
+      "paletteIndex": 3,
+      "area": 6201,
+      "visibleArea": 1822,
+      "maxInteriorRadius": 6.4,
+      "anchor": [
+        142,
+        1078
+      ],
+      "protected": false,
+      "bbox": [
+        0,
+        1058,
+        294,
+        1470
+      ]
+    },
+    {
+      "id": 206,
+      "paletteIndex": 7,
+      "area": 5837,
+      "visibleArea": 4632,
+      "maxInteriorRadius": 21.1,
+      "anchor": [
+        413,
+        1105
+      ],
+      "protected": false,
+      "bbox": [
+        372,
+        1058,
+        564,
+        1165
+      ]
+    },
+    {
+      "id": 207,
+      "paletteIndex": 7,
+      "area": 14768,
+      "visibleArea": 12765,
+      "maxInteriorRadius": 31.89,
+      "anchor": [
+        1418,
+        1152
+      ],
+      "protected": false,
+      "bbox": [
+        1213,
+        1064,
+        1532,
+        1243
+      ]
+    },
+    {
+      "id": 208,
+      "paletteIndex": 5,
+      "area": 2091,
+      "visibleArea": 1467,
+      "maxInteriorRadius": 10.0,
+      "anchor": [
+        753,
+        1081
+      ],
+      "protected": false,
+      "bbox": [
+        702,
+        1068,
+        824,
+        1105
+      ]
+    },
+    {
+      "id": 209,
+      "paletteIndex": 13,
+      "area": 828,
+      "visibleArea": 278,
+      "maxInteriorRadius": 5.0,
+      "anchor": [
+        602,
+        1092
+      ],
+      "protected": false,
+      "bbox": [
+        553,
+        1072,
+        616,
+        1135
+      ]
+    },
+    {
+      "id": 210,
+      "paletteIndex": 7,
+      "area": 23097,
+      "visibleArea": 20737,
+      "maxInteriorRadius": 41.0,
+      "anchor": [
+        710,
+        1260
+      ],
+      "protected": false,
+      "bbox": [
+        622,
+        1077,
+        841,
+        1451
+      ]
+    },
+    {
+      "id": 211,
+      "paletteIndex": 3,
+      "area": 46559,
+      "visibleArea": 44260,
+      "maxInteriorRadius": 87.68,
+      "anchor": [
+        107,
+        1233
+      ],
+      "protected": false,
+      "bbox": [
+        0,
+        1085,
+        267,
+        1459
+      ]
+    },
+    {
+      "id": 212,
+      "paletteIndex": 13,
+      "area": 502,
+      "visibleArea": 176,
+      "maxInteriorRadius": 4.47,
+      "anchor": [
+        447,
+        1100
+      ],
+      "protected": false,
+      "bbox": [
+        435,
+        1085,
+        470,
+        1126
+      ]
+    },
+    {
+      "id": 213,
+      "paletteIndex": 2,
+      "area": 1667,
+      "visibleArea": 1031,
+      "maxInteriorRadius": 8.94,
+      "anchor": [
+        618,
+        1104
+      ],
+      "protected": false,
+      "bbox": [
+        548,
+        1085,
+        638,
+        1160
+      ]
+    },
+    {
+      "id": 214,
+      "paletteIndex": 5,
+      "area": 11397,
+      "visibleArea": 9741,
+      "maxInteriorRadius": 22.0,
+      "anchor": [
+        1232,
+        1217
+      ],
+      "protected": false,
+      "bbox": [
+        1151,
+        1085,
+        1297,
+        1357
+      ]
+    },
+    {
+      "id": 215,
+      "paletteIndex": 4,
+      "area": 717,
+      "visibleArea": 447,
+      "maxInteriorRadius": 8.6,
+      "anchor": [
+        1267,
+        1100
+      ],
+      "protected": false,
+      "bbox": [
+        1243,
+        1090,
+        1291,
+        1115
+      ]
+    },
+    {
+      "id": 216,
+      "paletteIndex": 10,
+      "area": 3996,
+      "visibleArea": 3173,
+      "maxInteriorRadius": 19.24,
+      "anchor": [
+        502,
+        1113
+      ],
+      "protected": false,
+      "bbox": [
+        454,
+        1092,
+        599,
+        1137
+      ]
+    },
+    {
+      "id": 217,
+      "paletteIndex": 6,
+      "area": 4502,
+      "visibleArea": 3826,
+      "maxInteriorRadius": 26.4,
+      "anchor": [
+        1145,
+        1125
+      ],
+      "protected": false,
+      "bbox": [
+        1090,
+        1092,
+        1195,
+        1160
+      ]
+    },
+    {
+      "id": 218,
+      "paletteIndex": 7,
+      "area": 15493,
+      "visibleArea": 13492,
+      "maxInteriorRadius": 27.89,
+      "anchor": [
+        635,
+        1265
+      ],
+      "protected": false,
+      "bbox": [
+        603,
+        1093,
+        760,
+        1442
+      ]
+    },
+    {
+      "id": 219,
+      "paletteIndex": 5,
+      "area": 10487,
+      "visibleArea": 9077,
+      "maxInteriorRadius": 25.08,
+      "anchor": [
+        1284,
+        1220
+      ],
+      "protected": false,
+      "bbox": [
+        1216,
+        1094,
+        1313,
+        1356
+      ]
+    },
+    {
+      "id": 220,
+      "paletteIndex": 3,
+      "area": 4388,
+      "visibleArea": 3593,
+      "maxInteriorRadius": 16.4,
+      "anchor": [
+        1295,
+        1119
+      ],
+      "protected": false,
+      "bbox": [
+        1269,
+        1094,
+        1347,
+        1220
+      ]
+    },
+    {
+      "id": 221,
+      "paletteIndex": 0,
+      "area": 15499,
+      "visibleArea": 13818,
+      "maxInteriorRadius": 45.88,
+      "anchor": [
+        1417,
+        1245
+      ],
+      "protected": false,
+      "bbox": [
+        1307,
+        1099,
+        1503,
+        1328
+      ]
+    },
+    {
+      "id": 222,
+      "paletteIndex": 11,
+      "area": 3196,
+      "visibleArea": 1601,
+      "maxInteriorRadius": 4.24,
+      "anchor": [
+        838,
+        1108
+      ],
+      "protected": false,
+      "bbox": [
+        811,
+        1101,
+        1046,
+        1169
+      ]
+    },
+    {
+      "id": 223,
+      "paletteIndex": 2,
+      "area": 9336,
+      "visibleArea": 7884,
+      "maxInteriorRadius": 27.46,
+      "anchor": [
+        584,
+        1222
+      ],
+      "protected": false,
+      "bbox": [
+        549,
+        1103,
+        706,
+        1314
+      ]
+    },
+    {
+      "id": 224,
+      "paletteIndex": 11,
+      "area": 898,
+      "visibleArea": 69,
+      "maxInteriorRadius": 2.0,
+      "anchor": [
+        1538,
+        1206
+      ],
+      "protected": false,
+      "bbox": [
+        1534,
+        1103,
+        1637,
+        1220
+      ]
+    },
+    {
+      "id": 225,
+      "paletteIndex": 5,
+      "area": 5665,
+      "visibleArea": 4452,
+      "maxInteriorRadius": 20.0,
+      "anchor": [
+        543,
+        1185
+      ],
+      "protected": false,
+      "bbox": [
+        500,
+        1104,
+        673,
+        1236
+      ]
+    },
+    {
+      "id": 226,
+      "paletteIndex": 11,
+      "area": 475,
+      "visibleArea": 82,
+      "maxInteriorRadius": 2.83,
+      "anchor": [
+        808,
+        1108
+      ],
+      "protected": false,
+      "bbox": [
+        766,
+        1104,
+        815,
+        1153
+      ]
+    },
+    {
+      "id": 227,
+      "paletteIndex": 1,
+      "area": 126021,
+      "visibleArea": 118065,
+      "maxInteriorRadius": 79.81,
+      "anchor": [
+        195,
+        1808
+      ],
+      "protected": false,
+      "bbox": [
+        0,
+        1112,
+        810,
+        2051
+      ]
+    },
+    {
+      "id": 228,
+      "paletteIndex": 8,
+      "area": 4847,
+      "visibleArea": 3609,
+      "maxInteriorRadius": 11.0,
+      "anchor": [
+        927,
+        1138
+      ],
+      "protected": false,
+      "bbox": [
+        805,
+        1112,
+        1033,
+        1158
+      ]
+    },
+    {
+      "id": 229,
+      "paletteIndex": 12,
+      "area": 1870,
+      "visibleArea": 580,
+      "maxInteriorRadius": 5.1,
+      "anchor": [
+        374,
+        1125
+      ],
+      "protected": false,
+      "bbox": [
+        284,
+        1116,
+        384,
+        1185
+      ]
+    },
+    {
+      "id": 230,
+      "paletteIndex": 11,
+      "area": 82,
+      "visibleArea": 16,
+      "maxInteriorRadius": 2.0,
+      "anchor": [
+        387,
+        1126
+      ],
+      "protected": false,
+      "bbox": [
+        384,
+        1120,
+        395,
+        1131
+      ]
+    },
+    {
+      "id": 231,
+      "paletteIndex": 8,
+      "area": 2682,
+      "visibleArea": 2176,
+      "maxInteriorRadius": 18.0,
+      "anchor": [
+        339,
+        1145
+      ],
+      "protected": false,
+      "bbox": [
+        291,
+        1124,
+        367,
+        1174
+      ]
+    },
+    {
+      "id": 232,
+      "paletteIndex": 12,
+      "area": 4241,
+      "visibleArea": 1285,
+      "maxInteriorRadius": 3.0,
+      "anchor": [
+        370,
+        1144
+      ],
+      "protected": false,
+      "bbox": [
+        364,
+        1127,
+        540,
+        1337
+      ]
+    },
+    {
+      "id": 233,
+      "paletteIndex": 11,
+      "area": 672,
+      "visibleArea": 232,
+      "maxInteriorRadius": 2.0,
+      "anchor": [
+        868,
+        1150
+      ],
+      "protected": false,
+      "bbox": [
+        815,
+        1131,
+        918,
+        1155
+      ]
+    },
+    {
+      "id": 234,
+      "paletteIndex": 9,
+      "area": 16629,
+      "visibleArea": 15253,
+      "maxInteriorRadius": 40.31,
+      "anchor": [
+        446,
+        1191
+      ],
+      "protected": false,
+      "bbox": [
+        375,
+        1136,
+        530,
+        1329
+      ]
+    },
+    {
+      "id": 235,
+      "paletteIndex": 0,
+      "area": 28847,
+      "visibleArea": 27108,
+      "maxInteriorRadius": 66.91,
+      "anchor": [
+        869,
+        1223
+      ],
+      "protected": false,
+      "bbox": [
+        797,
+        1136,
+        1001,
+        1366
+      ]
+    },
+    {
+      "id": 236,
+      "paletteIndex": 3,
+      "area": 9586,
+      "visibleArea": 8693,
+      "maxInteriorRadius": 34.37,
+      "anchor": [
+        1169,
+        1187
+      ],
+      "protected": false,
+      "bbox": [
+        1064,
+        1145,
+        1209,
+        1224
+      ]
+    },
+    {
+      "id": 237,
+      "paletteIndex": 11,
+      "area": 145,
+      "visibleArea": 51,
+      "maxInteriorRadius": 3.0,
+      "anchor": [
+        797,
+        1161
+      ],
+      "protected": false,
+      "bbox": [
+        793,
+        1151,
+        803,
+        1169
+      ]
+    },
+    {
+      "id": 238,
+      "paletteIndex": 6,
+      "area": 9518,
+      "visibleArea": 8269,
+      "maxInteriorRadius": 27.0,
+      "anchor": [
+        1032,
+        1194
+      ],
+      "protected": false,
+      "bbox": [
+        931,
+        1162,
+        1067,
+        1341
+      ]
+    },
+    {
+      "id": 239,
+      "paletteIndex": 11,
+      "area": 2801,
+      "visibleArea": 946,
+      "maxInteriorRadius": 3.0,
+      "anchor": [
+        372,
+        1176
+      ],
+      "protected": false,
+      "bbox": [
+        271,
+        1171,
+        389,
+        1300
+      ]
+    },
+    {
+      "id": 240,
+      "paletteIndex": 11,
+      "area": 538,
+      "visibleArea": 223,
+      "maxInteriorRadius": 3.61,
+      "anchor": [
+        791,
+        1188
+      ],
+      "protected": false,
+      "bbox": [
+        771,
+        1174,
+        801,
+        1226
+      ]
+    },
+    {
+      "id": 241,
+      "paletteIndex": 11,
+      "area": 8514,
+      "visibleArea": 7674,
+      "maxInteriorRadius": 41.63,
+      "anchor": [
+        331,
+        1225
+      ],
+      "protected": false,
+      "bbox": [
+        279,
+        1177,
+        379,
+        1291
+      ]
+    },
+    {
+      "id": 242,
+      "paletteIndex": 6,
+      "area": 2989,
+      "visibleArea": 2312,
+      "maxInteriorRadius": 11.0,
+      "anchor": [
+        789,
+        1256
+      ],
+      "protected": false,
+      "bbox": [
+        777,
+        1193,
+        807,
+        1337
+      ]
+    },
+    {
+      "id": 243,
+      "paletteIndex": 7,
+      "area": 61603,
+      "visibleArea": 58563,
+      "maxInteriorRadius": 72.11,
+      "anchor": [
+        154,
+        1428
+      ],
+      "protected": false,
+      "bbox": [
+        0,
+        1205,
+        329,
+        1676
+      ]
+    },
+    {
+      "id": 244,
+      "paletteIndex": 3,
+      "area": 2161,
+      "visibleArea": 621,
+      "maxInteriorRadius": 4.47,
+      "anchor": [
+        391,
+        1224
+      ],
+      "protected": false,
+      "bbox": [
+        380,
+        1213,
+        465,
+        1330
+      ]
+    },
+    {
+      "id": 245,
+      "paletteIndex": 11,
+      "area": 2451,
+      "visibleArea": 912,
+      "maxInteriorRadius": 5.83,
+      "anchor": [
+        1302,
+        1363
+      ],
+      "protected": false,
+      "bbox": [
+        1221,
+        1214,
+        1360,
+        1374
+      ]
+    },
+    {
+      "id": 246,
+      "paletteIndex": 12,
+      "area": 8509,
+      "visibleArea": 3208,
+      "maxInteriorRadius": 8.54,
+      "anchor": [
+        1536,
+        1252
+      ],
+      "protected": false,
+      "bbox": [
+        1398,
+        1214,
+        1792,
+        1526
+      ]
+    },
+    {
+      "id": 247,
+      "paletteIndex": 11,
+      "area": 6078,
+      "visibleArea": 2409,
+      "maxInteriorRadius": 6.0,
+      "anchor": [
+        983,
+        1387
+      ],
+      "protected": false,
+      "bbox": [
+        958,
+        1222,
+        1233,
+        1459
+      ]
+    },
+    {
+      "id": 248,
+      "paletteIndex": 1,
+      "area": 61821,
+      "visibleArea": 58086,
+      "maxInteriorRadius": 91.55,
+      "anchor": [
+        1132,
+        1324
+      ],
+      "protected": false,
+      "bbox": [
+        965,
+        1225,
+        1385,
+        1472
+      ]
+    },
+    {
+      "id": 249,
+      "paletteIndex": 11,
+      "area": 97,
+      "visibleArea": 26,
+      "maxInteriorRadius": 2.0,
+      "anchor": [
+        772,
+        1234
+      ],
+      "protected": false,
+      "bbox": [
+        769,
+        1229,
+        778,
+        1242
+      ]
+    },
+    {
+      "id": 250,
+      "paletteIndex": 3,
+      "area": 3294,
+      "visibleArea": 2636,
+      "maxInteriorRadius": 17.72,
+      "anchor": [
+        417,
+        1279
+      ],
+      "protected": false,
+      "bbox": [
+        386,
+        1230,
+        453,
+        1321
+      ]
+    },
+    {
+      "id": 251,
+      "paletteIndex": 12,
+      "area": 1619,
+      "visibleArea": 419,
+      "maxInteriorRadius": 3.61,
+      "anchor": [
+        521,
+        1410
+      ],
+      "protected": false,
+      "bbox": [
+        514,
+        1233,
+        570,
+        1418
+      ]
+    },
+    {
+      "id": 252,
+      "paletteIndex": 2,
+      "area": 27026,
+      "visibleArea": 25329,
+      "maxInteriorRadius": 67.88,
+      "anchor": [
+        1601,
+        1314
+      ],
+      "protected": false,
+      "bbox": [
+        1516,
+        1233,
+        1730,
+        1448
+      ]
+    },
+    {
+      "id": 253,
+      "paletteIndex": 3,
+      "area": 31579,
+      "visibleArea": 29896,
+      "maxInteriorRadius": 74.0,
+      "anchor": [
+        1717,
+        1407
+      ],
+      "protected": false,
+      "bbox": [
+        1566,
+        1235,
+        1792,
+        1490
+      ]
+    },
+    {
+      "id": 254,
+      "paletteIndex": 11,
+      "area": 159,
+      "visibleArea": 46,
+      "maxInteriorRadius": 2.24,
+      "anchor": [
+        1361,
+        1249
+      ],
+      "protected": false,
+      "bbox": [
+        1354,
+        1237,
+        1368,
+        1256
+      ]
+    },
+    {
+      "id": 255,
+      "paletteIndex": 8,
+      "area": 18594,
+      "visibleArea": 16889,
+      "maxInteriorRadius": 41.3,
+      "anchor": [
+        1464,
+        1338
+      ],
+      "protected": false,
+      "bbox": [
+        1413,
+        1241,
+        1551,
+        1508
+      ]
+    },
+    {
+      "id": 256,
+      "paletteIndex": 9,
+      "area": 4018,
+      "visibleArea": 3189,
+      "maxInteriorRadius": 17.0,
+      "anchor": [
+        542,
+        1329
+      ],
+      "protected": false,
+      "bbox": [
+        520,
+        1245,
+        561,
+        1406
+      ]
+    },
+    {
+      "id": 257,
+      "paletteIndex": 11,
+      "area": 152,
+      "visibleArea": 33,
+      "maxInteriorRadius": 2.83,
+      "anchor": [
+        1365,
+        1260
+      ],
+      "protected": false,
+      "bbox": [
+        1357,
+        1252,
+        1373,
+        1280
+      ]
+    },
+    {
+      "id": 258,
+      "paletteIndex": 11,
+      "area": 661,
+      "visibleArea": 158,
+      "maxInteriorRadius": 2.0,
+      "anchor": [
+        996,
+        1280
+      ],
+      "protected": false,
+      "bbox": [
+        992,
+        1256,
+        1031,
+        1297
+      ]
+    },
+    {
+      "id": 259,
+      "paletteIndex": 12,
+      "area": 2451,
+      "visibleArea": 762,
+      "maxInteriorRadius": 4.12,
+      "anchor": [
+        384,
+        1271
+      ],
+      "protected": false,
+      "bbox": [
+        318,
+        1259,
+        437,
+        1424
+      ]
+    },
+    {
+      "id": 260,
+      "paletteIndex": 4,
+      "area": 547,
+      "visibleArea": 355,
+      "maxInteriorRadius": 9.9,
+      "anchor": [
+        1012,
+        1277
+      ],
+      "protected": false,
+      "bbox": [
+        1000,
+        1264,
+        1026,
+        1290
+      ]
+    },
+    {
+      "id": 261,
+      "paletteIndex": 11,
+      "area": 154,
+      "visibleArea": 42,
+      "maxInteriorRadius": 2.0,
+      "anchor": [
+        1374,
+        1279
+      ],
+      "protected": false,
+      "bbox": [
+        1366,
+        1265,
+        1380,
+        1285
+      ]
+    },
+    {
+      "id": 262,
+      "paletteIndex": 8,
+      "area": 11012,
+      "visibleArea": 9878,
+      "maxInteriorRadius": 39.05,
+      "anchor": [
+        408,
+        1369
+      ],
+      "protected": false,
+      "bbox": [
+        325,
+        1271,
+        466,
+        1415
+      ]
+    },
+    {
+      "id": 263,
+      "paletteIndex": 12,
+      "area": 506,
+      "visibleArea": 90,
+      "maxInteriorRadius": 2.0,
+      "anchor": [
+        520,
+        1327
+      ],
+      "protected": false,
+      "bbox": [
+        515,
+        1278,
+        539,
+        1359
+      ]
+    },
+    {
+      "id": 264,
+      "paletteIndex": 11,
+      "area": 1626,
+      "visibleArea": 552,
+      "maxInteriorRadius": 4.0,
+      "anchor": [
+        1390,
+        1326
+      ],
+      "protected": false,
+      "bbox": [
+        1305,
+        1283,
+        1398,
+        1450
+      ]
+    },
+    {
+      "id": 265,
+      "paletteIndex": 12,
+      "area": 968,
+      "visibleArea": 316,
+      "maxInteriorRadius": 4.24,
+      "anchor": [
+        466,
+        1331
+      ],
+      "protected": false,
+      "bbox": [
+        411,
+        1320,
+        475,
+        1396
+      ]
+    },
+    {
+      "id": 266,
+      "paletteIndex": 2,
+      "area": 9342,
+      "visibleArea": 8027,
+      "maxInteriorRadius": 21.21,
+      "anchor": [
+        882,
+        1419
+      ],
+      "protected": false,
+      "bbox": [
+        779,
+        1324,
+        974,
+        1462
+      ]
+    },
+    {
+      "id": 267,
+      "paletteIndex": 11,
+      "area": 2941,
+      "visibleArea": 891,
+      "maxInteriorRadius": 4.47,
+      "anchor": [
+        515,
+        1422
+      ],
+      "protected": false,
+      "bbox": [
+        379,
+        1326,
+        526,
+        1512
+      ]
+    },
+    {
+      "id": 268,
+      "paletteIndex": 2,
+      "area": 41787,
+      "visibleArea": 38411,
+      "maxInteriorRadius": 55.66,
+      "anchor": [
+        1259,
+        1543
+      ],
+      "protected": false,
+      "bbox": [
+        1029,
+        1331,
+        1421,
+        1769
+      ]
+    },
+    {
+      "id": 269,
+      "paletteIndex": 2,
+      "area": 6728,
+      "visibleArea": 5780,
+      "maxInteriorRadius": 21.47,
+      "anchor": [
+        934,
+        1364
+      ],
+      "protected": false,
+      "bbox": [
+        843,
+        1337,
+        1020,
+        1398
+      ]
+    },
+    {
+      "id": 270,
+      "paletteIndex": 11,
+      "area": 4703,
+      "visibleArea": 4024,
+      "maxInteriorRadius": 25.63,
+      "anchor": [
+        479,
+        1411
+      ],
+      "protected": false,
+      "bbox": [
+        447,
+        1340,
+        514,
+        1443
+      ]
+    },
+    {
+      "id": 271,
+      "paletteIndex": 2,
+      "area": 14852,
+      "visibleArea": 13259,
+      "maxInteriorRadius": 43.42,
+      "anchor": [
+        328,
+        1425
+      ],
+      "protected": false,
+      "bbox": [
+        215,
+        1359,
+        449,
+        1506
+      ]
+    },
+    {
+      "id": 272,
+      "paletteIndex": 0,
+      "area": 62044,
+      "visibleArea": 58338,
+      "maxInteriorRadius": 62.94,
+      "anchor": [
+        479,
+        1737
+      ],
+      "protected": false,
+      "bbox": [
+        379,
+        1360,
+        794,
+        1865
+      ]
+    },
+    {
+      "id": 273,
+      "paletteIndex": 6,
+      "area": 6557,
+      "visibleArea": 2359,
+      "maxInteriorRadius": 6.0,
+      "anchor": [
+        1420,
+        1396
+      ],
+      "protected": false,
+      "bbox": [
+        1298,
+        1381,
+        1497,
+        1735
+      ]
+    },
+    {
+      "id": 274,
+      "paletteIndex": 6,
+      "area": 1227,
+      "visibleArea": 341,
+      "maxInteriorRadius": 3.0,
+      "anchor": [
+        946,
+        1392
+      ],
+      "protected": false,
+      "bbox": [
+        940,
+        1383,
+        1015,
+        1466
+      ]
+    },
+    {
+      "id": 275,
+      "paletteIndex": 0,
+      "area": 1289,
+      "visibleArea": 887,
+      "maxInteriorRadius": 11.7,
+      "anchor": [
+        929,
+        1403
+      ],
+      "protected": false,
+      "bbox": [
+        896,
+        1389,
+        957,
+        1433
+      ]
+    },
+    {
+      "id": 276,
+      "paletteIndex": 11,
+      "area": 240,
+      "visibleArea": 54,
+      "maxInteriorRadius": 2.24,
+      "anchor": [
+        444,
+        1401
+      ],
+      "protected": false,
+      "bbox": [
+        430,
+        1391,
+        457,
+        1414
+      ]
+    },
+    {
+      "id": 277,
+      "paletteIndex": 6,
+      "area": 22465,
+      "visibleArea": 19111,
+      "maxInteriorRadius": 31.89,
+      "anchor": [
+        951,
+        1545
+      ],
+      "protected": false,
+      "bbox": [
+        799,
+        1391,
+        1070,
+        1738
+      ]
+    },
+    {
+      "id": 278,
+      "paletteIndex": 2,
+      "area": 897,
+      "visibleArea": 608,
+      "maxInteriorRadius": 11.0,
+      "anchor": [
+        803,
+        1414
+      ],
+      "protected": false,
+      "bbox": [
+        790,
+        1394,
+        827,
+        1434
+      ]
+    },
+    {
+      "id": 279,
+      "paletteIndex": 11,
+      "area": 173,
+      "visibleArea": 32,
+      "maxInteriorRadius": 2.24,
+      "anchor": [
+        535,
+        1407
+      ],
+      "protected": false,
+      "bbox": [
+        524,
+        1399,
+        545,
+        1419
+      ]
+    },
+    {
+      "id": 280,
+      "paletteIndex": 6,
+      "area": 32294,
+      "visibleArea": 30322,
+      "maxInteriorRadius": 75.69,
+      "anchor": [
+        1402,
+        1572
+      ],
+      "protected": false,
+      "bbox": [
+        1306,
+        1404,
+        1487,
+        1720
+      ]
+    },
+    {
+      "id": 281,
+      "paletteIndex": 0,
+      "area": 3209,
+      "visibleArea": 2579,
+      "maxInteriorRadius": 21.47,
+      "anchor": [
+        831,
+        1445
+      ],
+      "protected": false,
+      "bbox": [
+        793,
+        1416,
+        899,
+        1473
+      ]
+    },
+    {
+      "id": 282,
+      "paletteIndex": 4,
+      "area": 10735,
+      "visibleArea": 9651,
+      "maxInteriorRadius": 33.54,
+      "anchor": [
+        1113,
+        1460
+      ],
+      "protected": false,
+      "bbox": [
+        1056,
+        1417,
+        1249,
+        1499
+      ]
+    },
+    {
+      "id": 283,
+      "paletteIndex": 6,
+      "area": 5416,
+      "visibleArea": 1502,
+      "maxInteriorRadius": 7.28,
+      "anchor": [
+        788,
+        1685
+      ],
+      "protected": false,
+      "bbox": [
+        761,
+        1423,
+        1079,
+        1748
+      ]
+    },
+    {
+      "id": 284,
+      "paletteIndex": 2,
+      "area": 6463,
+      "visibleArea": 5495,
+      "maxInteriorRadius": 21.1,
+      "anchor": [
+        815,
+        1498
+      ],
+      "protected": false,
+      "bbox": [
+        766,
+        1432,
+        892,
+        1551
+      ]
+    },
+    {
+      "id": 285,
+      "paletteIndex": 11,
+      "area": 370,
+      "visibleArea": 103,
+      "maxInteriorRadius": 2.0,
+      "anchor": [
+        1278,
+        1465
+      ],
+      "protected": false,
+      "bbox": [
+        1268,
+        1435,
+        1314,
+        1474
+      ]
+    },
+    {
+      "id": 286,
+      "paletteIndex": 4,
+      "area": 31418,
+      "visibleArea": 29218,
+      "maxInteriorRadius": 77.08,
+      "anchor": [
+        1583,
+        1550
+      ],
+      "protected": false,
+      "bbox": [
+        1482,
+        1449,
+        1776,
+        1689
+      ]
+    },
+    {
+      "id": 287,
+      "paletteIndex": 11,
+      "area": 365,
+      "visibleArea": 100,
+      "maxInteriorRadius": 3.61,
+      "anchor": [
+        1253,
+        1476
+      ],
+      "protected": false,
+      "bbox": [
+        1230,
+        1454,
+        1272,
+        1483
+      ]
+    },
+    {
+      "id": 288,
+      "paletteIndex": 2,
+      "area": 8169,
+      "visibleArea": 7121,
+      "maxInteriorRadius": 21.0,
+      "anchor": [
+        924,
+        1482
+      ],
+      "protected": false,
+      "bbox": [
+        826,
+        1458,
+        1032,
+        1512
+      ]
+    },
+    {
+      "id": 289,
+      "paletteIndex": 6,
+      "area": 752,
+      "visibleArea": 167,
+      "maxInteriorRadius": 2.0,
+      "anchor": [
+        999,
+        1514
+      ],
+      "protected": false,
+      "bbox": [
+        983,
+        1461,
+        1038,
+        1518
+      ]
+    },
+    {
+      "id": 290,
+      "paletteIndex": 7,
+      "area": 67339,
+      "visibleArea": 63516,
+      "maxInteriorRadius": 65.76,
+      "anchor": [
+        1718,
+        1625
+      ],
+      "protected": false,
+      "bbox": [
+        1315,
+        1462,
+        1792,
+        1982
+      ]
+    },
+    {
+      "id": 291,
+      "paletteIndex": 4,
+      "area": 60344,
+      "visibleArea": 57409,
+      "maxInteriorRadius": 67.18,
+      "anchor": [
+        170,
+        1613
+      ],
+      "protected": false,
+      "bbox": [
+        0,
+        1465,
+        379,
+        1872
+      ]
+    },
+    {
+      "id": 292,
+      "paletteIndex": 2,
+      "area": 1451,
+      "visibleArea": 1057,
+      "maxInteriorRadius": 14.21,
+      "anchor": [
+        770,
+        1509
+      ],
+      "protected": false,
+      "bbox": [
+        743,
+        1485,
+        798,
+        1534
+      ]
+    },
+    {
+      "id": 293,
+      "paletteIndex": 0,
+      "area": 760,
+      "visibleArea": 477,
+      "maxInteriorRadius": 8.6,
+      "anchor": [
+        892,
+        1515
+      ],
+      "protected": false,
+      "bbox": [
+        868,
+        1504,
+        918,
+        1530
+      ]
+    },
+    {
+      "id": 294,
+      "paletteIndex": 6,
+      "area": 750,
+      "visibleArea": 174,
+      "maxInteriorRadius": 2.0,
+      "anchor": [
+        928,
+        1508
+      ],
+      "protected": false,
+      "bbox": [
+        880,
+        1505,
+        978,
+        1553
+      ]
+    },
+    {
+      "id": 295,
+      "paletteIndex": 0,
+      "area": 23545,
+      "visibleArea": 21912,
+      "maxInteriorRadius": 59.4,
+      "anchor": [
+        337,
+        1634
+      ],
+      "protected": false,
+      "bbox": [
+        209,
+        1507,
+        415,
+        1714
+      ]
+    },
+    {
+      "id": 296,
+      "paletteIndex": 0,
+      "area": 2089,
+      "visibleArea": 1610,
+      "maxInteriorRadius": 15.03,
+      "anchor": [
+        795,
+        1537
+      ],
+      "protected": false,
+      "bbox": [
+        753,
+        1517,
+        837,
+        1558
+      ]
+    },
+    {
+      "id": 297,
+      "paletteIndex": 2,
+      "area": 5770,
+      "visibleArea": 4860,
+      "maxInteriorRadius": 19.8,
+      "anchor": [
+        751,
+        1571
+      ],
+      "protected": false,
+      "bbox": [
+        714,
+        1520,
+        830,
+        1635
+      ]
+    },
+    {
+      "id": 298,
+      "paletteIndex": 2,
+      "area": 5864,
+      "visibleArea": 5021,
+      "maxInteriorRadius": 20.0,
+      "anchor": [
+        873,
+        1572
+      ],
+      "protected": false,
+      "bbox": [
+        771,
+        1549,
+        930,
+        1601
+      ]
+    },
+    {
+      "id": 299,
+      "paletteIndex": 3,
+      "area": 66931,
+      "visibleArea": 64143,
+      "maxInteriorRadius": 104.32,
+      "anchor": [
+        1043,
+        1665
+      ],
+      "protected": false,
+      "bbox": [
+        836,
+        1553,
+        1244,
+        1846
+      ]
+    },
+    {
+      "id": 300,
+      "paletteIndex": 2,
+      "area": 1245,
+      "visibleArea": 898,
+      "maxInteriorRadius": 13.0,
+      "anchor": [
+        715,
+        1593
+      ],
+      "protected": false,
+      "bbox": [
+        693,
+        1573,
+        743,
+        1615
+      ]
+    },
+    {
+      "id": 301,
+      "paletteIndex": 2,
+      "area": 125619,
+      "visibleArea": 117751,
+      "maxInteriorRadius": 62.27,
+      "anchor": [
+        1415,
+        1746
+      ],
+      "protected": false,
+      "bbox": [
+        216,
+        1577,
+        1554,
+        2130
+      ]
+    },
+    {
+      "id": 302,
+      "paletteIndex": 6,
+      "area": 519,
+      "visibleArea": 137,
+      "maxInteriorRadius": 2.0,
+      "anchor": [
+        903,
+        1604
+      ],
+      "protected": false,
+      "bbox": [
+        866,
+        1584,
+        935,
+        1608
+      ]
+    },
+    {
+      "id": 303,
+      "paletteIndex": 0,
+      "area": 866,
+      "visibleArea": 578,
+      "maxInteriorRadius": 10.63,
+      "anchor": [
+        829,
+        1602
+      ],
+      "protected": false,
+      "bbox": [
+        803,
+        1590,
+        849,
+        1621
+      ]
+    },
+    {
+      "id": 304,
+      "paletteIndex": 2,
+      "area": 5526,
+      "visibleArea": 4684,
+      "maxInteriorRadius": 20.62,
+      "anchor": [
+        686,
+        1634
+      ],
+      "protected": false,
+      "bbox": [
+        658,
+        1597,
+        756,
+        1713
+      ]
+    },
+    {
+      "id": 305,
+      "paletteIndex": 0,
+      "area": 1614,
+      "visibleArea": 1204,
+      "maxInteriorRadius": 13.6,
+      "anchor": [
+        740,
+        1618
+      ],
+      "protected": false,
+      "bbox": [
+        703,
+        1599,
+        772,
+        1638
+      ]
+    },
+    {
+      "id": 306,
+      "paletteIndex": 2,
+      "area": 5706,
+      "visibleArea": 4895,
+      "maxInteriorRadius": 20.88,
+      "anchor": [
+        812,
+        1657
+      ],
+      "protected": false,
+      "bbox": [
+        719,
+        1629,
+        865,
+        1689
+      ]
+    },
+    {
+      "id": 307,
+      "paletteIndex": 6,
+      "area": 816,
+      "visibleArea": 499,
+      "maxInteriorRadius": 6.71,
+      "anchor": [
+        641,
+        1671
+      ],
+      "protected": false,
+      "bbox": [
+        630,
+        1638,
+        667,
+        1686
+      ]
+    },
+    {
+      "id": 308,
+      "paletteIndex": 2,
+      "area": 714,
+      "visibleArea": 445,
+      "maxInteriorRadius": 9.22,
+      "anchor": [
+        668,
+        1669
+      ],
+      "protected": false,
+      "bbox": [
+        648,
+        1650,
+        686,
+        1684
+      ]
+    },
+    {
+      "id": 309,
+      "paletteIndex": 11,
+      "area": 1668,
+      "visibleArea": 81,
+      "maxInteriorRadius": 2.83,
+      "anchor": [
+        1587,
+        1856
+      ],
+      "protected": false,
+      "bbox": [
+        1580,
+        1655,
+        1792,
+        1862
+      ]
+    },
+    {
+      "id": 310,
+      "paletteIndex": 1,
+      "area": 23381,
+      "visibleArea": 21674,
+      "maxInteriorRadius": 53.74,
+      "anchor": [
+        1693,
+        1832
+      ],
+      "protected": false,
+      "bbox": [
+        1592,
+        1663,
+        1792,
+        1933
+      ]
+    },
+    {
+      "id": 311,
+      "paletteIndex": 2,
+      "area": 4183,
+      "visibleArea": 3441,
+      "maxInteriorRadius": 20.88,
+      "anchor": [
+        635,
+        1720
+      ],
+      "protected": false,
+      "bbox": [
+        596,
+        1668,
+        685,
+        1768
+      ]
+    },
+    {
+      "id": 312,
+      "paletteIndex": 11,
+      "area": 1674,
+      "visibleArea": 477,
+      "maxInteriorRadius": 2.24,
+      "anchor": [
+        211,
+        1683
+      ],
+      "protected": false,
+      "bbox": [
+        188,
+        1669,
+        396,
+        1721
+      ]
+    },
+    {
+      "id": 313,
+      "paletteIndex": 0,
+      "area": 25562,
+      "visibleArea": 23422,
+      "maxInteriorRadius": 40.71,
+      "anchor": [
+        1019,
+        1850
+      ],
+      "protected": false,
+      "bbox": [
+        938,
+        1671,
+        1243,
+        1905
+      ]
+    },
+    {
+      "id": 314,
+      "paletteIndex": 0,
+      "area": 434,
+      "visibleArea": 239,
+      "maxInteriorRadius": 7.0,
+      "anchor": [
+        756,
+        1680
+      ],
+      "protected": false,
+      "bbox": [
+        743,
+        1672,
+        773,
+        1695
+      ]
+    },
+    {
+      "id": 315,
+      "paletteIndex": 0,
+      "area": 1429,
+      "visibleArea": 1058,
+      "maxInteriorRadius": 12.21,
+      "anchor": [
+        681,
+        1693
+      ],
+      "protected": false,
+      "bbox": [
+        644,
+        1676,
+        706,
+        1710
+      ]
+    },
+    {
+      "id": 316,
+      "paletteIndex": 11,
+      "area": 3826,
+      "visibleArea": 1200,
+      "maxInteriorRadius": 5.66,
+      "anchor": [
+        752,
+        1710
+      ],
+      "protected": false,
+      "bbox": [
+        682,
+        1693,
+        955,
+        1865
+      ]
+    },
+    {
+      "id": 317,
+      "paletteIndex": 11,
+      "area": 1375,
+      "visibleArea": 28,
+      "maxInteriorRadius": 2.24,
+      "anchor": [
+        3,
+        1876
+      ],
+      "protected": false,
+      "bbox": [
+        0,
+        1694,
+        189,
+        1882
+      ]
+    },
+    {
+      "id": 318,
+      "paletteIndex": 1,
+      "area": 37408,
+      "visibleArea": 34643,
+      "maxInteriorRadius": 67.18,
+      "anchor": [
+        806,
+        1836
+      ],
+      "protected": false,
+      "bbox": [
+        648,
+        1701,
+        995,
+        1970
+      ]
+    },
+    {
+      "id": 319,
+      "paletteIndex": 2,
+      "area": 4835,
+      "visibleArea": 4111,
+      "maxInteriorRadius": 20.25,
+      "anchor": [
+        732,
+        1735
+      ],
+      "protected": false,
+      "bbox": [
+        659,
+        1707,
+        781,
+        1769
+      ]
+    },
+    {
+      "id": 320,
+      "paletteIndex": 6,
+      "area": 367,
+      "visibleArea": 192,
+      "maxInteriorRadius": 5.66,
+      "anchor": [
+        593,
+        1723
+      ],
+      "protected": false,
+      "bbox": [
+        582,
+        1708,
+        607,
+        1732
+      ]
+    },
+    {
+      "id": 321,
+      "paletteIndex": 6,
+      "area": 90,
+      "visibleArea": 16,
+      "maxInteriorRadius": 2.0,
+      "anchor": [
+        1552,
+        1715
+      ],
+      "protected": false,
+      "bbox": [
+        1544,
+        1710,
+        1558,
+        1720
+      ]
+    },
+    {
+      "id": 322,
+      "paletteIndex": 6,
+      "area": 40145,
+      "visibleArea": 35301,
+      "maxInteriorRadius": 22.85,
+      "anchor": [
+        850,
+        2139
+      ],
+      "protected": false,
+      "bbox": [
+        801,
+        1718,
+        1561,
+        2174
+      ]
+    },
+    {
+      "id": 323,
+      "paletteIndex": 2,
+      "area": 159,
+      "visibleArea": 53,
+      "maxInteriorRadius": 3.16,
+      "anchor": [
+        607,
+        1729
+      ],
+      "protected": false,
+      "bbox": [
+        599,
+        1721,
+        615,
+        1737
+      ]
+    },
+    {
+      "id": 324,
+      "paletteIndex": 2,
+      "area": 7589,
+      "visibleArea": 6530,
+      "maxInteriorRadius": 21.21,
+      "anchor": [
+        654,
+        1782
+      ],
+      "protected": false,
+      "bbox": [
+        545,
+        1725,
+        712,
+        1826
+      ]
+    },
+    {
+      "id": 325,
+      "paletteIndex": 2,
+      "area": 30666,
+      "visibleArea": 28069,
+      "maxInteriorRadius": 45.97,
+      "anchor": [
+        185,
+        2000
+      ],
+      "protected": false,
+      "bbox": [
+        71,
+        1740,
+        405,
+        2050
+      ]
+    },
+    {
+      "id": 326,
+      "paletteIndex": 0,
+      "area": 219,
+      "visibleArea": 91,
+      "maxInteriorRadius": 4.24,
+      "anchor": [
+        688,
+        1754
+      ],
+      "protected": false,
+      "bbox": [
+        679,
+        1748,
+        700,
+        1764
+      ]
+    },
+    {
+      "id": 327,
+      "paletteIndex": 6,
+      "area": 9315,
+      "visibleArea": 8182,
+      "maxInteriorRadius": 29.41,
+      "anchor": [
+        544,
+        1810
+      ],
+      "protected": false,
+      "bbox": [
+        499,
+        1762,
+        668,
+        1871
+      ]
+    },
+    {
+      "id": 328,
+      "paletteIndex": 0,
+      "area": 1506,
+      "visibleArea": 1077,
+      "maxInteriorRadius": 9.85,
+      "anchor": [
+        590,
+        1789
+      ],
+      "protected": false,
+      "bbox": [
+        565,
+        1769,
+        638,
+        1808
+      ]
+    },
+    {
+      "id": 329,
+      "paletteIndex": 11,
+      "area": 4944,
+      "visibleArea": 1624,
+      "maxInteriorRadius": 5.0,
+      "anchor": [
+        1001,
+        1904
+      ],
+      "protected": false,
+      "bbox": [
+        639,
+        1790,
+        1012,
+        1982
+      ]
+    },
+    {
+      "id": 330,
+      "paletteIndex": 2,
+      "area": 36305,
+      "visibleArea": 33894,
+      "maxInteriorRadius": 61.39,
+      "anchor": [
+        490,
+        1890
+      ],
+      "protected": false,
+      "bbox": [
+        307,
+        1809,
+        727,
+        1966
+      ]
+    },
+    {
+      "id": 331,
+      "paletteIndex": 11,
+      "area": 1011,
+      "visibleArea": 65,
+      "maxInteriorRadius": 2.24,
+      "anchor": [
+        1667,
+        1936
+      ],
+      "protected": false,
+      "bbox": [
+        1663,
+        1819,
+        1792,
+        1943
+      ]
+    },
+    {
+      "id": 332,
+      "paletteIndex": 6,
+      "area": 3518,
+      "visibleArea": 918,
+      "maxInteriorRadius": 5.0,
+      "anchor": [
+        1577,
+        2042
+      ],
+      "protected": false,
+      "bbox": [
+        1564,
+        1828,
+        1792,
+        2049
+      ]
+    },
+    {
+      "id": 333,
+      "paletteIndex": 6,
+      "area": 22922,
+      "visibleArea": 21492,
+      "maxInteriorRadius": 61.0,
+      "anchor": [
+        1730,
+        1980
+      ],
+      "protected": false,
+      "bbox": [
+        1584,
+        1840,
+        1792,
+        2043
+      ]
+    },
+    {
+      "id": 334,
+      "paletteIndex": 3,
+      "area": 3840,
+      "visibleArea": 1175,
+      "maxInteriorRadius": 4.0,
+      "anchor": [
+        1557,
+        2042
+      ],
+      "protected": false,
+      "bbox": [
+        1509,
+        1858,
+        1667,
+        2048
+      ]
+    },
+    {
+      "id": 335,
+      "paletteIndex": 3,
+      "area": 16224,
+      "visibleArea": 14972,
+      "maxInteriorRadius": 51.62,
+      "anchor": [
+        1591,
+        1931
+      ],
+      "protected": false,
+      "bbox": [
+        1515,
+        1865,
+        1660,
+        2037
+      ]
+    },
+    {
+      "id": 336,
+      "paletteIndex": 6,
+      "area": 10507,
+      "visibleArea": 3695,
+      "maxInteriorRadius": 5.0,
+      "anchor": [
+        855,
+        1980
+      ],
+      "protected": false,
+      "bbox": [
+        235,
+        1879,
+        867,
+        2069
+      ]
+    },
+    {
+      "id": 337,
+      "paletteIndex": 6,
+      "area": 53669,
+      "visibleArea": 50340,
+      "maxInteriorRadius": 52.09,
+      "anchor": [
+        599,
+        1994
+      ],
+      "protected": false,
+      "bbox": [
+        248,
+        1894,
+        849,
+        2062
+      ]
+    },
+    {
+      "id": 338,
+      "paletteIndex": 3,
+      "area": 24182,
+      "visibleArea": 22219,
+      "maxInteriorRadius": 53.23,
+      "anchor": [
+        1295,
+        1993
+      ],
+      "protected": false,
+      "bbox": [
+        1092,
+        1924,
+        1455,
+        2049
+      ]
+    },
+    {
+      "id": 339,
+      "paletteIndex": 11,
+      "area": 1013,
+      "visibleArea": 75,
+      "maxInteriorRadius": 2.24,
+      "anchor": [
+        1510,
+        1931
+      ],
+      "protected": false,
+      "bbox": [
+        1388,
+        1925,
+        1516,
+        2049
+      ]
+    },
+    {
+      "id": 340,
+      "paletteIndex": 11,
+      "area": 874,
+      "visibleArea": 235,
+      "maxInteriorRadius": 3.61,
+      "anchor": [
+        1505,
+        1944
+      ],
+      "protected": false,
+      "bbox": [
+        1402,
+        1935,
+        1523,
+        2038
+      ]
+    },
+    {
+      "id": 341,
+      "paletteIndex": 1,
+      "area": 5835,
+      "visibleArea": 4965,
+      "maxInteriorRadius": 29.0,
+      "anchor": [
+        1477,
+        2010
+      ],
+      "protected": false,
+      "bbox": [
+        1402,
+        1947,
+        1531,
+        2042
+      ]
+    },
+    {
+      "id": 342,
+      "paletteIndex": 11,
+      "area": 241,
+      "visibleArea": 22,
+      "maxInteriorRadius": 2.24,
+      "anchor": [
+        1542,
+        2044
+      ],
+      "protected": false,
+      "bbox": [
+        1519,
+        2018,
+        1549,
+        2049
+      ]
+    },
+    {
+      "id": 343,
+      "paletteIndex": 11,
+      "area": 1079,
+      "visibleArea": 455,
+      "maxInteriorRadius": 3.0,
+      "anchor": [
+        1531,
+        2044
+      ],
+      "protected": false,
+      "bbox": [
+        1397,
+        2031,
+        1538,
+        2049
+      ]
+    },
+    {
+      "id": 344,
+      "paletteIndex": 0,
+      "area": 397869,
+      "visibleArea": 388534,
+      "maxInteriorRadius": 130.0,
+      "anchor": [
+        130,
+        2269
+      ],
+      "protected": false,
+      "bbox": [
+        0,
+        2044,
+        1792,
+        2400
+      ]
+    },
+    {
+      "id": 345,
+      "paletteIndex": 11,
+      "area": 12736,
+      "visibleArea": 6334,
+      "maxInteriorRadius": 5.39,
+      "anchor": [
+        220,
+        2065
+      ],
+      "protected": false,
+      "bbox": [
+        212,
+        2055,
+        827,
+        2237
+      ]
+    },
+    {
+      "id": 346,
+      "paletteIndex": 1,
+      "area": 61965,
+      "visibleArea": 58901,
+      "maxInteriorRadius": 56.08,
+      "anchor": [
+        605,
+        2155
+      ],
+      "protected": false,
+      "bbox": [
+        222,
+        2069,
+        811,
+        2223
+      ]
+    },
+    {
+      "id": 347,
+      "paletteIndex": 11,
+      "area": 80,
+      "visibleArea": 16,
+      "maxInteriorRadius": 2.0,
+      "anchor": [
+        215,
+        2087
+      ],
+      "protected": false,
+      "bbox": [
+        212,
+        2080,
+        219,
+        2094
+      ]
+    },
+    {
+      "id": 348,
+      "paletteIndex": 4,
+      "area": 111174,
+      "visibleArea": 106159,
+      "maxInteriorRadius": 80.75,
+      "anchor": [
+        1028,
+        2177
+      ],
+      "protected": false,
+      "bbox": [
+        518,
+        2090,
+        1604,
+        2262
+      ]
+    },
+    {
+      "id": 349,
+      "paletteIndex": 4,
+      "area": 184,
+      "visibleArea": 70,
+      "maxInteriorRadius": 4.0,
+      "anchor": [
+        512,
+        2238
+      ],
+      "protected": false,
+      "bbox": [
+        500,
+        2232,
+        520,
+        2245
+      ]
+    },
+    {
+      "id": 350,
+      "paletteIndex": 9,
+      "area": 57,
+      "visibleArea": 0,
+      "maxInteriorRadius": 0.0,
+      "anchor": [
+        1365,
+        507
+      ],
+      "protected": true,
+      "bbox": [
+        1362,
+        504,
+        1382,
+        508
+      ]
+    },
+    {
+      "id": 351,
+      "paletteIndex": 9,
+      "area": 62,
+      "visibleArea": 0,
+      "maxInteriorRadius": 0.0,
+      "anchor": [
+        1338,
+        557
+      ],
+      "protected": true,
+      "bbox": [
+        1337,
+        557,
+        1340,
+        579
+      ]
+    },
+    {
+      "id": 352,
+      "paletteIndex": 1,
+      "area": 24,
+      "visibleArea": 0,
+      "maxInteriorRadius": 0.0,
+      "anchor": [
+        709,
+        1758
+      ],
+      "protected": true,
+      "bbox": [
+        704,
+        1758,
+        712,
+        1762
+      ]
+    },
+    {
+      "id": 353,
+      "paletteIndex": 1,
+      "area": 34,
+      "visibleArea": 0,
+      "maxInteriorRadius": 0.0,
+      "anchor": [
+        699,
+        1764
+      ],
+      "protected": true,
+      "bbox": [
+        695,
+        1764,
+        701,
+        1773
+      ]
+    }
+  ],
+  "stats": {
+    "version": 2,
+    "input": "sources/gemini_generated/Gemini_Generated_Image_w86kolw86kolw86k.jfif",
+    "width": 1792,
+    "height": 2400,
+    "cells": 353,
+    "paletteColors": 14,
+    "initialCells": 1514,
+    "samePaletteMerges": 11,
+    "minVisibleArea": 188,
+    "minInteriorRadius": 7.5,
+    "cellsWithInteriorRadiusBelow3px": 45,
+    "belowSizeThreshold": 125,
+    "unprotectedBelowSizeThreshold": 0,
+    "protectedCells": 4,
+    "invisibleCells": 0,
+    "protectionMask": "results/gemini-w86kol-2k-pass1/lost_detail_mask.png",
+    "inkMode": "outline",
+    "inkThreshold": 42,
+    "inkStrokeRadius": 8.2,
+    "sourceInkStrength": 1.0,
+    "lineWidth": 3.63,
+    "lineRgb": [
+      0,
+      0,
+      0
+    ],
+    "lineSoftness": 1.35,
+    "boundarySmooth": 4.22,
+    "unprotectedCrossIdAdjacencies": 0,
+    "visibleLineCoverageErrors": 0,
+    "cleanupPasses": [
+      {
+        "pass": 1,
+        "merged": 1101,
+        "remaining": 413
+      },
+      {
+        "pass": 2,
+        "merged": 43,
+        "remaining": 370
+      },
+      {
+        "pass": 1,
+        "merged": 10,
+        "remaining": 360
+      },
+      {
+        "pass": 1,
+        "merged": 6,
+        "remaining": 360
+      },
+      {
+        "pass": 1,
+        "merged": 65,
+        "remaining": 351
+      },
+      {
+        "pass": 2,
+        "merged": 2,
+        "remaining": 349
+      }
+    ],
+    "seconds": 744.57,
+    "limitations": [
+      "ID map covers the image under ink; merged regions may share decorative strokes.",
+      "Near-black pixels are treated as outlines only.",
+      "No semantic face or text recognition.",
+      "ID data needs lossless storage and nearest-neighbor sampling."
+    ],
+    "microCarvedCells": 4
+  }
+}

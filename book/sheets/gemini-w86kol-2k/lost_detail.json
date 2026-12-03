@@ -553,5 +553,5 @@
       ]
     }
   ],
-  "mask": "results\\gemini-w86kol-2k\\lost_detail_mask.png"
+  "mask": "results/gemini-w86kol-2k/lost_detail_mask.png"
 }

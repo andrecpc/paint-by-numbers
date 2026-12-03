@@ -1127,5 +1127,5 @@
       ]
     }
   ],
-  "mask": "C:\\Users\\a.pedchenko\\Downloads\\prototype\\prototype\\results\\gemini-9sg5f1-2k\\lost_detail_mask.png"
+  "mask": "results/gemini-9sg5f1-2k/lost_detail_mask.png"
 }

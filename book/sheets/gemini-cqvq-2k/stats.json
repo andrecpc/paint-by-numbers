@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "input": "sources\\gemini_generated\\next-cqvq.jpg",
+  "input": "sources/gemini_generated/next-cqvq.jpg",
   "width": 1792,
   "height": 2400,
   "cells": 804,
@@ -14,7 +14,7 @@
   "unprotectedBelowSizeThreshold": 0,
   "protectedCells": 40,
   "invisibleCells": 0,
-  "protectionMask": "results\\gemini-cqvq-2k-pass1\\lost_detail_mask.png",
+  "protectionMask": "results/gemini-cqvq-2k-pass1/lost_detail_mask.png",
   "inkMode": "outline",
   "inkThreshold": 42,
   "inkStrokeRadius": 8.2,

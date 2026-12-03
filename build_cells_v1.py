@@ -16,6 +16,8 @@ from PIL import Image, ImageDraw, ImageFont
 from scipy import ndimage as ndi
 from skimage import color, segmentation, graph, measure
 
+from repo_paths import repo_rel
+
 
 def merge_color(g, src, dst):
     g.nodes[dst]['total color'] += g.nodes[src]['total color']
@@ -182,7 +184,7 @@ def build(args):
             'area':int(count[i]), 'visibleArea':int(visible[i]),
             'maxInteriorRadius':round(float(max_radius[i-1]),2),
             'bbox':[box[1].start,box[0].start,box[1].stop,box[0].stop]})
-    stats = {'input':str(args.input), 'width':w, 'height':h,
+    stats = {'input':repo_rel(args.input), 'width':w, 'height':h,
         'cells':n, 'paletteColors':len(palette),
         'unprotectedCrossIdAdjacencies':unprotected,
         'invisibleCells':int((visible[1:]==0).sum()),

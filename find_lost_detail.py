@@ -14,11 +14,15 @@ from PIL import Image
 from scipy import ndimage as ndi
 from skimage import color, measure
 
+from repo_paths import ROOT, repo_rel
+
 
 def find_lost(folder: Path, delta_threshold: float = 12.0, min_area: int = 18,
               write_prefix: str = "lost_detail") -> dict:
     meta = json.loads((folder / "regions.json").read_text(encoding="utf-8"))
     src_path = Path(meta["stats"]["input"])
+    if not src_path.is_absolute():
+        src_path = ROOT / src_path
     source = np.asarray(Image.open(src_path).convert("RGB"))
     flat_path = folder / "color_flat.png"
     if not flat_path.exists():
@@ -70,7 +74,7 @@ def find_lost(folder: Path, delta_threshold: float = 12.0, min_area: int = 18,
         "meanDeltaAll": round(float(delta.mean()), 3),
         "meanDeltaLost": round(float(delta[keep].mean()), 3) if keep.any() else 0,
         "regions": sorted(regions, key=lambda r: -r["meanDelta"])[:80],
-        "mask": str(folder / f"{write_prefix}_mask.png"),
+        "mask": repo_rel(folder / f"{write_prefix}_mask.png"),
     }
     (folder / f"{write_prefix}.json").write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
     return report

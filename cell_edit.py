@@ -28,6 +28,7 @@ from PIL import Image
 from scipy import ndimage as ndi
 
 from cell_engine import geometry, render_lines
+from repo_paths import repo_rel
 from compact_palette import rebuild_colors, refresh_exports, write_meta
 from export_print import LABELS
 
@@ -119,7 +120,7 @@ class SheetEditor:
 
     def summary(self, *, include_regions: bool = True) -> dict:
         out = {
-            "folder": str(self.folder.resolve()),
+            "folder": repo_rel(self.folder) or self.folder.name,
             "slug": self.folder.name,
             "width": int(self.labels.shape[1]),
             "height": int(self.labels.shape[0]),

@@ -11,6 +11,7 @@ from PIL import Image,ImageDraw,ImageFont
 from scipy import ndimage as ndi
 from skimage import color,segmentation,graph,measure
 from build_cells_v1 import merge_color,weight_color
+from repo_paths import repo_rel
 
 def palette_kmeans(means,weights,k):
     """Several starts and balanced weights retain bright, less frequent accents."""
@@ -381,14 +382,14 @@ def build_v2(args):
             'bbox':[box[1].start,box[0].start,box[1].stop,box[0].stop]})
     small=(areas[1:]<args.min_visible_area)|(radii[1:]<args.min_interior_radius)
     unprotected_small=[i+1 for i,bad in enumerate(small) if bad and i+1 not in protected_ids]
-    stats={'version':2,'input':str(args.input),'width':w,'height':h,'cells':n,
+    stats={'version':2,'input':repo_rel(args.input),'width':w,'height':h,'cells':n,
         'paletteColors':len(palette),'initialCells':initial_n,
         'samePaletteMerges':palette_merges,
         'minVisibleArea':args.min_visible_area,'minInteriorRadius':args.min_interior_radius,
         'cellsWithInteriorRadiusBelow3px':int((radii[1:]<3).sum()),
         'belowSizeThreshold':int(small.sum()),'unprotectedBelowSizeThreshold':len(unprotected_small),
         'protectedCells':len(protected_ids),'invisibleCells':int((areas[1:]==0).sum()),
-        'protectionMask':str(args.protect_mask) if args.protect_mask else None,
+        'protectionMask':repo_rel(args.protect_mask) if args.protect_mask else None,
         'inkMode':ink_mode,
         'inkThreshold':args.ink_threshold,
         'inkStrokeRadius':float(getattr(args,'ink_stroke_radius',3.5)),

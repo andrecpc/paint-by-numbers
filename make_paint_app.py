@@ -10,6 +10,8 @@ import base64
 import json
 from pathlib import Path
 
+from repo_paths import repo_rel
+
 LABELS = "123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ"
 TEMPLATE = r"""<!doctype html>
 <html lang="en">
@@ -284,7 +286,7 @@ def build(folder: Path, title: str) -> Path:
 
     # Prefer external assets when opening as file:// may block; embed for reliability.
     payload = {
-        "id": folder.resolve().as_posix(),
+        "id": repo_rel(folder) or folder.name,
         "title": title,
         "width": meta["stats"]["width"],
         "height": meta["stats"]["height"],
